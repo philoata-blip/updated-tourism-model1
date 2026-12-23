@@ -527,18 +527,29 @@ def state_for(sid):
         return state
 
 
-def rate_limited(key, limit):
-    """True when bucket `key` has had more than `limit` hits in the window."""
+def admit(buckets):
+    """True when every (key, limit) bucket has room; only then is the hit recorded.
+
+    A refused request records nothing, so a flood that its own IP bucket refuses
+    cannot fill the global bucket and lock every other client out.
+    """
     now = time.time()
     with STORE_LOCK:
-        hits = [t for t in RATE.get(key, []) if now - t < RATE_WINDOW_SECONDS]
-        hits.append(now)
-        RATE[key] = hits
+        live = {}
+        for key, limit in buckets:
+            hits = [t for t in RATE.get(key, []) if now - t < RATE_WINDOW_SECONDS]
+            if len(hits) >= limit:
+                RATE[key] = hits
+                return False
+            live[key] = hits
+        for key, hits in live.items():
+            hits.append(now)
+            RATE[key] = hits
         if len(RATE) > MAX_SESSIONS:
             for k in list(RATE)[:MAX_SESSIONS // 10]:
                 if k != 'global':
                     RATE.pop(k, None)
-        return len(hits) > limit
+        return True
 
 
 @app.get('/')
@@ -567,9 +578,9 @@ def chat():
     # limits first, widest bucket to narrowest: a refused request touches no session
     # and sets no cookie
     sid = session.get('sid') or uuid.uuid4().hex
-    if (rate_limited('global', RATE_MAX_GLOBAL)
-            or rate_limited('ip:' + (request.remote_addr or '?'), RATE_MAX_PER_IP)
-            or rate_limited('sid:' + sid, RATE_MAX_MESSAGES)):
+    if not admit([('global', RATE_MAX_GLOBAL),
+                  ('ip:' + (request.remote_addr or '?'), RATE_MAX_PER_IP),
+                  ('sid:' + sid, RATE_MAX_MESSAGES)]):
         return jsonify({'error': 'Too many messages just now. Wait a minute and try again.'}), 429
     session['sid'] = sid
     state = state_for(sid)

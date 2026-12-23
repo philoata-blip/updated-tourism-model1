@@ -49,6 +49,15 @@ class SessionsTest(unittest.TestCase):
         self.assertEqual(len(app.SESSIONS), before)
         self.assertNotIn('Set-Cookie', resp.headers)
 
+    def test_refused_requests_do_not_starve_other_ips(self):
+        app.RATE_MAX_PER_IP = 5
+        app.RATE_MAX_GLOBAL = 10
+        for _ in range(20):
+            self.post(app.app.test_client())
+        resp = app.app.test_client().post('/api/chat', json={'message': 'hello'},
+                                          environ_base={'REMOTE_ADDR': '10.0.0.2'})
+        self.assertEqual(resp.status_code, 200)
+
     def test_same_session_turns_serialized(self):
         client = app.app.test_client()
         self.assertEqual(self.post(client, 'first').status_code, 200)
