@@ -7409,8 +7409,8 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "2050",
-      "2,050"
+      "2730",
+      "2,730"
      ]
     },
     {
@@ -7422,7 +7422,7 @@
     }
    ],
    "unkeyed": null,
-   "party_total": 2050,
+   "party_total": 2730,
    "note": "three adults and a 7-year-old: the catalogue quote is the key"
   },
   {
@@ -7583,8 +7583,8 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1000",
-      "1,000"
+      "1300",
+      "1,300"
      ]
     },
     {
@@ -7596,7 +7596,7 @@
     }
    ],
    "unkeyed": null,
-   "party_total": 1000,
+   "party_total": 1300,
    "note": "three adults and a 7-year-old: the catalogue quote is the key"
   },
   {
@@ -7670,8 +7670,8 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "850",
-      "850"
+      "1100",
+      "1,100"
      ]
     },
     {
@@ -7683,7 +7683,7 @@
     }
    ],
    "unkeyed": null,
-   "party_total": 850,
+   "party_total": 1100,
    "note": "three adults and a 7-year-old: the catalogue quote is the key"
   },
   {

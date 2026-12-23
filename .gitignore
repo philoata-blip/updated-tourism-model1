@@ -2,3 +2,8 @@
 __pycache__/
 key.txt
 config.txt
+__pycache__/
+*.pyc
+app.log
+mini-*.jsonl
+mini-suite.json
