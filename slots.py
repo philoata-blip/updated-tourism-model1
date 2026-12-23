@@ -134,6 +134,7 @@ def _parse_party(message):
     if m:
         n, lo, hi = number(m.group(1)), int(m.group(2)), int(m.group(3))
         ages = [None] * n
+        range_n = n
         range_end = m.end()
         range_notes = [f'{n} children, ages given as a range {lo}-{hi}']
         if hi >= 12:
@@ -150,7 +151,8 @@ def _parse_party(message):
         if m and range_end is not None:
             n = number(m.group(1))
             found = [int(x) for x in re.findall(r'\d{1,2}', m.group(2)) if int(x) <= 90]
-            if n and len(found) >= n:
+            # only a list for as many children as the range counted replaces it (or a change of mind)
+            if n and len(found) >= n and (n == range_n or CHANGE.search(t)):
                 ages = found[:n]
                 notes = [x for x in notes if x not in range_notes]
                 uncertain = False

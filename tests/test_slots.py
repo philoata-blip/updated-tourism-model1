@@ -81,6 +81,13 @@ class PartyTest(unittest.TestCase):
         said = '2 adults and five children between 2 and 14. the 5 kids are aged 3 and 5'
         self.assertIs(resolve(said, cat, ['giza'])['ages_uncertain'], True)
 
+    def test_later_fewer_children_keep_range(self):
+        for later in ('the 3 kids are aged 3, 5 and 8', '2 kids aged 3 and 5'):
+            said = '2 adults and five children between 2 and 14. ' + later
+            r = resolve(said, cat, ['giza'])
+            self.assertIs(r['ages_uncertain'], True, later)
+            self.assertNotIn('quote', r, later)
+
 
 if __name__ == '__main__':
     unittest.main()
