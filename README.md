@@ -93,12 +93,14 @@ the children are between 2 and 14" is 12 adults and 5 children, 6,525 subtotal, 
 Run `python3 verify_guards.py` and `python3 verify_validator.py` before trusting a number from
 `harness.py`: they are the two things that can be proven without a key or a network.
 
+The web app (`app.py`) rate-limits chat requests: `RATE_MAX_PER_IP` (default 60 per minute) per client IP and `RATE_MAX_GLOBAL` (default 300 per minute) across all clients. Behind a tunnel or proxy every client shares one IP, so raise `RATE_MAX_PER_IP` there.
+
 ## Pointing the harness at a model
 
 Nothing here calls a paid service by itself. When a key exists, one command:
 
 ```bash
-cd /downloads/tourism-model
+cd <repo root>
 OPENAI_API_KEY=sk-... python3 harness.py \
     --base-url https://api.openai.com/v1 \
     --model gpt-4o-mini \
