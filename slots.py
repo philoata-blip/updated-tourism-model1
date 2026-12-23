@@ -36,13 +36,14 @@ NUM_WORDS = {
     'семи': 7, 'восьми': 8, 'девяти': 9, 'десяти': 10,
 }
 
-NUM = r'(?:\d{1,2}|' + '|'.join(sorted(NUM_WORDS, key=len, reverse=True)) + r')'
-CHILD = (r'(?:welad|awlad|atfal|children|child|kids|kid|أطفال|اطفال|ولاد|أولاد|طفل|اولاد'
-         r'|kinder|kindes|kind|enfants|enfant|bambini|bambino|bimbi|bimbo'
-         r'|ребёнок|ребёнка|ребенок|ребенка|детей|дети)')
-ADULT = (r'(?:adults|adult|people|persons|person|pax|بالغين|كبار|أفراد|افراد|اشخاص|أشخاص|نفر'
+NUM = (r'(?:(?<!\d)\d{1,2}(?!\d)|(?<!\w)(?:' + '|'.join(sorted(NUM_WORDS, key=len, reverse=True))
+       + r')(?!\w))')
+CHILD = (r'(?<!\w)(?:welad|awlad|atfal|children|child|kids|kid|أطفال|اطفال|ولاد|أولاد|طفل|اولاد'
+         r'|kinder|enfants|enfant|bambini|bambino|bimbi|bimbo'
+         r'|ребёнок|ребёнка|ребенок|ребенка|детей|дети)(?!\w)')
+ADULT = (r'(?<!\w)(?:adults|adult|people|persons|person|pax|بالغين|كبار|أفراد|افراد|اشخاص|أشخاص|نفر'
          r'|erwachsene|erwachsenen|erwachsener|adultes|adulte|adulti|adulto'
-         r'|взрослых|взрослые|взрослый|взрослого)')
+         r'|взрослых|взрослые|взрослый|взрослого)(?!\w)')
 
 MONTHS = {
     'january': 1, 'february': 2, 'march': 3, 'april': 4, 'may': 5, 'june': 6, 'july': 7,
@@ -121,6 +122,9 @@ def parse_party(message):
         n, lo, hi = number(m.group(1)), int(m.group(2)), int(m.group(3))
         ages = [None] * n
         notes.append(f'{n} children, ages given as a range {lo}-{hi}')
+        if hi >= 12:
+            notes.append(f'{n} children aged {lo}-{hi}; the range reaches 12, so ask for each '
+                         f"child's age before stating a total")
 
     # children with ages listed: "2 welad 3andohom 5 w 10 sanawat"
     if not ages:
@@ -129,7 +133,7 @@ def parse_party(message):
             n = number(m.group(1))
             found = [int(x) for x in re.findall(r'\d{1,2}', m.group(2)) if int(x) <= 90]
             if found:
-                ages = found[:n] if n else found
+                ages = (found[:n] + [None] * (n - len(found))) if n else found
                 if n and len(found) < n:
                     notes.append(f'{n} children named, {len(found)} ages given')
             elif n:
@@ -138,6 +142,13 @@ def parse_party(message):
     # children with a count only: "five children", "2 kids"
     if not ages:
         m = re.search(r'(' + NUM + r')\s*(?:of\s+(?:the\s+)?|of\s+them\s+|including\s+)?' + CHILD, t)
+        if m and number(m.group(1)) is not None:
+            ages = [None] * number(m.group(1))
+
+    # German "ein Kind", "zwei Kind": the singular is a child, unlike English "kind"
+    if not ages:
+        m = re.search(r'(?<!\w)(ein|eine|einem|einen|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn)'
+                      r'\s+kind(?:es)?(?!\w)', t)
         if m and number(m.group(1)) is not None:
             ages = [None] * number(m.group(1))
 
@@ -187,8 +198,8 @@ def parse_party(message):
 # ein 7-jähriges Kind" priced nothing. These patterns only ever fill a slot the earlier
 # rules left empty, so a phrase the parser already read keeps the value it had.
 ADULT_W = r'(?:erwachsene[nmrs]?|adultes?|adulti?|adulto|взросл\w+)'
-CHILD_W = (r'(?:children|child|kids|kid|kinder|kind(?:es)?|enfants?|bambin[oi]|bimbi?'
-           r'|ребён\w+|ребен\w+|дет(?:ей|и|ям))')
+CHILD_W = (r'(?<!\w)(?:children|child|kids|kid|kinder|kind(?:es)?|enfants?|bambin[oi]|bimbi?'
+           r'|ребён\w+|ребен\w+|дет(?:ей|и|ям))(?!\w)')
 AGE_UNIT = (r'(?:jährig\w*|jahre?n?|ans?|anni|anno|лет|года|год|years?[- ]old|year[- ]old)'
             r'(?![a-zà-ÿа-я])')
 
@@ -259,7 +270,8 @@ def resolve(message, cat=None, items=None, lang='en'):
             count = int(m.group(1))
     out = {'adults': adults, 'children': ages, 'children_count': count,
            'dates': parse_dates(message), 'notes': notes}
-    if cat is not None and items:
+    out['ages_uncertain'] = any('the range reaches 12' in n for n in notes)
+    if cat is not None and items and not out['ages_uncertain']:
         out['quote'] = cat.quote(items, adults or 0, ages or [], lang)
     return out
 
