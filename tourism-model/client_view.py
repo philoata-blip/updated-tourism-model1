@@ -653,6 +653,20 @@ PARTY_SAID = re.compile(r'(\d|\u0663|تلاتة|تلات)\s*(كبار|بالغ|�
 AMOUNT = re.compile(r'(\d{3,}|[\u0660-\u0669]{3,})')
 
 
+def _ages_text(ages, lang):
+    """The children of a party in words: one child, two children, every age named."""
+    if len(ages) == 1:
+        a = ages[0]
+        return {'ar': f'طفل {a} سنين', 'en': f'a {a}-year-old', 'fr': f'un enfant de {a} ans',
+                'it': f'un bambino di {a} anni', 'de': f'ein Kind von {a} Jahren',
+                'ru': f'ребёнка {a} лет'}.get(lang) or f'a {a}-year-old'
+    joined = ', '.join(str(a) for a in ages)
+    return {'ar': f'{len(ages)} أطفال ({joined} سنة)', 'en': f'{len(ages)} children (aged {joined})',
+            'fr': f'{len(ages)} enfants ({joined} ans)', 'it': f'{len(ages)} bambini ({joined} anni)',
+            'de': f'{len(ages)} Kinder ({joined} Jahre)',
+            'ru': f'{len(ages)} детей ({joined} лет)'}.get(lang) or f'{len(ages)} children (aged {joined})'
+
+
 def party_echo(message, reply, ctx, lang):
     """Name the party again when the reply gives only the total.
 
@@ -665,17 +679,19 @@ def party_echo(message, reply, ctx, lang):
     if not AMOUNT.search(reply or '') or PARTY_SAID.search(reply or ''):
         return reply
     adults = ctx.get('adults') or 0
-    ages = [a for a in (ctx.get('children') or []) if a]
+    # a party of two children must not be shown as one: every age counts, and an infant
+    # whose age is 0 is still a person on the invoice
+    ages = [a for a in (ctx.get('children') or []) if a is not None]
     if adults < 1 or not ages:
         return reply
-    age = ages[0]
+    ages_txt = _ages_text(ages, lang)
     tails = {
-        'ar': f'لـ {adults} كبار وطفل {age} سنين.',
-        'en': f'for {adults} adults and a {age}-year-old.',
-        'fr': f'pour {adults} adultes et un enfant de {age} ans.',
-        'it': f'per {adults} adulti e un bambino di {age} anni.',
-        'de': f'für {adults} Erwachsene und ein Kind von {age} Jahren.',
-        'ru': f'для {adults} взрослых и ребёнка {age} лет.',
+        'ar': f'لـ {adults} كبار و{ages_txt}.',
+        'en': f'for {adults} adults and {ages_txt}.',
+        'fr': f'pour {adults} adultes et {ages_txt}.',
+        'it': f'per {adults} adulti e {ages_txt}.',
+        'de': f'für {adults} Erwachsene und {ages_txt}.',
+        'ru': f'для {adults} взрослых и {ages_txt}.',
     }
     tail = tails.get(lang) or tails['en']
     return (reply or '').rstrip() + ' ' + tail
@@ -834,7 +850,7 @@ def client_reply(message, raw, lang, ctx=None):
                 return out
         order_quote = invoice or verdict.get('order')
         if (order_quote and order_quote.get('lines') and PRICE_WORD.search(message or '')
-                and not re.search(r'(egyptian rate|hotel pickup|no catalogue facts)', reasons)):
+                and not re.search(r'(egyptian rate|no catalogue facts)', reasons)):
             # the model's own arithmetic was refused (measured 22 Dec: it invented a 10%
             # discount on the Abu Simbel party), but the catalogue can price the party it
             # was asked about, so the client gets the catalogue's quote, not a handoff
@@ -844,19 +860,6 @@ def client_reply(message, raw, lang, ctx=None):
         if 'group discount' in reasons:
             # the model asserted a discount the sheet does not have
             out['reply'] = sheet_answer('group_discount', answer_lang(raw, lang)) or verdict['safe_reply']
-        elif 'hotel pickup' in reasons:
-            # the model promised a hotel pickup the catalogue does not carry: answer the
-            # question the client asked from the sheet, and prefer the start_city line
-            # when that is what they asked about
-            prefer = 'start_city' if asks_start_pickup(message) else None
-            subject0 = (ctx.get('subject_items') or ctx.get('items') or [None])[0]
-            if asks_pickup(message) and subject0:
-                out['reply'] = (pickup_answer(subject0, answer_lang(raw, lang))
-                                or verdict['safe_reply'])
-            else:
-                out['reply'] = (topic_answer(message, answer_lang(raw, lang), prefer=prefer)
-                                or sheet_answer('start_city', answer_lang(raw, lang))
-                                or verdict['safe_reply'])
         elif invoice and invoice.get('lines') and numbers_only:
             # the model's figures were wrong; the order's are not
             out['reply'] = invoice_text(invoice, lang, quote=not BOOK_ASK.search(message or ''))

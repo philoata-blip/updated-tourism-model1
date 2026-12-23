@@ -36,10 +36,13 @@ NUM_WORDS = {
     'семи': 7, 'восьми': 8, 'девяти': 9, 'десяти': 10,
 }
 
-NUM = r'(?:\d{1,2}|' + '|'.join(sorted(NUM_WORDS, key=len, reverse=True)) + r')'
-CHILD = (r'(?:welad|awlad|atfal|children|child|kids|kid|أطفال|اطفال|ولاد|أولاد|طفل|اولاد'
+# a number in a message is a whole word: "two kinds" is not two children, and the 2 in
+# "2x2" is not a party. The lookarounds keep the digits and the words inside their own word.
+NUM = r'(?<![\w])(?:\d{1,2}|' + '|'.join(sorted(NUM_WORDS, key=len, reverse=True)) + r')(?![\w])'
+# the same for the noun: "kinds" and "kidding" are not children
+CHILD = (r'(?<![\w])(?:welad|awlad|atfal|children|child|kids|kid|أطفال|اطفال|ولاد|أولاد|طفل|اولاد'
          r'|kinder|kindes|kind|enfants|enfant|bambini|bambino|bimbi|bimbo'
-         r'|ребёнок|ребёнка|ребенок|ребенка|детей|дети)')
+         r'|ребёнок|ребёнка|ребенок|ребенка|детей|дети)(?![\w])')
 ADULT = (r'(?:adults|adult|people|persons|person|pax|بالغين|كبار|أفراد|افراد|اشخاص|أشخاص|نفر'
          r'|erwachsene|erwachsenen|erwachsener|adultes|adulte|adulti|adulto'
          r'|взрослых|взрослые|взрослый|взрослого)')
@@ -119,8 +122,14 @@ def parse_party(message):
                   + r'\s+(?:are|is)?\s*(?:between|من|بين)\s*(\d{1,2})\s*(?:and|to|و|ل)\s*(\d{1,2})', t)
     if m:
         n, lo, hi = number(m.group(1)), int(m.group(2)), int(m.group(3))
-        ages = [None] * n
-        notes.append(f'{n} children, ages given as a range {lo}-{hi}')
+        if hi >= 12:
+            # a range that reaches 12 may hold adults: price them full and ask for the ages
+            ages = [12] * n
+            notes.append(f'{n} children, ages given as a range {lo}-{hi} that reaches 12, '
+                         'so priced as adults until the exact ages are known')
+        else:
+            ages = [None] * n
+            notes.append(f'{n} children, ages given as a range {lo}-{hi}, all under 12')
 
     # children with ages listed: "2 welad 3andohom 5 w 10 sanawat"
     if not ages:
@@ -129,9 +138,14 @@ def parse_party(message):
             n = number(m.group(1))
             found = [int(x) for x in re.findall(r'\d{1,2}', m.group(2)) if int(x) <= 90]
             if found:
-                ages = found[:n] if n else found
                 if n and len(found) < n:
-                    notes.append(f'{n} children named, {len(found)} ages given')
+                    # fewer ages than children: the rest are charged the safe amount, not
+                    # dropped from the price
+                    ages = found[:n] + [None] * (n - len(found))
+                    notes.append(f'{n} children named, {len(found)} ages given, '
+                                 'the rest priced at the safe amount')
+                else:
+                    ages = found[:n] if n else found
             elif n:
                 ages = [None] * n
 

@@ -17,6 +17,7 @@ import os
 import re
 import socket
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -111,11 +112,16 @@ MAX_MESSAGE_CHARS = 2000
 MAX_SESSIONS = 5000
 SESSIONS = {}
 SESSION_ORDER = collections.OrderedDict()
+# the server is threaded: the session store and each session's own state are touched from
+# more than one request, so both are locked. Without this two turns of one conversation can
+# interleave their history and basket, and eviction can raise mid-request.
+STATE_LOCK = threading.Lock()
 
 # per-session rate limit: 30 messages a minute is far above a real conversation and far
 # below what a script needs to burn a day's quota
 RATE_WINDOW_SECONDS = 60
 RATE_MAX_MESSAGES = 30
+RATE_MAX_MESSAGES_PER_ADDRESS = 90
 RATE = {}
 
 
@@ -141,6 +147,22 @@ class UpstreamError(Exception):
     def __init__(self, message, status=502):
         super().__init__(message)
         self.status = status
+
+
+def retry_delay(header, attempt):
+    """Seconds to wait before retrying, from a Retry-After header that may be a date.
+
+    Gateways send either a number of seconds or an HTTP-date; float() on a date raises and
+    the request used to die with a 500. A missing, unparseable or silly value falls back to
+    the backoff, and every answer is clamped to something a person would wait for.
+    """
+    delay = min(20.0, 3.0 * attempt)
+    if header:
+        try:
+            delay = float(header)
+        except (TypeError, ValueError):
+            delay = min(20.0, 3.0 * attempt)
+    return max(0.5, min(delay, 30.0))
 
 
 def call_model(messages, timeout=90, retries=3):
@@ -173,8 +195,7 @@ def call_model(messages, timeout=90, retries=3):
             detail = e.read().decode()[:300]
             if e.code in (429, 500, 502, 503, 504) and attempt < retries:
                 attempt += 1
-                wait = e.headers.get('Retry-After')
-                time.sleep(float(wait) if wait else min(20.0, 3.0 * attempt))
+                time.sleep(retry_delay(e.headers.get('Retry-After'), attempt))
                 continue
             if e.code == 429:
                 raise UpstreamError('The model is rate-limited right now. '
@@ -492,29 +513,44 @@ def remember(state, message, reply, lang, handoff, invoice):
 
 
 def state_for(sid):
-    state = SESSIONS.get(sid)
-    if state is None:
-        state = {'history': [], 'user_texts': [], 'basket': [], 'turns': []}
-        SESSIONS[sid] = state
-    SESSION_ORDER[sid] = time.time()
-    SESSION_ORDER.move_to_end(sid)
-    while len(SESSIONS) > MAX_SESSIONS:
-        old, _ = SESSION_ORDER.popitem(last=False)
-        if old != sid:
-            SESSIONS.pop(old, None)
-    return state
+    with STATE_LOCK:
+        state = SESSIONS.get(sid)
+        if state is None:
+            state = {'history': [], 'user_texts': [], 'basket': [], 'turns': [],
+                     'lock': threading.Lock()}
+            SESSIONS[sid] = state
+        SESSION_ORDER[sid] = time.time()
+        SESSION_ORDER.move_to_end(sid)
+        while len(SESSIONS) > MAX_SESSIONS:
+            old, _ = SESSION_ORDER.popitem(last=False)
+            if old != sid:
+                SESSIONS.pop(old, None)
+        return state
 
 
-def rate_limited(sid):
-    """True when this session has sent more than RATE_MAX_MESSAGES in the window."""
+def rate_limited(*keys):
+    """True when any of these buckets has used up its window.
+
+    A session id is only a cookie: a script that sends no cookie gets a fresh id and a fresh
+    bucket every time, so the limit is also kept per client address. That bucket is wider
+    than a session's, because a household behind one address is still several people.
+    """
     now = time.time()
-    hits = [t for t in RATE.get(sid, []) if now - t < RATE_WINDOW_SECONDS]
-    hits.append(now)
-    RATE[sid] = hits
-    if len(RATE) > MAX_SESSIONS:
-        for k in list(RATE)[:MAX_SESSIONS // 10]:
-            RATE.pop(k, None)
-    return len(hits) > RATE_MAX_MESSAGES
+    limited = False
+    with STATE_LOCK:
+        for i, key in enumerate(keys):
+            if not key:
+                continue          # no cookie yet: the address bucket is the one that counts
+            hits = [t for t in RATE.get(key, []) if now - t < RATE_WINDOW_SECONDS]
+            hits.append(now)
+            RATE[key] = hits
+            cap = RATE_MAX_MESSAGES if i == 0 else RATE_MAX_MESSAGES_PER_ADDRESS
+            if len(hits) > cap:
+                limited = True
+        if len(RATE) > MAX_SESSIONS:
+            for k in list(RATE)[:MAX_SESSIONS // 10]:
+                RATE.pop(k, None)
+    return limited
 
 
 @app.get('/')
@@ -534,20 +570,25 @@ def meta():
 
 @app.post('/api/chat')
 def chat():
-    sid = session.get('sid')
-    if not sid:
-        sid = uuid.uuid4().hex
-        session['sid'] = sid
     data = request.get_json(silent=True) or {}
     message = (data.get('message') or '').strip()
     if not message:
         return jsonify({'error': 'empty message'}), 400
     if len(message) > MAX_MESSAGE_CHARS:
         return jsonify({'error': 'That message is too long. Please shorten it and send again.'}), 400
-    if rate_limited(sid):
+    # the limit is checked before any session state exists, so a cookie-less script gets
+    # nothing for free and cannot evict a real conversation by creating sessions
+    sid = session.get('sid')
+    address = request.remote_addr or 'unknown'
+    if rate_limited(sid or '', address):
         return jsonify({'error': 'Too many messages just now. Wait a minute and try again.'}), 429
+    if not sid:
+        sid = uuid.uuid4().hex
+        session['sid'] = sid
     try:
-        out = respond(state_for(sid), message)
+        state = state_for(sid)
+        with state['lock']:
+            out = respond(state, message)
     except UpstreamError as e:
         return jsonify({'error': str(e)}), e.status
     out['lang_label'] = LANG_LABEL.get(out['lang'], out['lang'])
