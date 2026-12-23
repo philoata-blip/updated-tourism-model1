@@ -17,6 +17,7 @@ import os
 import re
 import socket
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -116,7 +117,14 @@ SESSION_ORDER = collections.OrderedDict()
 # below what a script needs to burn a day's quota
 RATE_WINDOW_SECONDS = 60
 RATE_MAX_MESSAGES = 30
+# a script that drops the cookie gets a fresh session every request, so the session
+# bucket alone stops nothing: each client address and the whole process get a bucket too
+RATE_MAX_PER_IP = int(os.environ.get('RATE_MAX_PER_IP', '60'))
+RATE_MAX_GLOBAL = int(os.environ.get('RATE_MAX_GLOBAL', '300'))
 RATE = {}
+# the server runs threaded: STORE_LOCK guards SESSIONS, SESSION_ORDER and RATE, and each
+# session's own 'lock' keeps two turns of one conversation from interleaving
+STORE_LOCK = threading.Lock()
 
 
 @app.after_request
@@ -504,29 +512,33 @@ def remember(state, message, reply, lang, handoff, invoice):
 
 
 def state_for(sid):
-    state = SESSIONS.get(sid)
-    if state is None:
-        state = {'history': [], 'user_texts': [], 'basket': [], 'turns': []}
-        SESSIONS[sid] = state
-    SESSION_ORDER[sid] = time.time()
-    SESSION_ORDER.move_to_end(sid)
-    while len(SESSIONS) > MAX_SESSIONS:
-        old, _ = SESSION_ORDER.popitem(last=False)
-        if old != sid:
-            SESSIONS.pop(old, None)
-    return state
+    with STORE_LOCK:
+        state = SESSIONS.get(sid)
+        if state is None:
+            state = {'history': [], 'user_texts': [], 'basket': [], 'turns': [],
+                     'lock': threading.Lock()}
+            SESSIONS[sid] = state
+        SESSION_ORDER[sid] = time.time()
+        SESSION_ORDER.move_to_end(sid)
+        while len(SESSIONS) > MAX_SESSIONS:
+            old, _ = SESSION_ORDER.popitem(last=False)
+            if old != sid:
+                SESSIONS.pop(old, None)
+        return state
 
 
-def rate_limited(sid):
-    """True when this session has sent more than RATE_MAX_MESSAGES in the window."""
+def rate_limited(key, limit):
+    """True when bucket `key` has had more than `limit` hits in the window."""
     now = time.time()
-    hits = [t for t in RATE.get(sid, []) if now - t < RATE_WINDOW_SECONDS]
-    hits.append(now)
-    RATE[sid] = hits
-    if len(RATE) > MAX_SESSIONS:
-        for k in list(RATE)[:MAX_SESSIONS // 10]:
-            RATE.pop(k, None)
-    return len(hits) > RATE_MAX_MESSAGES
+    with STORE_LOCK:
+        hits = [t for t in RATE.get(key, []) if now - t < RATE_WINDOW_SECONDS]
+        hits.append(now)
+        RATE[key] = hits
+        if len(RATE) > MAX_SESSIONS:
+            for k in list(RATE)[:MAX_SESSIONS // 10]:
+                if k != 'global':
+                    RATE.pop(k, None)
+        return len(hits) > limit
 
 
 @app.get('/')
@@ -546,20 +558,26 @@ def meta():
 
 @app.post('/api/chat')
 def chat():
-    sid = session.get('sid')
-    if not sid:
-        sid = uuid.uuid4().hex
-        session['sid'] = sid
     data = request.get_json(silent=True) or {}
     message = (data.get('message') or '').strip()
     if not message:
         return jsonify({'error': 'empty message'}), 400
     if len(message) > MAX_MESSAGE_CHARS:
         return jsonify({'error': 'That message is too long. Please shorten it and send again.'}), 400
-    if rate_limited(sid):
+    # limits first, widest bucket to narrowest: a refused request touches no session
+    # and sets no cookie
+    sid = session.get('sid') or uuid.uuid4().hex
+    if (rate_limited('global', RATE_MAX_GLOBAL)
+            or rate_limited('ip:' + (request.remote_addr or '?'), RATE_MAX_PER_IP)
+            or rate_limited('sid:' + sid, RATE_MAX_MESSAGES)):
         return jsonify({'error': 'Too many messages just now. Wait a minute and try again.'}), 429
+    session['sid'] = sid
+    state = state_for(sid)
     try:
-        out = respond(state_for(sid), message)
+        # respond() calls the model for seconds: hold only this session's lock, never
+        # STORE_LOCK, so other sessions keep moving
+        with state['lock']:
+            out = respond(state, message)
     except UpstreamError as e:
         return jsonify({'error': str(e)}), e.status
     out['lang_label'] = LANG_LABEL.get(out['lang'], out['lang'])
@@ -570,7 +588,9 @@ def chat():
 def reset():
     sid = session.get('sid')
     if sid:
-        SESSIONS.pop(sid, None)
+        with STORE_LOCK:
+            SESSIONS.pop(sid, None)
+            SESSION_ORDER.pop(sid, None)
     return jsonify({'ok': True})
 
 
