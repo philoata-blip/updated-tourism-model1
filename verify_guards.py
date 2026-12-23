@@ -35,7 +35,8 @@ print()
 print('--- party arithmetic (the wrong-invoice defect) ---')
 from slots import resolve as slot_resolve
 party_cases = [
-    ('we are 17 people, five of the children are between 2 and 14', 12, 5, 6525, 326, 6851),
+    # a range reaching 12 leaves the ages unknown: no quote, and the note asks for each age
+    ('we are 17 people, five of the children are between 2 and 14', 12, 5, None, None, None),
     ('17 of us including 5 kids', 12, 5, 6525, 326, 6851),
     ('we are 4, two of them children', 2, 2, 1350, 100, 1450),
     ('we are four not two', 4, 0, 1800, 100, 1900),
@@ -48,6 +49,9 @@ for msg, want_adults, want_kids, want_sub, want_fee, want_total in party_cases:
     q = r.get('quote') or {}
     got = (r['adults'], len(r['children']), q.get('subtotal'), q.get('fee'), q.get('total'))
     want = (want_adults, want_kids, want_sub, want_fee, want_total)
+    if want_total is None:
+        got += (any("ask for each child's age" in n for n in r['notes']),)
+        want += (True,)
     print(f'  {msg[:44]:46} {got} {"OK" if got == want else "WRONG want " + str(want)}')
 
 print()

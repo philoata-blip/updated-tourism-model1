@@ -86,9 +86,11 @@ Two smaller things came with it:
 | `verify_guards.py` | 39 checks: the routing table over all 141 turns (4 route, no over-escalation on the routine date change or the price complaint), the total and fee rule, the two false blocks that a real model produced, and the script rule. |
 | `rescore_guards.py` | replays recorded model output through the current guards with no new model calls, so a throttled run still produces a number. Labelled as a replay in its report. |
 
-Party arithmetic is locked down in `verify_guards.py` with exact figures: "17 people, five of
-the children are between 2 and 14" is 12 adults and 5 children, 6,525 subtotal, 326 fee,
-6,851 total, and the guard blocks any reply that states a party the invoice was not built for.
+Party arithmetic is locked down in `verify_guards.py` with exact figures: "17 of us including
+5 kids" is 12 adults and 5 children, 6,525 subtotal, 326 fee, 6,851 total, and the guard blocks
+any reply that states a party the invoice was not built for. "17 people, five of the children
+are between 2 and 14" is still 12 adults and 5 children, but a range that reaches 12 gives no
+quote: the agent asks for each child's age first, and no total or invoice is shown until then.
 
 Run `python3 verify_guards.py` and `python3 verify_validator.py` before trusting a number from
 `harness.py`: they are the two things that can be proven without a key or a network.
