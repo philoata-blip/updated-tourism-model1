@@ -665,18 +665,46 @@ def party_echo(message, reply, ctx, lang):
     if not AMOUNT.search(reply or '') or PARTY_SAID.search(reply or ''):
         return reply
     adults = ctx.get('adults') or 0
-    ages = [a for a in (ctx.get('children') or []) if a]
-    if adults < 1 or not ages:
+    kids = ctx.get('children') or []
+    ages = [a for a in kids if a is not None]
+    if adults < 1 or not kids:
         return reply
-    age = ages[0]
-    tails = {
-        'ar': f'لـ {adults} كبار وطفل {age} سنين.',
-        'en': f'for {adults} adults and a {age}-year-old.',
-        'fr': f'pour {adults} adultes et un enfant de {age} ans.',
-        'it': f'per {adults} adulti e un bambino di {age} anni.',
-        'de': f'für {adults} Erwachsene und ein Kind von {age} Jahren.',
-        'ru': f'для {adults} взрослых и ребёнка {age} лет.',
-    }
+    if len(kids) == 1 and ages:
+        age = ages[0]
+        tails = {
+            'ar': f'لـ {adults} كبار وطفل {age} سنين.',
+            'en': f'for {adults} adults and a {age}-year-old.',
+            'fr': f'pour {adults} adultes et un enfant de {age} ans.',
+            'it': f'per {adults} adulti e un bambino di {age} anni.',
+            'de': f'für {adults} Erwachsene und ein Kind von {age} Jahren.',
+            'ru': f'для {adults} взрослых и ребёнка {age} лет.',
+        }
+    elif len(kids) == 1:
+        return reply
+    else:
+        n = len(kids)
+        known = len(ages) == n
+        word = {'ar': 'و', 'en': 'and', 'fr': 'et', 'it': 'e', 'de': 'und', 'ru': 'и'}
+        w = word.get(lang) or word['en']
+        listed = (', '.join(str(x) for x in ages[:-1]) + f' {w} {ages[-1]}') if len(ages) > 1 else ''
+        if known:
+            tails = {
+                'ar': f'لـ {adults} كبار و{n} أطفال أعمارهم {listed} سنين.',
+                'en': f'for {adults} adults and {n} children aged {listed}.',
+                'fr': f'pour {adults} adultes et {n} enfants de {listed} ans.',
+                'it': f'per {adults} adulti e {n} bambini di {listed} anni.',
+                'de': f'für {adults} Erwachsene und {n} Kinder im Alter von {listed} Jahren.',
+                'ru': f'для {adults} взрослых и {n} детей ({listed} лет).',
+            }
+        else:
+            tails = {
+                'ar': f'لـ {adults} كبار و{n} أطفال.',
+                'en': f'for {adults} adults and {n} children.',
+                'fr': f'pour {adults} adultes et {n} enfants.',
+                'it': f'per {adults} adulti e {n} bambini.',
+                'de': f'für {adults} Erwachsene und {n} Kinder.',
+                'ru': f'для {adults} взрослых и {n} детей.',
+            }
     tail = tails.get(lang) or tails['en']
     return (reply or '').rstrip() + ' ' + tail
 
@@ -834,7 +862,7 @@ def client_reply(message, raw, lang, ctx=None):
                 return out
         order_quote = invoice or verdict.get('order')
         if (order_quote and order_quote.get('lines') and PRICE_WORD.search(message or '')
-                and not re.search(r'(egyptian rate|hotel pickup|no catalogue facts)', reasons)):
+                and not re.search(r'(egyptian rate|no catalogue facts)', reasons)):
             # the model's own arithmetic was refused (measured 22 Dec: it invented a 10%
             # discount on the Abu Simbel party), but the catalogue can price the party it
             # was asked about, so the client gets the catalogue's quote, not a handoff
@@ -844,19 +872,6 @@ def client_reply(message, raw, lang, ctx=None):
         if 'group discount' in reasons:
             # the model asserted a discount the sheet does not have
             out['reply'] = sheet_answer('group_discount', answer_lang(raw, lang)) or verdict['safe_reply']
-        elif 'hotel pickup' in reasons:
-            # the model promised a hotel pickup the catalogue does not carry: answer the
-            # question the client asked from the sheet, and prefer the start_city line
-            # when that is what they asked about
-            prefer = 'start_city' if asks_start_pickup(message) else None
-            subject0 = (ctx.get('subject_items') or ctx.get('items') or [None])[0]
-            if asks_pickup(message) and subject0:
-                out['reply'] = (pickup_answer(subject0, answer_lang(raw, lang))
-                                or verdict['safe_reply'])
-            else:
-                out['reply'] = (topic_answer(message, answer_lang(raw, lang), prefer=prefer)
-                                or sheet_answer('start_city', answer_lang(raw, lang))
-                                or verdict['safe_reply'])
         elif invoice and invoice.get('lines') and numbers_only:
             # the model's figures were wrong; the order's are not
             out['reply'] = invoice_text(invoice, lang, quote=not BOOK_ASK.search(message or ''))
