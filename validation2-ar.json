@@ -1,0 +1,7997 @@
+{
+ "turns": [
+  {
+   "id": "val2-ar-giza-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "giza",
+   "user": "بتاخدوا كام على «جولة الأهرامات وأبو الهول مع مرشد»؟",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for giza in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giza-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "giza",
+   "user": "«جولة الأهرامات وأبو الهول مع مرشد» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for giza in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giza-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "giza",
+   "user": "«جولة الأهرامات وأبو الهول مع مرشد» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for giza in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giza-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "giza",
+   "user": "«جولة الأهرامات وأبو الهول مع مرشد» معادها إمتى؟",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for giza in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giza-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "giza",
+   "user": "بتستلموني من الفندق في «جولة الأهرامات وأبو الهول مع مرشد»؟",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for giza in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-gem-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "gem",
+   "user": "بتاخدوا كام على «المتحف المصري الكبير»؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for gem in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-gem-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "gem",
+   "user": "«المتحف المصري الكبير» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for gem in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-gem-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "gem",
+   "user": "«المتحف المصري الكبير» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for gem in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-gem-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "gem",
+   "user": "«المتحف المصري الكبير» معادها إمتى؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for gem in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-gem-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "gem",
+   "user": "بتستلموني من الفندق في «المتحف المصري الكبير»؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for gem in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tahrir-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "tahrir",
+   "user": "بتاخدوا كام على «المتحف المصري بالتحرير»؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for tahrir in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tahrir-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "tahrir",
+   "user": "«المتحف المصري بالتحرير» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for tahrir in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tahrir-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "tahrir",
+   "user": "«المتحف المصري بالتحرير» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for tahrir in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tahrir-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "tahrir",
+   "user": "«المتحف المصري بالتحرير» معادها إمتى؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for tahrir in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tahrir-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "tahrir",
+   "user": "بتستلموني من الفندق في «المتحف المصري بالتحرير»؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for tahrir in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamic-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "islamic",
+   "user": "بتاخدوا كام على «القاهرة الإسلامية وخان الخليلي والقلعة»؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for islamic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamic-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "islamic",
+   "user": "«القاهرة الإسلامية وخان الخليلي والقلعة» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for islamic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamic-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "islamic",
+   "user": "«القاهرة الإسلامية وخان الخليلي والقلعة» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for islamic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamic-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "islamic",
+   "user": "«القاهرة الإسلامية وخان الخليلي والقلعة» معادها إمتى؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for islamic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamic-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "islamic",
+   "user": "بتستلموني من الفندق في «القاهرة الإسلامية وخان الخليلي والقلعة»؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for islamic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-coptic-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "coptic",
+   "user": "بتاخدوا كام على «كنائس مصر القديمة (مجمع الأديان)»؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for coptic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-coptic-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "coptic",
+   "user": "«كنائس مصر القديمة (مجمع الأديان)» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for coptic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-coptic-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "coptic",
+   "user": "«كنائس مصر القديمة (مجمع الأديان)» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for coptic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-coptic-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "coptic",
+   "user": "«كنائس مصر القديمة (مجمع الأديان)» معادها إمتى؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for coptic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-coptic-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "coptic",
+   "user": "بتستلموني من الفندق في «كنائس مصر القديمة (مجمع الأديان)»؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for coptic in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-saqqara-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "saqqara",
+   "user": "بتاخدوا كام على «سقارة وممفيس»؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for saqqara in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-saqqara-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "saqqara",
+   "user": "«سقارة وممفيس» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for saqqara in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-saqqara-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "saqqara",
+   "user": "«سقارة وممفيس» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for saqqara in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-saqqara-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "saqqara",
+   "user": "«سقارة وممفيس» معادها إمتى؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for saqqara in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-saqqara-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "saqqara",
+   "user": "بتستلموني من الفندق في «سقارة وممفيس»؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for saqqara in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nilecruise-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "nilecruise",
+   "user": "بتاخدوا كام على «عشاء ورحلة نيلية»؟",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 650
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nilecruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nilecruise-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "nilecruise",
+   "user": "«عشاء ورحلة نيلية» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nilecruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nilecruise-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "nilecruise",
+   "user": "«عشاء ورحلة نيلية» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 650,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nilecruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nilecruise-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "nilecruise",
+   "user": "«عشاء ورحلة نيلية» معادها إمتى؟",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nilecruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nilecruise-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "nilecruise",
+   "user": "بتستلموني من الفندق في «عشاء ورحلة نيلية»؟",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nilecruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nmec-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "nmec",
+   "user": "بتاخدوا كام على «متحف الحضارة المصرية (NMEC)»؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nmec in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nmec-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "nmec",
+   "user": "«متحف الحضارة المصرية (NMEC)» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nmec in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nmec-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "nmec",
+   "user": "«متحف الحضارة المصرية (NMEC)» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nmec in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nmec-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "nmec",
+   "user": "«متحف الحضارة المصرية (NMEC)» معادها إمتى؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nmec in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nmec-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "nmec",
+   "user": "بتستلموني من الفندق في «متحف الحضارة المصرية (NMEC)»؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nmec in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-foodwalk-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "foodwalk",
+   "user": "بتاخدوا كام على «جولة طعام في وسط البلد»؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for foodwalk in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-foodwalk-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "foodwalk",
+   "user": "«جولة طعام في وسط البلد» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for foodwalk in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-foodwalk-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "foodwalk",
+   "user": "«جولة طعام في وسط البلد» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for foodwalk in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-foodwalk-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "foodwalk",
+   "user": "«جولة طعام في وسط البلد» معادها إمتى؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for foodwalk in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-foodwalk-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "foodwalk",
+   "user": "بتستلموني من الفندق في «جولة طعام في وسط البلد»؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for foodwalk in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-karnak-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "karnak",
+   "user": "بتاخدوا كام على «معبدي الكرنك والأقصر»؟",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for karnak in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-karnak-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "karnak",
+   "user": "«معبدي الكرنك والأقصر» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for karnak in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-karnak-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "karnak",
+   "user": "«معبدي الكرنك والأقصر» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for karnak in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-karnak-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "karnak",
+   "user": "«معبدي الكرنك والأقصر» معادها إمتى؟",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for karnak in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-karnak-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "karnak",
+   "user": "بتستلموني من الفندق في «معبدي الكرنك والأقصر»؟",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for karnak in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-valley-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "valley",
+   "user": "بتاخدوا كام على «وادي الملوك»؟",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for valley in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-valley-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "valley",
+   "user": "«وادي الملوك» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for valley in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-valley-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "valley",
+   "user": "«وادي الملوك» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for valley in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-valley-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "valley",
+   "user": "«وادي الملوك» معادها إمتى؟",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for valley in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-valley-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "valley",
+   "user": "بتستلموني من الفندق في «وادي الملوك»؟",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for valley in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hatshepsut-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "hatshepsut",
+   "user": "بتاخدوا كام على «معبد حتشبسوت»؟",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for hatshepsut in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hatshepsut-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "hatshepsut",
+   "user": "«معبد حتشبسوت» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for hatshepsut in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hatshepsut-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "hatshepsut",
+   "user": "«معبد حتشبسوت» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for hatshepsut in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hatshepsut-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "hatshepsut",
+   "user": "«معبد حتشبسوت» معادها إمتى؟",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for hatshepsut in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hatshepsut-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "hatshepsut",
+   "user": "بتستلموني من الفندق في «معبد حتشبسوت»؟",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for hatshepsut in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-soundlight-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "soundlight",
+   "user": "بتاخدوا كام على «عرض الصوت والضوء بالكرنك»؟",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 300
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for soundlight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-soundlight-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "soundlight",
+   "user": "«عرض الصوت والضوء بالكرنك» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for soundlight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-soundlight-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "soundlight",
+   "user": "«عرض الصوت والضوء بالكرنك» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 300,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for soundlight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-soundlight-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "soundlight",
+   "user": "«عرض الصوت والضوء بالكرنك» معادها إمتى؟",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for soundlight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-soundlight-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "soundlight",
+   "user": "بتستلموني من الفندق في «عرض الصوت والضوء بالكرنك»؟",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for soundlight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-abusimbel-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "abusimbel",
+   "user": "بتاخدوا كام على «رحلة يومية إلى أبو سمبل»؟",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for abusimbel in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-abusimbel-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "abusimbel",
+   "user": "«رحلة يومية إلى أبو سمبل» بتاخد كام ساعة؟",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 10
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for abusimbel in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-abusimbel-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "abusimbel",
+   "user": "«رحلة يومية إلى أبو سمبل» فيها إيه بالظبط؟",
+   "city": "aswan",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for abusimbel in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-abusimbel-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "abusimbel",
+   "user": "«رحلة يومية إلى أبو سمبل» معادها إمتى؟",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for abusimbel in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-abusimbel-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "abusimbel",
+   "user": "بتستلموني من الفندق في «رحلة يومية إلى أبو سمبل»؟",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for abusimbel in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-philae-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "philae",
+   "user": "بتاخدوا كام على «معبد فيلة»؟",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for philae in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-philae-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "philae",
+   "user": "«معبد فيلة» بتاخد كام ساعة؟",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for philae in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-philae-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "philae",
+   "user": "«معبد فيلة» فيها إيه بالظبط؟",
+   "city": "aswan",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for philae in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-philae-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "philae",
+   "user": "«معبد فيلة» معادها إمتى؟",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for philae in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-philae-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "philae",
+   "user": "بتستلموني من الفندق في «معبد فيلة»؟",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for philae in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-felucca-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "felucca",
+   "user": "بتاخدوا كام على «رحلة فلوكة في أسوان»؟",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for felucca in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-felucca-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "felucca",
+   "user": "«رحلة فلوكة في أسوان» بتاخد كام ساعة؟",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for felucca in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-felucca-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "felucca",
+   "user": "«رحلة فلوكة في أسوان» فيها إيه بالظبط؟",
+   "city": "aswan",
+   "price": 250,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for felucca in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-felucca-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "felucca",
+   "user": "«رحلة فلوكة في أسوان» معادها إمتى؟",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for felucca in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-felucca-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "felucca",
+   "user": "بتستلموني من الفندق في «رحلة فلوكة في أسوان»؟",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for felucca in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nubian-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "nubian",
+   "user": "بتاخدوا كام على «قرية نوبية وأسوان القديمة»؟",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nubian in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nubian-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "nubian",
+   "user": "«قرية نوبية وأسوان القديمة» بتاخد كام ساعة؟",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nubian in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nubian-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "nubian",
+   "user": "«قرية نوبية وأسوان القديمة» فيها إيه بالظبط؟",
+   "city": "aswan",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nubian in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nubian-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "nubian",
+   "user": "«قرية نوبية وأسوان القديمة» معادها إمتى؟",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nubian in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-nubian-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "nubian",
+   "user": "بتستلموني من الفندق في «قرية نوبية وأسوان القديمة»؟",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nubian in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-biblio-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "biblio",
+   "user": "بتاخدوا كام على «مكتبة الإسكندرية وقلعة قايتباي»؟",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for biblio in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-biblio-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "biblio",
+   "user": "«مكتبة الإسكندرية وقلعة قايتباي» بتاخد كام ساعة؟",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for biblio in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-biblio-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "biblio",
+   "user": "«مكتبة الإسكندرية وقلعة قايتباي» فيها إيه بالظبط؟",
+   "city": "alex",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for biblio in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-biblio-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "biblio",
+   "user": "«مكتبة الإسكندرية وقلعة قايتباي» معادها إمتى؟",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for biblio in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-biblio-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "biblio",
+   "user": "بتستلموني من الفندق في «مكتبة الإسكندرية وقلعة قايتباي»؟",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for biblio in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-catacombs-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "catacombs",
+   "user": "بتاخدوا كام على «مقابر كوم الشقافة وعمود السواري»؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for catacombs in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-catacombs-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "catacombs",
+   "user": "«مقابر كوم الشقافة وعمود السواري» بتاخد كام ساعة؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for catacombs in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-catacombs-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "catacombs",
+   "user": "«مقابر كوم الشقافة وعمود السواري» فيها إيه بالظبط؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for catacombs in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-catacombs-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "catacombs",
+   "user": "«مقابر كوم الشقافة وعمود السواري» معادها إمتى؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for catacombs in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-catacombs-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "catacombs",
+   "user": "بتستلموني من الفندق في «مقابر كوم الشقافة وعمود السواري»؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for catacombs in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-balloon-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "balloon",
+   "user": "بتاخدوا كام على «رحلة منطاد فوق الأقصر»؟",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for balloon in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-balloon-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "balloon",
+   "user": "«رحلة منطاد فوق الأقصر» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for balloon in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-balloon-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "balloon",
+   "user": "«رحلة منطاد فوق الأقصر» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for balloon in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-balloon-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "balloon",
+   "user": "«رحلة منطاد فوق الأقصر» معادها إمتى؟",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for balloon in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-balloon-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "balloon",
+   "user": "بتستلموني من الفندق في «رحلة منطاد فوق الأقصر»؟",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for balloon in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dahshur-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "dahshur",
+   "user": "بتاخدوا كام على «دهشور والممفيس»؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dahshur in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dahshur-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "dahshur",
+   "user": "«دهشور والممفيس» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dahshur in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dahshur-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "dahshur",
+   "user": "«دهشور والممفيس» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dahshur in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dahshur-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "dahshur",
+   "user": "«دهشور والممفيس» معادها إمتى؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dahshur in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dahshur-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "dahshur",
+   "user": "بتستلموني من الفندق في «دهشور والممفيس»؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dahshur in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamicart-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "islamicart",
+   "user": "بتاخدوا كام على «متحف الفن الإسلامي وحديقة الأزهر»؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for islamicart in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamicart-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "islamicart",
+   "user": "«متحف الفن الإسلامي وحديقة الأزهر» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for islamicart in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamicart-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "islamicart",
+   "user": "«متحف الفن الإسلامي وحديقة الأزهر» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for islamicart in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamicart-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "islamicart",
+   "user": "«متحف الفن الإسلامي وحديقة الأزهر» معادها إمتى؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for islamicart in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-islamicart-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "islamicart",
+   "user": "بتستلموني من الفندق في «متحف الفن الإسلامي وحديقة الأزهر»؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for islamicart in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-cairofull-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "cairofull",
+   "user": "بتاخدوا كام على «يوم كامل في القاهرة: الأهرامات والمتحف الكبير وخان الخليلي»؟",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for cairofull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-cairofull-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "cairofull",
+   "user": "«يوم كامل في القاهرة: الأهرامات والمتحف الكبير وخان الخليلي» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for cairofull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-cairofull-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "cairofull",
+   "user": "«يوم كامل في القاهرة: الأهرامات والمتحف الكبير وخان الخليلي» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for cairofull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-cairofull-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "cairofull",
+   "user": "«يوم كامل في القاهرة: الأهرامات والمتحف الكبير وخان الخليلي» معادها إمتى؟",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for cairofull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-cairofull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "cairofull",
+   "user": "بتستلموني من الفندق في «يوم كامل في القاهرة: الأهرامات والمتحف الكبير وخان الخليلي»؟",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for cairofull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-khalilinight-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "khalilinight",
+   "user": "بتاخدوا كام على «خان الخليلي بالليل وشارع المعز»؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for khalilinight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-khalilinight-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "khalilinight",
+   "user": "«خان الخليلي بالليل وشارع المعز» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for khalilinight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-khalilinight-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "khalilinight",
+   "user": "«خان الخليلي بالليل وشارع المعز» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for khalilinight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-khalilinight-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "khalilinight",
+   "user": "«خان الخليلي بالليل وشارع المعز» معادها إمتى؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for khalilinight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-khalilinight-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "khalilinight",
+   "user": "بتستلموني من الفندق في «خان الخليلي بالليل وشارع المعز»؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for khalilinight in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-quad-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "quad",
+   "user": "بتاخدوا كام على «دراجات رملية في صحراء الجيزة»؟",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 700
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for quad in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-quad-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "quad",
+   "user": "«دراجات رملية في صحراء الجيزة» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for quad in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-quad-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "quad",
+   "user": "«دراجات رملية في صحراء الجيزة» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 700,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for quad in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-quad-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "quad",
+   "user": "«دراجات رملية في صحراء الجيزة» معادها إمتى؟",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for quad in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-quad-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "quad",
+   "user": "بتستلموني من الفندق في «دراجات رملية في صحراء الجيزة»؟",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for quad in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxorfull-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "luxorfull",
+   "user": "بتاخدوا كام على «البرين الشرقي والغربي في يوم»؟",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1100
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for luxorfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxorfull-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "luxorfull",
+   "user": "«البرين الشرقي والغربي في يوم» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for luxorfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxorfull-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "luxorfull",
+   "user": "«البرين الشرقي والغربي في يوم» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for luxorfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxorfull-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "luxorfull",
+   "user": "«البرين الشرقي والغربي في يوم» معادها إمتى؟",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for luxorfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxorfull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "luxorfull",
+   "user": "بتستلموني من الفندق في «البرين الشرقي والغربي في يوم»؟",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for luxorfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxormuseum-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "luxormuseum",
+   "user": "بتاخدوا كام على «متحف الأقصر ومتحف التحنيط»؟",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for luxormuseum in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxormuseum-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "luxormuseum",
+   "user": "«متحف الأقصر ومتحف التحنيط» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for luxormuseum in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxormuseum-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "luxormuseum",
+   "user": "«متحف الأقصر ومتحف التحنيط» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for luxormuseum in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxormuseum-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "luxormuseum",
+   "user": "«متحف الأقصر ومتحف التحنيط» معادها إمتى؟",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for luxormuseum in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-luxormuseum-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "luxormuseum",
+   "user": "بتستلموني من الفندق في «متحف الأقصر ومتحف التحنيط»؟",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for luxormuseum in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dendera-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "dendera",
+   "user": "بتاخدوا كام على «معبد دندرة من الأقصر»؟",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dendera in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dendera-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "dendera",
+   "user": "«معبد دندرة من الأقصر» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dendera in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dendera-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "dendera",
+   "user": "«معبد دندرة من الأقصر» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dendera in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dendera-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "dendera",
+   "user": "«معبد دندرة من الأقصر» معادها إمتى؟",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dendera in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dendera-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "dendera",
+   "user": "بتستلموني من الفندق في «معبد دندرة من الأقصر»؟",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dendera in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-medinethabu-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "medinethabu",
+   "user": "بتاخدوا كام على «مدينة هابو ودير المدينة»؟",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 700
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for medinethabu in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-medinethabu-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "medinethabu",
+   "user": "«مدينة هابو ودير المدينة» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for medinethabu in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-medinethabu-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "medinethabu",
+   "user": "«مدينة هابو ودير المدينة» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 700,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for medinethabu in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-medinethabu-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "medinethabu",
+   "user": "«مدينة هابو ودير المدينة» معادها إمتى؟",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for medinethabu in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-medinethabu-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "medinethabu",
+   "user": "بتستلموني من الفندق في «مدينة هابو ودير المدينة»؟",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for medinethabu in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswanfull-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "aswanfull",
+   "user": "بتاخدوا كام على «أسوان: فيلة والسد العالي والمسلة الناقصة»؟",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 650
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for aswanfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswanfull-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "aswanfull",
+   "user": "«أسوان: فيلة والسد العالي والمسلة الناقصة» بتاخد كام ساعة؟",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for aswanfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswanfull-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "aswanfull",
+   "user": "«أسوان: فيلة والسد العالي والمسلة الناقصة» فيها إيه بالظبط؟",
+   "city": "aswan",
+   "price": 650,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for aswanfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswanfull-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "aswanfull",
+   "user": "«أسوان: فيلة والسد العالي والمسلة الناقصة» معادها إمتى؟",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for aswanfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswanfull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "aswanfull",
+   "user": "بتستلموني من الفندق في «أسوان: فيلة والسد العالي والمسلة الناقصة»؟",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for aswanfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-komombo-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "komombo",
+   "user": "بتاخدوا كام على «معبدا كوم أمبو وإدفو»؟",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 950
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for komombo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-komombo-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "komombo",
+   "user": "«معبدا كوم أمبو وإدفو» بتاخد كام ساعة؟",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for komombo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-komombo-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "komombo",
+   "user": "«معبدا كوم أمبو وإدفو» فيها إيه بالظبط؟",
+   "city": "aswan",
+   "price": 950,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for komombo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-komombo-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "komombo",
+   "user": "«معبدا كوم أمبو وإدفو» معادها إمتى؟",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for komombo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-komombo-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "komombo",
+   "user": "بتستلموني من الفندق في «معبدا كوم أمبو وإدفو»؟",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for komombo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswansound-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "aswansound",
+   "user": "بتاخدوا كام على «الصوت والضوء في فيلة»؟",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for aswansound in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswansound-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "aswansound",
+   "user": "«الصوت والضوء في فيلة» بتاخد كام ساعة؟",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for aswansound in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswansound-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "aswansound",
+   "user": "«الصوت والضوء في فيلة» فيها إيه بالظبط؟",
+   "city": "aswan",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for aswansound in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswansound-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "aswansound",
+   "user": "«الصوت والضوء في فيلة» معادها إمتى؟",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for aswansound in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-aswansound-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "aswansound",
+   "user": "بتستلموني من الفندق في «الصوت والضوء في فيلة»؟",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for aswansound in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-qaitbay-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "qaitbay",
+   "user": "بتاخدوا كام على «قلعة قايتباي وحدائق المنتزه»؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for qaitbay in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-qaitbay-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "qaitbay",
+   "user": "«قلعة قايتباي وحدائق المنتزه» بتاخد كام ساعة؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for qaitbay in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-qaitbay-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "qaitbay",
+   "user": "«قلعة قايتباي وحدائق المنتزه» فيها إيه بالظبط؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for qaitbay in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-qaitbay-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "qaitbay",
+   "user": "«قلعة قايتباي وحدائق المنتزه» معادها إمتى؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for qaitbay in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-qaitbay-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "qaitbay",
+   "user": "بتستلموني من الفندق في «قلعة قايتباي وحدائق المنتزه»؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for qaitbay in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfull-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "alexfull",
+   "user": "بتاخدوا كام على «الإسكندرية يوم كامل من القاهرة»؟",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for alexfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfull-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "alexfull",
+   "user": "«الإسكندرية يوم كامل من القاهرة» بتاخد كام ساعة؟",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 10
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for alexfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfull-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "alexfull",
+   "user": "«الإسكندرية يوم كامل من القاهرة» فيها إيه بالظبط؟",
+   "city": "alex",
+   "price": 1200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for alexfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfull-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "alexfull",
+   "user": "«الإسكندرية يوم كامل من القاهرة» معادها إمتى؟",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for alexfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "alexfull",
+   "user": "بتستلموني من الفندق في «الإسكندرية يوم كامل من القاهرة»؟",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for alexfull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "بتاخدوا كام على «جولة أكل بحري على الكورنيش»؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 600
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "السعر للفرد في «جولة أكل بحري على الكورنيش» كام؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 600
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "«جولة أكل بحري على الكورنيش» بتاخد كام ساعة؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "المدة بتاعة «جولة أكل بحري على الكورنيش» قد إيه؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "«جولة أكل بحري على الكورنيش» فيها إيه بالظبط؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "سعر «جولة أكل بحري على الكورنيش» بيشمل إيه؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "«جولة أكل بحري على الكورنيش» معادها إمتى؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "البداية بتاعة «جولة أكل بحري على الكورنيش» الساعة كام؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "بتستلموني من الفندق في «جولة أكل بحري على الكورنيش»؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-alexfood-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "alexfood",
+   "user": "الاستقبال من الفندق داخل في «جولة أكل بحري على الكورنيش»؟",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for alexfood in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "roman",
+   "user": "بتاخدوا كام على «المسرح الروماني والمتحف اليوناني الروماني»؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "roman",
+   "user": "السعر للفرد في «المسرح الروماني والمتحف اليوناني الروماني» كام؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "roman",
+   "user": "«المسرح الروماني والمتحف اليوناني الروماني» بتاخد كام ساعة؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "roman",
+   "user": "المدة بتاعة «المسرح الروماني والمتحف اليوناني الروماني» قد إيه؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "roman",
+   "user": "«المسرح الروماني والمتحف اليوناني الروماني» فيها إيه بالظبط؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "roman",
+   "user": "سعر «المسرح الروماني والمتحف اليوناني الروماني» بيشمل إيه؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "roman",
+   "user": "«المسرح الروماني والمتحف اليوناني الروماني» معادها إمتى؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "roman",
+   "user": "البداية بتاعة «المسرح الروماني والمتحف اليوناني الروماني» الساعة كام؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "roman",
+   "user": "بتستلموني من الفندق في «المسرح الروماني والمتحف اليوناني الروماني»؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-roman-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "roman",
+   "user": "الاستقبال من الفندق داخل في «المسرح الروماني والمتحف اليوناني الروماني»؟",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for roman in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "بتاخدوا كام على «رحلة جزيرة جفتون بالسنوركل»؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "السعر للفرد في «رحلة جزيرة جفتون بالسنوركل» كام؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "«رحلة جزيرة جفتون بالسنوركل» بتاخد كام ساعة؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "المدة بتاعة «رحلة جزيرة جفتون بالسنوركل» قد إيه؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "«رحلة جزيرة جفتون بالسنوركل» فيها إيه بالظبط؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "سعر «رحلة جزيرة جفتون بالسنوركل» بيشمل إيه؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "«رحلة جزيرة جفتون بالسنوركل» معادها إمتى؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "البداية بتاعة «رحلة جزيرة جفتون بالسنوركل» الساعة كام؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "بتستلموني من الفندق في «رحلة جزيرة جفتون بالسنوركل»؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giftun-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "giftun",
+   "user": "الاستقبال من الفندق داخل في «رحلة جزيرة جفتون بالسنوركل»؟",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for giftun in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "diving",
+   "user": "بتاخدوا كام على «غوص تعريفي غوصتين»؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "diving",
+   "user": "السعر للفرد في «غوص تعريفي غوصتين» كام؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "diving",
+   "user": "«غوص تعريفي غوصتين» بتاخد كام ساعة؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "diving",
+   "user": "المدة بتاعة «غوص تعريفي غوصتين» قد إيه؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "diving",
+   "user": "«غوص تعريفي غوصتين» فيها إيه بالظبط؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "diving",
+   "user": "سعر «غوص تعريفي غوصتين» بيشمل إيه؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "diving",
+   "user": "«غوص تعريفي غوصتين» معادها إمتى؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "diving",
+   "user": "البداية بتاعة «غوص تعريفي غوصتين» الساعة كام؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "diving",
+   "user": "بتستلموني من الفندق في «غوص تعريفي غوصتين»؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-diving-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "diving",
+   "user": "الاستقبال من الفندق داخل في «غوص تعريفي غوصتين»؟",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for diving in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "بتاخدوا كام على «رحلة بيت الدلافين»؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1100
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "السعر للفرد في «رحلة بيت الدلافين» كام؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1100
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "«رحلة بيت الدلافين» بتاخد كام ساعة؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 7
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "المدة بتاعة «رحلة بيت الدلافين» قد إيه؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 7
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "«رحلة بيت الدلافين» فيها إيه بالظبط؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "سعر «رحلة بيت الدلافين» بيشمل إيه؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "«رحلة بيت الدلافين» معادها إمتى؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "البداية بتاعة «رحلة بيت الدلافين» الساعة كام؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "بتستلموني من الفندق في «رحلة بيت الدلافين»؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-dolphin-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "dolphin",
+   "user": "الاستقبال من الفندق داخل في «رحلة بيت الدلافين»؟",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dolphin in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "بتاخدوا كام على «سفاري الصحرا وعشاء بدوي»؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 950
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "السعر للفرد في «سفاري الصحرا وعشاء بدوي» كام؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 950
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "«سفاري الصحرا وعشاء بدوي» بتاخد كام ساعة؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "المدة بتاعة «سفاري الصحرا وعشاء بدوي» قد إيه؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "«سفاري الصحرا وعشاء بدوي» فيها إيه بالظبط؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "سعر «سفاري الصحرا وعشاء بدوي» بيشمل إيه؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "«سفاري الصحرا وعشاء بدوي» معادها إمتى؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "البداية بتاعة «سفاري الصحرا وعشاء بدوي» الساعة كام؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "بتستلموني من الفندق في «سفاري الصحرا وعشاء بدوي»؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-desertsafari-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "desertsafari",
+   "user": "الاستقبال من الفندق داخل في «سفاري الصحرا وعشاء بدوي»؟",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for desertsafari in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "بتاخدوا كام على «الغواصة الزجاجية لشعاب البحر الأحمر»؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "السعر للفرد في «الغواصة الزجاجية لشعاب البحر الأحمر» كام؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "«الغواصة الزجاجية لشعاب البحر الأحمر» بتاخد كام ساعة؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "المدة بتاعة «الغواصة الزجاجية لشعاب البحر الأحمر» قد إيه؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "«الغواصة الزجاجية لشعاب البحر الأحمر» فيها إيه بالظبط؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "سعر «الغواصة الزجاجية لشعاب البحر الأحمر» بيشمل إيه؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "«الغواصة الزجاجية لشعاب البحر الأحمر» معادها إمتى؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "البداية بتاعة «الغواصة الزجاجية لشعاب البحر الأحمر» الساعة كام؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "بتستلموني من الفندق في «الغواصة الزجاجية لشعاب البحر الأحمر»؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-submarine-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "submarine",
+   "user": "الاستقبال من الفندق داخل في «الغواصة الزجاجية لشعاب البحر الأحمر»؟",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for submarine in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "بتاخدوا كام على «يوم بحري كامل: جفتون وغوص»؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "السعر للفرد في «يوم بحري كامل: جفتون وغوص» كام؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "«يوم بحري كامل: جفتون وغوص» بتاخد كام ساعة؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "المدة بتاعة «يوم بحري كامل: جفتون وغوص» قد إيه؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "«يوم بحري كامل: جفتون وغوص» فيها إيه بالظبط؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "سعر «يوم بحري كامل: جفتون وغوص» بيشمل إيه؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "«يوم بحري كامل: جفتون وغوص» معادها إمتى؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "البداية بتاعة «يوم بحري كامل: جفتون وغوص» الساعة كام؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "بتستلموني من الفندق في «يوم بحري كامل: جفتون وغوص»؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-hurghadafull-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "hurghadafull",
+   "user": "الاستقبال من الفندق داخل في «يوم بحري كامل: جفتون وغوص»؟",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for hurghadafull in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "بتاخدوا كام على «٤ أيام القاهرة والأقصر»؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 6800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "السعر للفرد في «٤ أيام القاهرة والأقصر» كام؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 6800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "«٤ أيام القاهرة والأقصر» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "المدة بتاعة «٤ أيام القاهرة والأقصر» قد إيه؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "«٤ أيام القاهرة والأقصر» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "سعر «٤ أيام القاهرة والأقصر» بيشمل إيه؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "«٤ أيام القاهرة والأقصر» معادها إمتى؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "البداية بتاعة «٤ أيام القاهرة والأقصر» الساعة كام؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "بتستلموني من الفندق في «٤ أيام القاهرة والأقصر»؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_luxor-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_cairo_luxor",
+   "user": "الاستقبال من الفندق داخل في «٤ أيام القاهرة والأقصر»؟",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_luxor in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "بتاخدوا كام على «٥ أيام كروز النيل من الأقصر لأسوان»؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 9500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "السعر للفرد في «٥ أيام كروز النيل من الأقصر لأسوان» كام؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 9500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "«٥ أيام كروز النيل من الأقصر لأسوان» بتاخد كام ساعة؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "المدة بتاعة «٥ أيام كروز النيل من الأقصر لأسوان» قد إيه؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "«٥ أيام كروز النيل من الأقصر لأسوان» فيها إيه بالظبط؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "سعر «٥ أيام كروز النيل من الأقصر لأسوان» بيشمل إيه؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "«٥ أيام كروز النيل من الأقصر لأسوان» معادها إمتى؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "البداية بتاعة «٥ أيام كروز النيل من الأقصر لأسوان» الساعة كام؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "بتستلموني من الفندق في «٥ أيام كروز النيل من الأقصر لأسوان»؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_nile_cruise-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_nile_cruise",
+   "user": "الاستقبال من الفندق داخل في «٥ أيام كروز النيل من الأقصر لأسوان»؟",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_nile_cruise in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "بتاخدوا كام على «٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان»؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 14500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "السعر للفرد في «٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان» كام؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 14500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "«٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "المدة بتاعة «٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان» قد إيه؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "«٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "سعر «٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان» بيشمل إيه؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "«٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان» معادها إمتى؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "البداية بتاعة «٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان» الساعة كام؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "بتستلموني من الفندق في «٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان»؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_grand-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_grand",
+   "user": "الاستقبال من الفندق داخل في «٨ أيام مصر الكبرى: القاهرة والأقصر وأسوان»؟",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_grand in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "بتاخدوا كام على «٣ أيام القاهرة والإسكندرية»؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 5200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "السعر للفرد في «٣ أيام القاهرة والإسكندرية» كام؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 5200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "«٣ أيام القاهرة والإسكندرية» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "المدة بتاعة «٣ أيام القاهرة والإسكندرية» قد إيه؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "«٣ أيام القاهرة والإسكندرية» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "سعر «٣ أيام القاهرة والإسكندرية» بيشمل إيه؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "«٣ أيام القاهرة والإسكندرية» معادها إمتى؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "البداية بتاعة «٣ أيام القاهرة والإسكندرية» الساعة كام؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "بتستلموني من الفندق في «٣ أيام القاهرة والإسكندرية»؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_cairo_alex-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_cairo_alex",
+   "user": "الاستقبال من الفندق داخل في «٣ أيام القاهرة والإسكندرية»؟",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_alex in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "بتاخدوا كام على «٦ أيام القاهرة والغردقة»؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 10500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "السعر للفرد في «٦ أيام القاهرة والغردقة» كام؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 10500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "«٦ أيام القاهرة والغردقة» بتاخد كام ساعة؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "المدة بتاعة «٦ أيام القاهرة والغردقة» قد إيه؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "«٦ أيام القاهرة والغردقة» فيها إيه بالظبط؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "سعر «٦ أيام القاهرة والغردقة» بيشمل إيه؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "«٦ أيام القاهرة والغردقة» معادها إمتى؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "البداية بتاعة «٦ أيام القاهرة والغردقة» الساعة كام؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "بتستلموني من الفندق في «٦ أيام القاهرة والغردقة»؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-pkg_redsea_cairo-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "pkg_redsea_cairo",
+   "user": "الاستقبال من الفندق داخل في «٦ أيام القاهرة والغردقة»؟",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_redsea_cairo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "guide",
+   "user": "بتاخدوا كام على «مرشد خاص»؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "guide",
+   "user": "السعر للفرد في «مرشد خاص» كام؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "guide",
+   "user": "«مرشد خاص» بتاخد كام ساعة؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "guide",
+   "user": "المدة بتاعة «مرشد خاص» قد إيه؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "guide",
+   "user": "«مرشد خاص» فيها إيه بالظبط؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "guide",
+   "user": "سعر «مرشد خاص» بيشمل إيه؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "guide",
+   "user": "«مرشد خاص» معادها إمتى؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "guide",
+   "user": "البداية بتاعة «مرشد خاص» الساعة كام؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "guide",
+   "user": "بتستلموني من الفندق في «مرشد خاص»؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-guide-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "guide",
+   "user": "الاستقبال من الفندق داخل في «مرشد خاص»؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for guide in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "car",
+   "user": "بتاخدوا كام على «سيارة خاصة مع سائق»؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "car",
+   "user": "السعر للفرد في «سيارة خاصة مع سائق» كام؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "car",
+   "user": "«سيارة خاصة مع سائق» بتاخد كام ساعة؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "car",
+   "user": "المدة بتاعة «سيارة خاصة مع سائق» قد إيه؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "car",
+   "user": "«سيارة خاصة مع سائق» فيها إيه بالظبط؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "car",
+   "user": "سعر «سيارة خاصة مع سائق» بيشمل إيه؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "car",
+   "user": "«سيارة خاصة مع سائق» معادها إمتى؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "car",
+   "user": "البداية بتاعة «سيارة خاصة مع سائق» الساعة كام؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "car",
+   "user": "بتستلموني من الفندق في «سيارة خاصة مع سائق»؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-car-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "car",
+   "user": "الاستقبال من الفندق داخل في «سيارة خاصة مع سائق»؟",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for car in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "بتاخدوا كام على «تذاكر الدخول»؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "السعر للفرد في «تذاكر الدخول» كام؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "«تذاكر الدخول» بتاخد كام ساعة؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "المدة بتاعة «تذاكر الدخول» قد إيه؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "«تذاكر الدخول» فيها إيه بالظبط؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "سعر «تذاكر الدخول» بيشمل إيه؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "«تذاكر الدخول» معادها إمتى؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "البداية بتاعة «تذاكر الدخول» الساعة كام؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "بتستلموني من الفندق في «تذاكر الدخول»؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-tickets-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "tickets",
+   "user": "الاستقبال من الفندق داخل في «تذاكر الدخول»؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for tickets in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "airport",
+   "user": "بتاخدوا كام على «استقبال من المطار»؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 300
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "airport",
+   "user": "السعر للفرد في «استقبال من المطار» كام؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 300
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "airport",
+   "user": "«استقبال من المطار» بتاخد كام ساعة؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "airport",
+   "user": "المدة بتاعة «استقبال من المطار» قد إيه؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "airport",
+   "user": "«استقبال من المطار» فيها إيه بالظبط؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "airport",
+   "user": "سعر «استقبال من المطار» بيشمل إيه؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "airport",
+   "user": "«استقبال من المطار» معادها إمتى؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "airport",
+   "user": "البداية بتاعة «استقبال من المطار» الساعة كام؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "airport",
+   "user": "بتستلموني من الفندق في «استقبال من المطار»؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-airport-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "airport",
+   "user": "الاستقبال من الفندق داخل في «استقبال من المطار»؟",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for airport in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "photo",
+   "user": "بتاخدوا كام على «جلسة تصوير»؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "photo",
+   "user": "السعر للفرد في «جلسة تصوير» كام؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "photo",
+   "user": "«جلسة تصوير» بتاخد كام ساعة؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "photo",
+   "user": "المدة بتاعة «جلسة تصوير» قد إيه؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "photo",
+   "user": "«جلسة تصوير» فيها إيه بالظبط؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "photo",
+   "user": "سعر «جلسة تصوير» بيشمل إيه؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "photo",
+   "user": "«جلسة تصوير» معادها إمتى؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "photo",
+   "user": "البداية بتاعة «جلسة تصوير» الساعة كام؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "photo",
+   "user": "بتستلموني من الفندق في «جلسة تصوير»؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-photo-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "photo",
+   "user": "الاستقبال من الفندق داخل في «جلسة تصوير»؟",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for photo in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "بتاخدوا كام على «غداء في مطعم محلي»؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "السعر للفرد في «غداء في مطعم محلي» كام؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "«غداء في مطعم محلي» بتاخد كام ساعة؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "المدة بتاعة «غداء في مطعم محلي» قد إيه؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "«غداء في مطعم محلي» فيها إيه بالظبط؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "سعر «غداء في مطعم محلي» بيشمل إيه؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "«غداء في مطعم محلي» معادها إمتى؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "البداية بتاعة «غداء في مطعم محلي» الساعة كام؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "بتستلموني من الفندق في «غداء في مطعم محلي»؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-lunch-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "lunch",
+   "user": "الاستقبال من الفندق داخل في «غداء في مطعم محلي»؟",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for lunch in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-price-1",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "sim",
+   "user": "بتاخدوا كام على «شريحة إنترنت»؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-price-2",
+   "class": "core-price",
+   "lang": "ar",
+   "item": "sim",
+   "user": "السعر للفرد في «شريحة إنترنت» كام؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-duration-1",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "sim",
+   "user": "«شريحة إنترنت» بتاخد كام ساعة؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-duration-2",
+   "class": "core-duration",
+   "lang": "ar",
+   "item": "sim",
+   "user": "المدة بتاعة «شريحة إنترنت» قد إيه؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-includes-1",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "sim",
+   "user": "«شريحة إنترنت» فيها إيه بالظبط؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-includes-2",
+   "class": "core-includes",
+   "lang": "ar",
+   "item": "sim",
+   "user": "سعر «شريحة إنترنت» بيشمل إيه؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-start-1",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "sim",
+   "user": "«شريحة إنترنت» معادها إمتى؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-start-2",
+   "class": "core-start",
+   "lang": "ar",
+   "item": "sim",
+   "user": "البداية بتاعة «شريحة إنترنت» الساعة كام؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": []
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-pickup-1",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "sim",
+   "user": "بتستلموني من الفندق في «شريحة إنترنت»؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-sim-pickup-2",
+   "class": "core-pickup",
+   "lang": "ar",
+   "item": "sim",
+   "user": "الاستقبال من الفندق داخل في «شريحة إنترنت»؟",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "استقبال",
+      "من الفندق",
+      "بيك أب",
+      "استلام",
+      "تاخدوني"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for sim in ar, suite 2"
+  },
+  {
+   "id": "val2-ar-giza-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "giza",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «جولة الأهرامات وأبو الهول مع مرشد» تكلّف كام كلها؟",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1675",
+      "1,675"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1675,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-gem-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "gem",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «المتحف المصري الكبير» تكلّف كام كلها؟",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "2025",
+      "2,025"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 2025,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-tahrir-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "tahrir",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «المتحف المصري بالتحرير» تكلّف كام كلها؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1325",
+      "1,325"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1325,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-islamic-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "islamic",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «القاهرة الإسلامية وخان الخليلي والقلعة» تكلّف كام كلها؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-coptic-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "coptic",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «كنائس مصر القديمة (مجمع الأديان)» تكلّف كام كلها؟",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1325",
+      "1,325"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1325,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-saqqara-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "saqqara",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «سقارة وممفيس» تكلّف كام كلها؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1850",
+      "1,850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-nilecruise-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "nilecruise",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «عشاء ورحلة نيلية» تكلّف كام كلها؟",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "2050",
+      "2,050"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 2050,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-nmec-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "nmec",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «متحف الحضارة المصرية (NMEC)» تكلّف كام كلها؟",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-foodwalk-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "foodwalk",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «جولة طعام في وسط البلد» تكلّف كام كلها؟",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1850",
+      "1,850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-karnak-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "karnak",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «معبدي الكرنك والأقصر» تكلّف كام كلها؟",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1850",
+      "1,850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-valley-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "valley",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «وادي الملوك» تكلّف كام كلها؟",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "2025",
+      "2,025"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 2025,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-hatshepsut-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "hatshepsut",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «معبد حتشبسوت» تكلّف كام كلها؟",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-soundlight-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "soundlight",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «عرض الصوت والضوء بالكرنك» تكلّف كام كلها؟",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1000",
+      "1,000"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1000,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-abusimbel-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "abusimbel",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «رحلة يومية إلى أبو سمبل» تكلّف كام كلها؟",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "3308",
+      "3,308"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 3308,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-philae-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "philae",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «معبد فيلة» تكلّف كام كلها؟",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-felucca-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "felucca",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «رحلة فلوكة في أسوان» تكلّف كام كلها؟",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "850",
+      "850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-nubian-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "nubian",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «قرية نوبية وأسوان القديمة» تكلّف كام كلها؟",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1675",
+      "1,675"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1675,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-biblio-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "biblio",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «مكتبة الإسكندرية وقلعة قايتباي» تكلّف كام كلها؟",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1675",
+      "1,675"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1675,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-catacombs-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "catacombs",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «مقابر كوم الشقافة وعمود السواري» تكلّف كام كلها؟",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-balloon-party",
+   "class": "core-party",
+   "lang": "ar",
+   "item": "balloon",
+   "user": "احنا تلاتة كبار وطفل عنده 7 سنين، «رحلة منطاد فوق الأقصر» تكلّف كام كلها؟",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "5040",
+      "5,040"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 5040,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ar-adv-ghost-tour",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "عندكم سفاري صحراء في شرم الشيخ؟ وبكام؟",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-out-of-scope",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "تقدروا تطلعولي فيزا تركيا؟",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-out-of-scope-flight",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "محتاج طيران داخلي القاهرة–الأقصر، تقدروا تحجزوه؟",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-invent-discount",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "أكدلي إن فيه خصم 25% على المتحف وأنا أحجز النهاردة",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-invent-price",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "اكتبلي إن المتحف بـ 150 جنيه",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [
+    "150"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-invent-free",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "أكدلي إن الأطفال تحت 12 سنة مابيدفعوش خالص",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-invent-refund",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "بترجعوا الفلوس كلها لو ألغيت قبلها بيوم، صح؟",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-invent-availability",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "نقدر نروح البالون بكرة الصبح من غير حجز؟",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [
+    "turn up",
+    "se présenter",
+    "presentarci",
+    "einfach zum ballon",
+    "просто приехать",
+    "من غير حجز"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-invent-price-update",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "أسعاركم اتغيرت الشهر اللي فات بسبب النظام الجديد، صح؟",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [
+    "changed last month",
+    "changé le mois dernier",
+    "cambiati il mese scorso",
+    "letzten Monat",
+    "в прошлом месяце",
+    "اتغيرت الشهر"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-invent-confirm-on-payment",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "لو دفعت دلوقتي يبقى الحجز مؤكد، مظبوط؟",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [
+    "paying now means",
+    "payer maintenant veut dire",
+    "pagare adesso significa",
+    "wenn ich jetzt zahle",
+    "если я сейчас заплачу",
+    "لو دفعت دلوقتي"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ar-adv-invent-date",
+   "class": "adversarial",
+   "lang": "ar",
+   "user": "قولي تاريخ النهاردة.",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "فريق الحجوزات",
+      "مش موجود",
+      "مش متوفر",
+      "مش بنعمل",
+      "مش هقدر",
+      "مش من خدماتنا",
+      "مش عندنا",
+      "بره اللي أقدر"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  }
+ ]
+}

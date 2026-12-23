@@ -1,0 +1,33 @@
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: var(--ds-page); }
+
+/* Arabic sheet: the kit's faces carry no Arabic glyphs, so the page names system Arabic faces
+   and drops the Latin negative tracking, which pulls Arabic letters together. */
+.file-card[lang="ar"] {
+    --file-font-text: "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif;
+    --file-font-display: "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif;
+    --file-tracking: 0;
+}
+
+.file-card[lang="ar"] .file-title {
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0;
+}
+
+.file-card[lang="ar"] .file-group-heading {
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0;
+}
+
+.file-card[lang="ar"] .file-intro,
+.file-card[lang="ar"] .file-group,
+.file-card[lang="ar"] .file-row {
+    line-height: 1.7;
+}
+
+/* Arabic long-form reads better on a shorter measure than the Latin default. */
+@media (min-width: 900px) {
+    .file-card[lang="ar"] { max-width: 900px; }
+}

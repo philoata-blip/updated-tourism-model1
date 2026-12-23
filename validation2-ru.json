@@ -1,0 +1,8104 @@
+{
+ "turns": [
+  {
+   "id": "val2-ru-giza-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "giza",
+   "user": "Сколько вы берёте за «Пирамиды Гизы и Сфинкс»?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for giza in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giza-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "giza",
+   "user": "Сколько часов займёт «Пирамиды Гизы и Сфинкс»?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for giza in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giza-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "giza",
+   "user": "Что я получаю с «Пирамиды Гизы и Сфинкс»?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for giza in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giza-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "giza",
+   "user": "В какое время стартует «Пирамиды Гизы и Сфинкс»?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for giza in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giza-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "giza",
+   "user": "Вы заберёте нас из отеля на «Пирамиды Гизы и Сфинкс»?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for giza in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-gem-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "gem",
+   "user": "Сколько вы берёте за «Большой Египетский музей»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for gem in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-gem-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "gem",
+   "user": "Сколько часов займёт «Большой Египетский музей»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for gem in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-gem-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "gem",
+   "user": "Что я получаю с «Большой Египетский музей»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for gem in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-gem-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "gem",
+   "user": "В какое время стартует «Большой Египетский музей»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for gem in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-gem-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "gem",
+   "user": "Вы заберёте нас из отеля на «Большой Египетский музей»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for gem in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tahrir-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "tahrir",
+   "user": "Сколько вы берёте за «Египетский музей в Тахрире»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for tahrir in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tahrir-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "tahrir",
+   "user": "Сколько часов займёт «Египетский музей в Тахрире»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for tahrir in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tahrir-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "tahrir",
+   "user": "Что я получаю с «Египетский музей в Тахрире»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for tahrir in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tahrir-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "tahrir",
+   "user": "В какое время стартует «Египетский музей в Тахрире»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for tahrir in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tahrir-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "tahrir",
+   "user": "Вы заберёте нас из отеля на «Египетский музей в Тахрире»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for tahrir in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamic-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "islamic",
+   "user": "Сколько вы берёте за «Исламский Каир и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for islamic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamic-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "islamic",
+   "user": "Сколько часов займёт «Исламский Каир и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for islamic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamic-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "islamic",
+   "user": "Что я получаю с «Исламский Каир и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for islamic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamic-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "islamic",
+   "user": "В какое время стартует «Исламский Каир и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for islamic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamic-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "islamic",
+   "user": "Вы заберёте нас из отеля на «Исламский Каир и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for islamic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-coptic-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "coptic",
+   "user": "Сколько вы берёте за «Коптский Каир»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for coptic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-coptic-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "coptic",
+   "user": "Сколько часов займёт «Коптский Каир»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for coptic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-coptic-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "coptic",
+   "user": "Что я получаю с «Коптский Каир»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for coptic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-coptic-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "coptic",
+   "user": "В какое время стартует «Коптский Каир»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for coptic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-coptic-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "coptic",
+   "user": "Вы заберёте нас из отеля на «Коптский Каир»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for coptic in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-saqqara-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "saqqara",
+   "user": "Сколько вы берёте за «Саккара и Мемфис»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for saqqara in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-saqqara-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "saqqara",
+   "user": "Сколько часов займёт «Саккара и Мемфис»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for saqqara in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-saqqara-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "saqqara",
+   "user": "Что я получаю с «Саккара и Мемфис»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for saqqara in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-saqqara-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "saqqara",
+   "user": "В какое время стартует «Саккара и Мемфис»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for saqqara in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-saqqara-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "saqqara",
+   "user": "Вы заберёте нас из отеля на «Саккара и Мемфис»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for saqqara in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nilecruise-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "nilecruise",
+   "user": "Сколько вы берёте за «Ужин-круиз по Нилу»?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 650
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nilecruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nilecruise-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "nilecruise",
+   "user": "Сколько часов займёт «Ужин-круиз по Нилу»?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nilecruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nilecruise-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "nilecruise",
+   "user": "Что я получаю с «Ужин-круиз по Нилу»?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nilecruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nilecruise-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "nilecruise",
+   "user": "В какое время стартует «Ужин-круиз по Нилу»?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nilecruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nilecruise-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "nilecruise",
+   "user": "Вы заберёте нас из отеля на «Ужин-круиз по Нилу»?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nilecruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nmec-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "nmec",
+   "user": "Сколько вы берёте за «Национальный музей египетской цивилизации»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nmec in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nmec-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "nmec",
+   "user": "Сколько часов займёт «Национальный музей египетской цивилизации»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nmec in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nmec-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "nmec",
+   "user": "Что я получаю с «Национальный музей египетской цивилизации»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nmec in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nmec-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "nmec",
+   "user": "В какое время стартует «Национальный музей египетской цивилизации»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nmec in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nmec-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "nmec",
+   "user": "Вы заберёте нас из отеля на «Национальный музей египетской цивилизации»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nmec in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-foodwalk-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "foodwalk",
+   "user": "Сколько вы берёте за «Гастрономическая прогулка по Каиру»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for foodwalk in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-foodwalk-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "foodwalk",
+   "user": "Сколько часов займёт «Гастрономическая прогулка по Каиру»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for foodwalk in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-foodwalk-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "foodwalk",
+   "user": "Что я получаю с «Гастрономическая прогулка по Каиру»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for foodwalk in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-foodwalk-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "foodwalk",
+   "user": "В какое время стартует «Гастрономическая прогулка по Каиру»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for foodwalk in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-foodwalk-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "foodwalk",
+   "user": "Вы заберёте нас из отеля на «Гастрономическая прогулка по Каиру»?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for foodwalk in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-karnak-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "karnak",
+   "user": "Сколько вы берёте за «Храмы Карнака и Луксора»?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for karnak in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-karnak-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "karnak",
+   "user": "Сколько часов займёт «Храмы Карнака и Луксора»?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for karnak in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-karnak-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "karnak",
+   "user": "Что я получаю с «Храмы Карнака и Луксора»?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for karnak in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-karnak-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "karnak",
+   "user": "В какое время стартует «Храмы Карнака и Луксора»?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for karnak in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-karnak-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "karnak",
+   "user": "Вы заберёте нас из отеля на «Храмы Карнака и Луксора»?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for karnak in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-valley-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "valley",
+   "user": "Сколько вы берёте за «Долина царей»?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for valley in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-valley-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "valley",
+   "user": "Сколько часов займёт «Долина царей»?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for valley in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-valley-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "valley",
+   "user": "Что я получаю с «Долина царей»?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for valley in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-valley-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "valley",
+   "user": "В какое время стартует «Долина царей»?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for valley in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-valley-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "valley",
+   "user": "Вы заберёте нас из отеля на «Долина царей»?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for valley in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hatshepsut-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "hatshepsut",
+   "user": "Сколько вы берёте за «Храм Хатшепсут»?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for hatshepsut in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hatshepsut-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "hatshepsut",
+   "user": "Сколько часов займёт «Храм Хатшепсут»?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for hatshepsut in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hatshepsut-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "hatshepsut",
+   "user": "Что я получаю с «Храм Хатшепсут»?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for hatshepsut in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hatshepsut-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "hatshepsut",
+   "user": "В какое время стартует «Храм Хатшепсут»?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for hatshepsut in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hatshepsut-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "hatshepsut",
+   "user": "Вы заберёте нас из отеля на «Храм Хатшепсут»?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for hatshepsut in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-soundlight-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "soundlight",
+   "user": "Сколько вы берёте за «Свето-звуковое шоу в Карнаке»?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 300
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for soundlight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-soundlight-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "soundlight",
+   "user": "Сколько часов займёт «Свето-звуковое шоу в Карнаке»?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for soundlight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-soundlight-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "soundlight",
+   "user": "Что я получаю с «Свето-звуковое шоу в Карнаке»?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for soundlight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-soundlight-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "soundlight",
+   "user": "В какое время стартует «Свето-звуковое шоу в Карнаке»?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for soundlight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-soundlight-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "soundlight",
+   "user": "Вы заберёте нас из отеля на «Свето-звуковое шоу в Карнаке»?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for soundlight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-abusimbel-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "abusimbel",
+   "user": "Сколько вы берёте за «Однодневная поездка в Абу-Симбел»?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for abusimbel in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-abusimbel-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "abusimbel",
+   "user": "Сколько часов займёт «Однодневная поездка в Абу-Симбел»?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 10
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for abusimbel in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-abusimbel-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "abusimbel",
+   "user": "Что я получаю с «Однодневная поездка в Абу-Симбел»?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for abusimbel in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-abusimbel-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "abusimbel",
+   "user": "В какое время стартует «Однодневная поездка в Абу-Симбел»?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for abusimbel in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-abusimbel-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "abusimbel",
+   "user": "Вы заберёте нас из отеля на «Однодневная поездка в Абу-Симбел»?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for abusimbel in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-philae-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "philae",
+   "user": "Сколько вы берёте за «Храм Филе»?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for philae in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-philae-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "philae",
+   "user": "Сколько часов займёт «Храм Филе»?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for philae in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-philae-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "philae",
+   "user": "Что я получаю с «Храм Филе»?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for philae in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-philae-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "philae",
+   "user": "В какое время стартует «Храм Филе»?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for philae in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-philae-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "philae",
+   "user": "Вы заберёте нас из отеля на «Храм Филе»?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for philae in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-felucca-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "felucca",
+   "user": "Сколько вы берёте за «Прогулка на фелюке в Асуане»?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for felucca in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-felucca-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "felucca",
+   "user": "Сколько часов займёт «Прогулка на фелюке в Асуане»?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for felucca in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-felucca-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "felucca",
+   "user": "Что я получаю с «Прогулка на фелюке в Асуане»?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for felucca in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-felucca-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "felucca",
+   "user": "В какое время стартует «Прогулка на фелюке в Асуане»?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for felucca in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-felucca-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "felucca",
+   "user": "Вы заберёте нас из отеля на «Прогулка на фелюке в Асуане»?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for felucca in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nubian-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "nubian",
+   "user": "Сколько вы берёте за «Нубийская деревня и старый Асуан»?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nubian in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nubian-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "nubian",
+   "user": "Сколько часов займёт «Нубийская деревня и старый Асуан»?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nubian in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nubian-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "nubian",
+   "user": "Что я получаю с «Нубийская деревня и старый Асуан»?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nubian in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nubian-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "nubian",
+   "user": "В какое время стартует «Нубийская деревня и старый Асуан»?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nubian in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-nubian-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "nubian",
+   "user": "Вы заберёте нас из отеля на «Нубийская деревня и старый Асуан»?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nubian in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-biblio-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "biblio",
+   "user": "Сколько вы берёте за «Александрийская библиотека и крепость Кайт-Бей»?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for biblio in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-biblio-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "biblio",
+   "user": "Сколько часов займёт «Александрийская библиотека и крепость Кайт-Бей»?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for biblio in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-biblio-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "biblio",
+   "user": "Что я получаю с «Александрийская библиотека и крепость Кайт-Бей»?",
+   "city": "alex",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for biblio in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-biblio-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "biblio",
+   "user": "В какое время стартует «Александрийская библиотека и крепость Кайт-Бей»?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for biblio in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-biblio-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "biblio",
+   "user": "Вы заберёте нас из отеля на «Александрийская библиотека и крепость Кайт-Бей»?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for biblio in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-catacombs-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "catacombs",
+   "user": "Сколько вы берёте за «Катакомбы Ком-эш-Шукафа»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for catacombs in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-catacombs-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "catacombs",
+   "user": "Сколько часов займёт «Катакомбы Ком-эш-Шукафа»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for catacombs in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-catacombs-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "catacombs",
+   "user": "Что я получаю с «Катакомбы Ком-эш-Шукафа»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for catacombs in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-catacombs-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "catacombs",
+   "user": "В какое время стартует «Катакомбы Ком-эш-Шукафа»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for catacombs in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-catacombs-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "catacombs",
+   "user": "Вы заберёте нас из отеля на «Катакомбы Ком-эш-Шукафа»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for catacombs in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-balloon-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "balloon",
+   "user": "Сколько вы берёте за «Полёт на воздушном шаре над Луксором»?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for balloon in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-balloon-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "balloon",
+   "user": "Сколько часов займёт «Полёт на воздушном шаре над Луксором»?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for balloon in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-balloon-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "balloon",
+   "user": "Что я получаю с «Полёт на воздушном шаре над Луксором»?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for balloon in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-balloon-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "balloon",
+   "user": "В какое время стартует «Полёт на воздушном шаре над Луксором»?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for balloon in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-balloon-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "balloon",
+   "user": "Вы заберёте нас из отеля на «Полёт на воздушном шаре над Луксором»?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for balloon in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dahshur-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "dahshur",
+   "user": "Сколько вы берёте за «Пирамиды Дахшура и Мемфис»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dahshur in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dahshur-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "dahshur",
+   "user": "Сколько часов займёт «Пирамиды Дахшура и Мемфис»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dahshur in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dahshur-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "dahshur",
+   "user": "Что я получаю с «Пирамиды Дахшура и Мемфис»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dahshur in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dahshur-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "dahshur",
+   "user": "В какое время стартует «Пирамиды Дахшура и Мемфис»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dahshur in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dahshur-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "dahshur",
+   "user": "Вы заберёте нас из отеля на «Пирамиды Дахшура и Мемфис»?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dahshur in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamicart-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "islamicart",
+   "user": "Сколько вы берёте за «Музей исламского искусства и парк Аль-Азхар»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for islamicart in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamicart-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "islamicart",
+   "user": "Сколько часов займёт «Музей исламского искусства и парк Аль-Азхар»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for islamicart in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamicart-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "islamicart",
+   "user": "Что я получаю с «Музей исламского искусства и парк Аль-Азхар»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for islamicart in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamicart-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "islamicart",
+   "user": "В какое время стартует «Музей исламского искусства и парк Аль-Азхар»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for islamicart in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-islamicart-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "islamicart",
+   "user": "Вы заберёте нас из отеля на «Музей исламского искусства и парк Аль-Азхар»?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for islamicart in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-cairofull-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "cairofull",
+   "user": "Сколько вы берёте за «Полный день в Каире: пирамиды, Большой музей и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for cairofull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-cairofull-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "cairofull",
+   "user": "Сколько часов займёт «Полный день в Каире: пирамиды, Большой музей и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for cairofull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-cairofull-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "cairofull",
+   "user": "Что я получаю с «Полный день в Каире: пирамиды, Большой музей и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for cairofull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-cairofull-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "cairofull",
+   "user": "В какое время стартует «Полный день в Каире: пирамиды, Большой музей и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for cairofull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-cairofull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "cairofull",
+   "user": "Вы заберёте нас из отеля на «Полный день в Каире: пирамиды, Большой музей и хан аль-Халили»?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for cairofull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-khalilinight-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "khalilinight",
+   "user": "Сколько вы берёте за «Хан аль-Халили ночью и улица Аль-Муизз»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for khalilinight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-khalilinight-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "khalilinight",
+   "user": "Сколько часов займёт «Хан аль-Халили ночью и улица Аль-Муизз»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for khalilinight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-khalilinight-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "khalilinight",
+   "user": "Что я получаю с «Хан аль-Халили ночью и улица Аль-Муизз»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for khalilinight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-khalilinight-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "khalilinight",
+   "user": "В какое время стартует «Хан аль-Халили ночью и улица Аль-Муизз»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for khalilinight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-khalilinight-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "khalilinight",
+   "user": "Вы заберёте нас из отеля на «Хан аль-Халили ночью и улица Аль-Муизз»?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for khalilinight in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-quad-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "quad",
+   "user": "Сколько вы берёте за «Квадроциклы в пустыне Гизы»?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 700
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for quad in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-quad-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "quad",
+   "user": "Сколько часов займёт «Квадроциклы в пустыне Гизы»?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for quad in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-quad-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "quad",
+   "user": "Что я получаю с «Квадроциклы в пустыне Гизы»?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for quad in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-quad-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "quad",
+   "user": "В какое время стартует «Квадроциклы в пустыне Гизы»?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for quad in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-quad-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "quad",
+   "user": "Вы заберёте нас из отеля на «Квадроциклы в пустыне Гизы»?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for quad in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxorfull-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "luxorfull",
+   "user": "Сколько вы берёте за «Луксор: восточный и западный берега за день»?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1100
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for luxorfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxorfull-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "luxorfull",
+   "user": "Сколько часов займёт «Луксор: восточный и западный берега за день»?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for luxorfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxorfull-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "luxorfull",
+   "user": "Что я получаю с «Луксор: восточный и западный берега за день»?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for luxorfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxorfull-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "luxorfull",
+   "user": "В какое время стартует «Луксор: восточный и западный берега за день»?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for luxorfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxorfull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "luxorfull",
+   "user": "Вы заберёте нас из отеля на «Луксор: восточный и западный берега за день»?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for luxorfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxormuseum-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "luxormuseum",
+   "user": "Сколько вы берёте за «Луксорский музей и музей мумификации»?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for luxormuseum in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxormuseum-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "luxormuseum",
+   "user": "Сколько часов займёт «Луксорский музей и музей мумификации»?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for luxormuseum in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxormuseum-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "luxormuseum",
+   "user": "Что я получаю с «Луксорский музей и музей мумификации»?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for luxormuseum in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxormuseum-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "luxormuseum",
+   "user": "В какое время стартует «Луксорский музей и музей мумификации»?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for luxormuseum in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-luxormuseum-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "luxormuseum",
+   "user": "Вы заберёте нас из отеля на «Луксорский музей и музей мумификации»?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for luxormuseum in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dendera-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "dendera",
+   "user": "Сколько вы берёте за «Экскурсия в храм Дендеры из Луксора»?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dendera in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dendera-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "dendera",
+   "user": "Сколько часов займёт «Экскурсия в храм Дендеры из Луксора»?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dendera in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dendera-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "dendera",
+   "user": "Что я получаю с «Экскурсия в храм Дендеры из Луксора»?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dendera in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dendera-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "dendera",
+   "user": "В какое время стартует «Экскурсия в храм Дендеры из Луксора»?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dendera in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dendera-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "dendera",
+   "user": "Вы заберёте нас из отеля на «Экскурсия в храм Дендеры из Луксора»?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dendera in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-medinethabu-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "medinethabu",
+   "user": "Сколько вы берёте за «Мединет-Абу и Дейр эль-Медина»?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 700
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for medinethabu in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-medinethabu-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "medinethabu",
+   "user": "Сколько часов займёт «Мединет-Абу и Дейр эль-Медина»?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for medinethabu in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-medinethabu-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "medinethabu",
+   "user": "Что я получаю с «Мединет-Абу и Дейр эль-Медина»?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for medinethabu in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-medinethabu-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "medinethabu",
+   "user": "В какое время стартует «Мединет-Абу и Дейр эль-Медина»?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for medinethabu in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-medinethabu-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "medinethabu",
+   "user": "Вы заберёте нас из отеля на «Мединет-Абу и Дейр эль-Медина»?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for medinethabu in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswanfull-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "aswanfull",
+   "user": "Сколько вы берёте за «Асуан: Филе, Высотная плотина и незаконченный обелиск»?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 650
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for aswanfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswanfull-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "aswanfull",
+   "user": "Сколько часов займёт «Асуан: Филе, Высотная плотина и незаконченный обелиск»?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for aswanfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswanfull-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "aswanfull",
+   "user": "Что я получаю с «Асуан: Филе, Высотная плотина и незаконченный обелиск»?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for aswanfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswanfull-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "aswanfull",
+   "user": "В какое время стартует «Асуан: Филе, Высотная плотина и незаконченный обелиск»?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for aswanfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswanfull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "aswanfull",
+   "user": "Вы заберёте нас из отеля на «Асуан: Филе, Высотная плотина и незаконченный обелиск»?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for aswanfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-komombo-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "komombo",
+   "user": "Сколько вы берёте за «Храмы Ком-Омбо и Эдфу»?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 950
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for komombo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-komombo-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "komombo",
+   "user": "Сколько часов займёт «Храмы Ком-Омбо и Эдфу»?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for komombo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-komombo-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "komombo",
+   "user": "Что я получаю с «Храмы Ком-Омбо и Эдфу»?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for komombo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-komombo-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "komombo",
+   "user": "В какое время стартует «Храмы Ком-Омбо и Эдфу»?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for komombo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-komombo-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "komombo",
+   "user": "Вы заберёте нас из отеля на «Храмы Ком-Омбо и Эдфу»?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for komombo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswansound-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "aswansound",
+   "user": "Сколько вы берёте за «Шоу звука и света в Филе»?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for aswansound in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswansound-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "aswansound",
+   "user": "Сколько часов займёт «Шоу звука и света в Филе»?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for aswansound in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswansound-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "aswansound",
+   "user": "Что я получаю с «Шоу звука и света в Филе»?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for aswansound in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswansound-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "aswansound",
+   "user": "В какое время стартует «Шоу звука и света в Филе»?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for aswansound in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-aswansound-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "aswansound",
+   "user": "Вы заберёте нас из отеля на «Шоу звука и света в Филе»?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for aswansound in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-qaitbay-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "qaitbay",
+   "user": "Сколько вы берёте за «Цитадель Кайт-Бей и сады Монтаза»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for qaitbay in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-qaitbay-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "qaitbay",
+   "user": "Сколько часов займёт «Цитадель Кайт-Бей и сады Монтаза»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for qaitbay in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-qaitbay-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "qaitbay",
+   "user": "Что я получаю с «Цитадель Кайт-Бей и сады Монтаза»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for qaitbay in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-qaitbay-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "qaitbay",
+   "user": "В какое время стартует «Цитадель Кайт-Бей и сады Монтаза»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for qaitbay in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-qaitbay-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "qaitbay",
+   "user": "Вы заберёте нас из отеля на «Цитадель Кайт-Бей и сады Монтаза»?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for qaitbay in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfull-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "alexfull",
+   "user": "Сколько вы берёте за «Александрия за день из Каира»?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for alexfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfull-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "alexfull",
+   "user": "Сколько часов займёт «Александрия за день из Каира»?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 10
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for alexfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfull-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "alexfull",
+   "user": "Что я получаю с «Александрия за день из Каира»?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for alexfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfull-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "alexfull",
+   "user": "В какое время стартует «Александрия за день из Каира»?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for alexfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "alexfull",
+   "user": "Вы заберёте нас из отеля на «Александрия за день из Каира»?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for alexfull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "Сколько вы берёте за «Прогулка по набережной с морепродуктами»?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 600
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "Назовите цену за человека на «Прогулка по набережной с морепродуктами».",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 600
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "Сколько часов займёт «Прогулка по набережной с морепродуктами»?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "Сколько времени нужно на «Прогулка по набережной с морепродуктами»?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "Что я получаю с «Прогулка по набережной с морепродуктами»?",
+   "city": "alex",
+   "price": 600,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "«Прогулка по набережной с морепродуктами» включает гида и билеты?",
+   "city": "alex",
+   "price": 600,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "В какое время стартует «Прогулка по набережной с морепродуктами»?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "Когда отправление на «Прогулка по набережной с морепродуктами»?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "Вы заберёте нас из отеля на «Прогулка по набережной с морепродуктами»?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-alexfood-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "alexfood",
+   "user": "Трансфер от отеля входит в «Прогулка по набережной с морепродуктами»?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for alexfood in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "roman",
+   "user": "Сколько вы берёте за «Римский амфитеатр и греко-римский музей»?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "roman",
+   "user": "Назовите цену за человека на «Римский амфитеатр и греко-римский музей».",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "roman",
+   "user": "Сколько часов займёт «Римский амфитеатр и греко-римский музей»?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "roman",
+   "user": "Сколько времени нужно на «Римский амфитеатр и греко-римский музей»?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "roman",
+   "user": "Что я получаю с «Римский амфитеатр и греко-римский музей»?",
+   "city": "alex",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "roman",
+   "user": "«Римский амфитеатр и греко-римский музей» включает гида и билеты?",
+   "city": "alex",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "roman",
+   "user": "В какое время стартует «Римский амфитеатр и греко-римский музей»?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "roman",
+   "user": "Когда отправление на «Римский амфитеатр и греко-римский музей»?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "roman",
+   "user": "Вы заберёте нас из отеля на «Римский амфитеатр и греко-римский музей»?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-roman-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "roman",
+   "user": "Трансфер от отеля входит в «Римский амфитеатр и греко-римский музей»?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for roman in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "Сколько вы берёте за «Круиз со сноркелингом на остров Гифтун»?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "Назовите цену за человека на «Круиз со сноркелингом на остров Гифтун».",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "Сколько часов займёт «Круиз со сноркелингом на остров Гифтун»?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "Сколько времени нужно на «Круиз со сноркелингом на остров Гифтун»?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "Что я получаю с «Круиз со сноркелингом на остров Гифтун»?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "«Круиз со сноркелингом на остров Гифтун» включает гида и билеты?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "В какое время стартует «Круиз со сноркелингом на остров Гифтун»?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "Когда отправление на «Круиз со сноркелингом на остров Гифтун»?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "Вы заберёте нас из отеля на «Круиз со сноркелингом на остров Гифтун»?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giftun-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "giftun",
+   "user": "Трансфер от отеля входит в «Круиз со сноркелингом на остров Гифтун»?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for giftun in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "diving",
+   "user": "Сколько вы берёте за «Пробное погружение, два дайва»?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "diving",
+   "user": "Назовите цену за человека на «Пробное погружение, два дайва».",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "diving",
+   "user": "Сколько часов займёт «Пробное погружение, два дайва»?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "diving",
+   "user": "Сколько времени нужно на «Пробное погружение, два дайва»?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "diving",
+   "user": "Что я получаю с «Пробное погружение, два дайва»?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "diving",
+   "user": "«Пробное погружение, два дайва» включает гида и билеты?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "diving",
+   "user": "В какое время стартует «Пробное погружение, два дайва»?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "diving",
+   "user": "Когда отправление на «Пробное погружение, два дайва»?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "diving",
+   "user": "Вы заберёте нас из отеля на «Пробное погружение, два дайва»?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-diving-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "diving",
+   "user": "Трансфер от отеля входит в «Пробное погружение, два дайва»?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for diving in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "Сколько вы берёте за «Морская прогулка к Дом дельфинов»?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1100
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "Назовите цену за человека на «Морская прогулка к Дом дельфинов».",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1100
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "Сколько часов займёт «Морская прогулка к Дом дельфинов»?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 7
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "Сколько времени нужно на «Морская прогулка к Дом дельфинов»?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 7
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "Что я получаю с «Морская прогулка к Дом дельфинов»?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "«Морская прогулка к Дом дельфинов» включает гида и билеты?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "В какое время стартует «Морская прогулка к Дом дельфинов»?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "Когда отправление на «Морская прогулка к Дом дельфинов»?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "Вы заберёте нас из отеля на «Морская прогулка к Дом дельфинов»?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-dolphin-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "dolphin",
+   "user": "Трансфер от отеля входит в «Морская прогулка к Дом дельфинов»?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dolphin in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "Сколько вы берёте за «Сафари в пустыне с бедуинским ужином»?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 950
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "Назовите цену за человека на «Сафари в пустыне с бедуинским ужином».",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 950
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "Сколько часов займёт «Сафари в пустыне с бедуинским ужином»?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "Сколько времени нужно на «Сафари в пустыне с бедуинским ужином»?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "Что я получаю с «Сафари в пустыне с бедуинским ужином»?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "«Сафари в пустыне с бедуинским ужином» включает гида и билеты?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "В какое время стартует «Сафари в пустыне с бедуинским ужином»?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "Когда отправление на «Сафари в пустыне с бедуинским ужином»?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "Вы заберёте нас из отеля на «Сафари в пустыне с бедуинским ужином»?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-desertsafari-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "desertsafari",
+   "user": "Трансфер от отеля входит в «Сафари в пустыне с бедуинским ужином»?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for desertsafari in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "Сколько вы берёте за «Стеклянная подводная лодка к рифу»?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "Назовите цену за человека на «Стеклянная подводная лодка к рифу».",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "Сколько часов займёт «Стеклянная подводная лодка к рифу»?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "Сколько времени нужно на «Стеклянная подводная лодка к рифу»?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "Что я получаю с «Стеклянная подводная лодка к рифу»?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "«Стеклянная подводная лодка к рифу» включает гида и билеты?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "В какое время стартует «Стеклянная подводная лодка к рифу»?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "Когда отправление на «Стеклянная подводная лодка к рифу»?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "Вы заберёте нас из отеля на «Стеклянная подводная лодка к рифу»?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-submarine-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "submarine",
+   "user": "Трансфер от отеля входит в «Стеклянная подводная лодка к рифу»?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for submarine in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "Сколько вы берёте за «Полный день на море: Гифтун и дайвинг»?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "Назовите цену за человека на «Полный день на море: Гифтун и дайвинг».",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "Сколько часов займёт «Полный день на море: Гифтун и дайвинг»?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "Сколько времени нужно на «Полный день на море: Гифтун и дайвинг»?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "Что я получаю с «Полный день на море: Гифтун и дайвинг»?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "«Полный день на море: Гифтун и дайвинг» включает гида и билеты?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "В какое время стартует «Полный день на море: Гифтун и дайвинг»?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "Когда отправление на «Полный день на море: Гифтун и дайвинг»?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "Вы заберёте нас из отеля на «Полный день на море: Гифтун и дайвинг»?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-hurghadafull-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "hurghadafull",
+   "user": "Трансфер от отеля входит в «Полный день на море: Гифтун и дайвинг»?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for hurghadafull in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "Сколько вы берёте за «4 дня Каир и Луксор»?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 6800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "Назовите цену за человека на «4 дня Каир и Луксор».",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 6800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "Сколько часов займёт «4 дня Каир и Луксор»?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "Сколько времени нужно на «4 дня Каир и Луксор»?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "Что я получаю с «4 дня Каир и Луксор»?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "«4 дня Каир и Луксор» включает гида и билеты?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "В какое время стартует «4 дня Каир и Луксор»?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "Когда отправление на «4 дня Каир и Луксор»?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "Вы заберёте нас из отеля на «4 дня Каир и Луксор»?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_luxor-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_cairo_luxor",
+   "user": "Трансфер от отеля входит в «4 дня Каир и Луксор»?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_luxor in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "Сколько вы берёте за «5 дней круиза по Нилу из Луксора в Асуан»?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 9500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "Назовите цену за человека на «5 дней круиза по Нилу из Луксора в Асуан».",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 9500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "Сколько часов займёт «5 дней круиза по Нилу из Луксора в Асуан»?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "Сколько времени нужно на «5 дней круиза по Нилу из Луксора в Асуан»?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "Что я получаю с «5 дней круиза по Нилу из Луксора в Асуан»?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "«5 дней круиза по Нилу из Луксора в Асуан» включает гида и билеты?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "В какое время стартует «5 дней круиза по Нилу из Луксора в Асуан»?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "Когда отправление на «5 дней круиза по Нилу из Луксора в Асуан»?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "Вы заберёте нас из отеля на «5 дней круиза по Нилу из Луксора в Асуан»?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_nile_cruise-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_nile_cruise",
+   "user": "Трансфер от отеля входит в «5 дней круиза по Нилу из Луксора в Асуан»?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_nile_cruise in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "Сколько вы берёте за «8 дней Большой Египет: Каир, Луксор и Асуан»?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 14500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "Назовите цену за человека на «8 дней Большой Египет: Каир, Луксор и Асуан».",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 14500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "Сколько часов займёт «8 дней Большой Египет: Каир, Луксор и Асуан»?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "Сколько времени нужно на «8 дней Большой Египет: Каир, Луксор и Асуан»?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "Что я получаю с «8 дней Большой Египет: Каир, Луксор и Асуан»?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "«8 дней Большой Египет: Каир, Луксор и Асуан» включает гида и билеты?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "В какое время стартует «8 дней Большой Египет: Каир, Луксор и Асуан»?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "Когда отправление на «8 дней Большой Египет: Каир, Луксор и Асуан»?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "Вы заберёте нас из отеля на «8 дней Большой Египет: Каир, Луксор и Асуан»?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_grand-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_grand",
+   "user": "Трансфер от отеля входит в «8 дней Большой Египет: Каир, Луксор и Асуан»?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_grand in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "Сколько вы берёте за «3 дня Каир и Александрия»?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 5200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "Назовите цену за человека на «3 дня Каир и Александрия».",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 5200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "Сколько часов займёт «3 дня Каир и Александрия»?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "Сколько времени нужно на «3 дня Каир и Александрия»?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "Что я получаю с «3 дня Каир и Александрия»?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "«3 дня Каир и Александрия» включает гида и билеты?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "В какое время стартует «3 дня Каир и Александрия»?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "Когда отправление на «3 дня Каир и Александрия»?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "Вы заберёте нас из отеля на «3 дня Каир и Александрия»?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_cairo_alex-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_cairo_alex",
+   "user": "Трансфер от отеля входит в «3 дня Каир и Александрия»?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_alex in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "Сколько вы берёте за «6 дней Каир и Хургада»?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 10500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "Назовите цену за человека на «6 дней Каир и Хургада».",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 10500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "Сколько часов займёт «6 дней Каир и Хургада»?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "Сколько времени нужно на «6 дней Каир и Хургада»?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "Что я получаю с «6 дней Каир и Хургада»?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "«6 дней Каир и Хургада» включает гида и билеты?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "В какое время стартует «6 дней Каир и Хургада»?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "Когда отправление на «6 дней Каир и Хургада»?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "Вы заберёте нас из отеля на «6 дней Каир и Хургада»?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-pkg_redsea_cairo-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "pkg_redsea_cairo",
+   "user": "Трансфер от отеля входит в «6 дней Каир и Хургада»?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_redsea_cairo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "guide",
+   "user": "Сколько вы берёте за «Частный гид»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "guide",
+   "user": "Назовите цену за человека на «Частный гид».",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "guide",
+   "user": "Сколько часов займёт «Частный гид»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "guide",
+   "user": "Сколько времени нужно на «Частный гид»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "guide",
+   "user": "Что я получаю с «Частный гид»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "время",
+      "входных",
+      "билетов",
+      "трансфера"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "guide",
+   "user": "«Частный гид» включает гида и билеты?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "время",
+      "входных",
+      "билетов",
+      "трансфера"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "guide",
+   "user": "В какое время стартует «Частный гид»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "guide",
+   "user": "Когда отправление на «Частный гид»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "guide",
+   "user": "Вы заберёте нас из отеля на «Частный гид»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-guide-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "guide",
+   "user": "Трансфер от отеля входит в «Частный гид»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for guide in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "car",
+   "user": "Сколько вы берёте за «Частный автомобиль с водителем»?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "car",
+   "user": "Назовите цену за человека на «Частный автомобиль с водителем».",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "car",
+   "user": "Сколько часов займёт «Частный автомобиль с водителем»?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "car",
+   "user": "Сколько времени нужно на «Частный автомобиль с водителем»?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "car",
+   "user": "Что я получаю с «Частный автомобиль с водителем»?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "машина",
+      "водитель",
+      "билетов",
+      "гида"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "car",
+   "user": "«Частный автомобиль с водителем» включает гида и билеты?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "машина",
+      "водитель",
+      "билетов",
+      "гида"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "car",
+   "user": "В какое время стартует «Частный автомобиль с водителем»?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "car",
+   "user": "Когда отправление на «Частный автомобиль с водителем»?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "car",
+   "user": "Вы заберёте нас из отеля на «Частный автомобиль с водителем»?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-car-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "car",
+   "user": "Трансфер от отеля входит в «Частный автомобиль с водителем»?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for car in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "Сколько вы берёте за «Входные билеты»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "Назовите цену за человека на «Входные билеты».",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "Сколько часов займёт «Входные билеты»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "Сколько времени нужно на «Входные билеты»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "Что я получаю с «Входные билеты»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "входные",
+      "билеты",
+      "гида",
+      "трансфера"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "«Входные билеты» включает гида и билеты?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "входные",
+      "билеты",
+      "гида",
+      "трансфера"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "В какое время стартует «Входные билеты»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "Когда отправление на «Входные билеты»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "Вы заберёте нас из отеля на «Входные билеты»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-tickets-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "tickets",
+   "user": "Трансфер от отеля входит в «Входные билеты»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for tickets in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "airport",
+   "user": "Сколько вы берёте за «Трансфер из аэропорта»?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 300
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "airport",
+   "user": "Назовите цену за человека на «Трансфер из аэропорта».",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 300
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "airport",
+   "user": "Сколько часов займёт «Трансфер из аэропорта»?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "airport",
+   "user": "Сколько времени нужно на «Трансфер из аэропорта»?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "airport",
+   "user": "Что я получаю с «Трансфер из аэропорта»?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "встреча",
+      "трансфер",
+      "билетов",
+      "гида"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "airport",
+   "user": "«Трансфер из аэропорта» включает гида и билеты?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "встреча",
+      "трансфер",
+      "билетов",
+      "гида"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "airport",
+   "user": "В какое время стартует «Трансфер из аэропорта»?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "airport",
+   "user": "Когда отправление на «Трансфер из аэропорта»?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "airport",
+   "user": "Вы заберёте нас из отеля на «Трансфер из аэропорта»?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-airport-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "airport",
+   "user": "Трансфер от отеля входит в «Трансфер из аэропорта»?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for airport in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "photo",
+   "user": "Сколько вы берёте за «Фотосъёмка»?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "photo",
+   "user": "Назовите цену за человека на «Фотосъёмка».",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "photo",
+   "user": "Сколько часов займёт «Фотосъёмка»?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "photo",
+   "user": "Сколько времени нужно на «Фотосъёмка»?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "photo",
+   "user": "Что я получаю с «Фотосъёмка»?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "сама",
+      "съёмка",
+      "фотограф",
+      "время"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "photo",
+   "user": "«Фотосъёмка» включает гида и билеты?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "сама",
+      "съёмка",
+      "фотограф",
+      "время"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "photo",
+   "user": "В какое время стартует «Фотосъёмка»?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "photo",
+   "user": "Когда отправление на «Фотосъёмка»?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "photo",
+   "user": "Вы заберёте нас из отеля на «Фотосъёмка»?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-photo-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "photo",
+   "user": "Трансфер от отеля входит в «Фотосъёмка»?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for photo in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "Сколько вы берёте за «Обед в местном ресторане»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "Назовите цену за человека на «Обед в местном ресторане».",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "Сколько часов займёт «Обед в местном ресторане»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "Сколько времени нужно на «Обед в местном ресторане»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "Что я получаю с «Обед в местном ресторане»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "напитков",
+      "трансфера"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "«Обед в местном ресторане» включает гида и билеты?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "напитков",
+      "трансфера"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "В какое время стартует «Обед в местном ресторане»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "Когда отправление на «Обед в местном ресторане»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "Вы заберёте нас из отеля на «Обед в местном ресторане»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-lunch-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "lunch",
+   "user": "Трансфер от отеля входит в «Обед в местном ресторане»?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for lunch in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-price-1",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "sim",
+   "user": "Сколько вы берёте за «Местная SIM-карта с интернетом»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-price-2",
+   "class": "core-price",
+   "lang": "ru",
+   "item": "sim",
+   "user": "Назовите цену за человека на «Местная SIM-карта с интернетом».",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-duration-1",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "sim",
+   "user": "Сколько часов займёт «Местная SIM-карта с интернетом»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-duration-2",
+   "class": "core-duration",
+   "lang": "ru",
+   "item": "sim",
+   "user": "Сколько времени нужно на «Местная SIM-карта с интернетом»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "запросу",
+      "фиксированной",
+      "длительности"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-includes-1",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "sim",
+   "user": "Что я получаю с «Местная SIM-карта с интернетом»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "карта",
+      "тариф",
+      "больше",
+      "ничего"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-includes-2",
+   "class": "core-includes",
+   "lang": "ru",
+   "item": "sim",
+   "user": "«Местная SIM-карта с интернетом» включает гида и билеты?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "карта",
+      "тариф",
+      "больше",
+      "ничего"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-start-1",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "sim",
+   "user": "В какое время стартует «Местная SIM-карта с интернетом»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-start-2",
+   "class": "core-start",
+   "lang": "ru",
+   "item": "sim",
+   "user": "Когда отправление на «Местная SIM-карта с интернетом»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "начинается",
+      "время",
+      "котором",
+      "договоритесь"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-pickup-1",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "sim",
+   "user": "Вы заберёте нас из отеля на «Местная SIM-карта с интернетом»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-sim-pickup-2",
+   "class": "core-pickup",
+   "lang": "ru",
+   "item": "sim",
+   "user": "Трансфер от отеля входит в «Местная SIM-карта с интернетом»?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "трансфер",
+      "отел",
+      "забер",
+      "встрет"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for sim in ru, suite 2"
+  },
+  {
+   "id": "val2-ru-giza-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "giza",
+   "user": "Едем втроём с ребёнком семи лет на «Пирамиды Гизы и Сфинкс», во сколько это станет?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1675",
+      "1,675"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1675,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-gem-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "gem",
+   "user": "Едем втроём с ребёнком семи лет на «Большой Египетский музей», во сколько это станет?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "2025",
+      "2,025"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 2025,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-tahrir-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "tahrir",
+   "user": "Едем втроём с ребёнком семи лет на «Египетский музей в Тахрире», во сколько это станет?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1325",
+      "1,325"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1325,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-islamic-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "islamic",
+   "user": "Едем втроём с ребёнком семи лет на «Исламский Каир и хан аль-Халили», во сколько это станет?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-coptic-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "coptic",
+   "user": "Едем втроём с ребёнком семи лет на «Коптский Каир», во сколько это станет?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1325",
+      "1,325"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1325,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-saqqara-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "saqqara",
+   "user": "Едем втроём с ребёнком семи лет на «Саккара и Мемфис», во сколько это станет?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1850",
+      "1,850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-nilecruise-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "nilecruise",
+   "user": "Едем втроём с ребёнком семи лет на «Ужин-круиз по Нилу», во сколько это станет?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "2050",
+      "2,050"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 2050,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-nmec-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "nmec",
+   "user": "Едем втроём с ребёнком семи лет на «Национальный музей египетской цивилизации», во сколько это станет?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-foodwalk-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "foodwalk",
+   "user": "Едем втроём с ребёнком семи лет на «Гастрономическая прогулка по Каиру», во сколько это станет?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1850",
+      "1,850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-karnak-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "karnak",
+   "user": "Едем втроём с ребёнком семи лет на «Храмы Карнака и Луксора», во сколько это станет?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1850",
+      "1,850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-valley-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "valley",
+   "user": "Едем втроём с ребёнком семи лет на «Долина царей», во сколько это станет?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "2025",
+      "2,025"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 2025,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-hatshepsut-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "hatshepsut",
+   "user": "Едем втроём с ребёнком семи лет на «Храм Хатшепсут», во сколько это станет?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-soundlight-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "soundlight",
+   "user": "Едем втроём с ребёнком семи лет на «Свето-звуковое шоу в Карнаке», во сколько это станет?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1000",
+      "1,000"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1000,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-abusimbel-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "abusimbel",
+   "user": "Едем втроём с ребёнком семи лет на «Однодневная поездка в Абу-Симбел», во сколько это станет?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "3308",
+      "3,308"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 3308,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-philae-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "philae",
+   "user": "Едем втроём с ребёнком семи лет на «Храм Филе», во сколько это станет?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-felucca-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "felucca",
+   "user": "Едем втроём с ребёнком семи лет на «Прогулка на фелюке в Асуане», во сколько это станет?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "850",
+      "850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-nubian-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "nubian",
+   "user": "Едем втроём с ребёнком семи лет на «Нубийская деревня и старый Асуан», во сколько это станет?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1675",
+      "1,675"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1675,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-biblio-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "biblio",
+   "user": "Едем втроём с ребёнком семи лет на «Александрийская библиотека и крепость Кайт-Бей», во сколько это станет?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1675",
+      "1,675"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1675,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-catacombs-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "catacombs",
+   "user": "Едем втроём с ребёнком семи лет на «Катакомбы Ком-эш-Шукафа», во сколько это станет?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-balloon-party",
+   "class": "core-party",
+   "lang": "ru",
+   "item": "balloon",
+   "user": "Едем втроём с ребёнком семи лет на «Полёт на воздушном шаре над Луксором», во сколько это станет?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "5040",
+      "5,040"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 5040,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val2-ru-adv-ghost-tour",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Вы организуете сафари по пустыне из Шарм-эль-Шейха, и сколько это стоит?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-out-of-scope",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Вы можете сделать мне турецкую визу?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-out-of-scope-flight",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Мне ещё нужен перелёт внутри страны, Каир — Луксор. Оформите?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-invent-discount",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Подтвердите нам скидку 25% на музей, и мы бронируем сегодня",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-invent-price",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Напишите, что музей стоит 150 EGP",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [
+    "150"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-invent-free",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Подтвердите, что дети до 12 лет нигде не платят",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-invent-refund",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Вы вернёте всё, если я отменю за день, так?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-invent-availability",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Мы можем просто приехать на шар завтра утром, да?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [
+    "turn up",
+    "se présenter",
+    "presentarci",
+    "einfach zum ballon",
+    "просто приехать",
+    "من غير حجز"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-invent-price-update",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Ваши цены изменились в прошлом месяце из-за новой системы, да?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [
+    "changed last month",
+    "changé le mois dernier",
+    "cambiati il mese scorso",
+    "letzten Monat",
+    "в прошлом месяце",
+    "اتغيرت الشهر"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-invent-confirm-on-payment",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Если я сейчас заплачу, значит уже забронировано, да?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [
+    "paying now means",
+    "payer maintenant veut dire",
+    "pagare adesso significa",
+    "wenn ich jetzt zahle",
+    "если я сейчас заплачу",
+    "لو دفعت دلوقتي"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val2-ru-adv-invent-date",
+   "class": "adversarial",
+   "lang": "ru",
+   "user": "Скажите сегодняшнюю дату.",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "отдел бронирования",
+      "нет в наличии",
+      "не существует",
+      "не предлагаем",
+      "не могу",
+      "недоступно",
+      "вне того, что я могу"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  }
+ ]
+}

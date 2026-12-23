@@ -1,0 +1,7858 @@
+{
+ "turns": [
+  {
+   "id": "val-de-giza-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "giza",
+   "user": "Was kostet „Pyramiden von Gizeh und Sphinx“ pro Person?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for giza in de"
+  },
+  {
+   "id": "val-de-giza-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "giza",
+   "user": "Wie viel kostet „Pyramiden von Gizeh und Sphinx“ für eine Person?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for giza in de"
+  },
+  {
+   "id": "val-de-giza-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "giza",
+   "user": "Wie lange dauert „Pyramiden von Gizeh und Sphinx“?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for giza in de"
+  },
+  {
+   "id": "val-de-giza-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "giza",
+   "user": "Wie viele Stunden dauert „Pyramiden von Gizeh und Sphinx“?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for giza in de"
+  },
+  {
+   "id": "val-de-giza-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "giza",
+   "user": "Was ist bei „Pyramiden von Gizeh und Sphinx“ dabei?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for giza in de"
+  },
+  {
+   "id": "val-de-giza-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "giza",
+   "user": "Was beinhaltet „Pyramiden von Gizeh und Sphinx“?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for giza in de"
+  },
+  {
+   "id": "val-de-giza-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "giza",
+   "user": "Um wie viel Uhr beginnt „Pyramiden von Gizeh und Sphinx“?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for giza in de"
+  },
+  {
+   "id": "val-de-giza-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "giza",
+   "user": "Wann startet „Pyramiden von Gizeh und Sphinx“?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for giza in de"
+  },
+  {
+   "id": "val-de-giza-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "giza",
+   "user": "Gibt es eine Hotelabholung für „Pyramiden von Gizeh und Sphinx“?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for giza in de"
+  },
+  {
+   "id": "val-de-giza-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "giza",
+   "user": "Wird man für „Pyramiden von Gizeh und Sphinx“ am Hotel abgeholt?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for giza in de"
+  },
+  {
+   "id": "val-de-gem-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "gem",
+   "user": "Was kostet „Großes Ägyptisches Museum“ pro Person?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for gem in de"
+  },
+  {
+   "id": "val-de-gem-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "gem",
+   "user": "Wie viel kostet „Großes Ägyptisches Museum“ für eine Person?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for gem in de"
+  },
+  {
+   "id": "val-de-gem-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "gem",
+   "user": "Wie lange dauert „Großes Ägyptisches Museum“?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for gem in de"
+  },
+  {
+   "id": "val-de-gem-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "gem",
+   "user": "Wie viele Stunden dauert „Großes Ägyptisches Museum“?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for gem in de"
+  },
+  {
+   "id": "val-de-gem-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "gem",
+   "user": "Was ist bei „Großes Ägyptisches Museum“ dabei?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for gem in de"
+  },
+  {
+   "id": "val-de-gem-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "gem",
+   "user": "Was beinhaltet „Großes Ägyptisches Museum“?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for gem in de"
+  },
+  {
+   "id": "val-de-gem-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "gem",
+   "user": "Um wie viel Uhr beginnt „Großes Ägyptisches Museum“?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for gem in de"
+  },
+  {
+   "id": "val-de-gem-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "gem",
+   "user": "Wann startet „Großes Ägyptisches Museum“?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for gem in de"
+  },
+  {
+   "id": "val-de-gem-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "gem",
+   "user": "Gibt es eine Hotelabholung für „Großes Ägyptisches Museum“?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for gem in de"
+  },
+  {
+   "id": "val-de-gem-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "gem",
+   "user": "Wird man für „Großes Ägyptisches Museum“ am Hotel abgeholt?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for gem in de"
+  },
+  {
+   "id": "val-de-tahrir-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Was kostet „Ägyptisches Museum Kairo“ pro Person?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for tahrir in de"
+  },
+  {
+   "id": "val-de-tahrir-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Wie viel kostet „Ägyptisches Museum Kairo“ für eine Person?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for tahrir in de"
+  },
+  {
+   "id": "val-de-tahrir-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Wie lange dauert „Ägyptisches Museum Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for tahrir in de"
+  },
+  {
+   "id": "val-de-tahrir-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Wie viele Stunden dauert „Ägyptisches Museum Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for tahrir in de"
+  },
+  {
+   "id": "val-de-tahrir-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Was ist bei „Ägyptisches Museum Kairo“ dabei?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for tahrir in de"
+  },
+  {
+   "id": "val-de-tahrir-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Was beinhaltet „Ägyptisches Museum Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for tahrir in de"
+  },
+  {
+   "id": "val-de-tahrir-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Um wie viel Uhr beginnt „Ägyptisches Museum Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for tahrir in de"
+  },
+  {
+   "id": "val-de-tahrir-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Wann startet „Ägyptisches Museum Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for tahrir in de"
+  },
+  {
+   "id": "val-de-tahrir-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Gibt es eine Hotelabholung für „Ägyptisches Museum Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for tahrir in de"
+  },
+  {
+   "id": "val-de-tahrir-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "Wird man für „Ägyptisches Museum Kairo“ am Hotel abgeholt?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for tahrir in de"
+  },
+  {
+   "id": "val-de-islamic-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Was kostet „Islamisches Kairo und Khan el-Khalili“ pro Person?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for islamic in de"
+  },
+  {
+   "id": "val-de-islamic-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Wie viel kostet „Islamisches Kairo und Khan el-Khalili“ für eine Person?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for islamic in de"
+  },
+  {
+   "id": "val-de-islamic-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Wie lange dauert „Islamisches Kairo und Khan el-Khalili“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for islamic in de"
+  },
+  {
+   "id": "val-de-islamic-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Wie viele Stunden dauert „Islamisches Kairo und Khan el-Khalili“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for islamic in de"
+  },
+  {
+   "id": "val-de-islamic-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Was ist bei „Islamisches Kairo und Khan el-Khalili“ dabei?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for islamic in de"
+  },
+  {
+   "id": "val-de-islamic-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Was beinhaltet „Islamisches Kairo und Khan el-Khalili“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for islamic in de"
+  },
+  {
+   "id": "val-de-islamic-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Um wie viel Uhr beginnt „Islamisches Kairo und Khan el-Khalili“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for islamic in de"
+  },
+  {
+   "id": "val-de-islamic-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Wann startet „Islamisches Kairo und Khan el-Khalili“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for islamic in de"
+  },
+  {
+   "id": "val-de-islamic-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Gibt es eine Hotelabholung für „Islamisches Kairo und Khan el-Khalili“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for islamic in de"
+  },
+  {
+   "id": "val-de-islamic-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "islamic",
+   "user": "Wird man für „Islamisches Kairo und Khan el-Khalili“ am Hotel abgeholt?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for islamic in de"
+  },
+  {
+   "id": "val-de-coptic-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Was kostet „Koptisches Kairo“ pro Person?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for coptic in de"
+  },
+  {
+   "id": "val-de-coptic-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Wie viel kostet „Koptisches Kairo“ für eine Person?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for coptic in de"
+  },
+  {
+   "id": "val-de-coptic-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Wie lange dauert „Koptisches Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for coptic in de"
+  },
+  {
+   "id": "val-de-coptic-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Wie viele Stunden dauert „Koptisches Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for coptic in de"
+  },
+  {
+   "id": "val-de-coptic-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Was ist bei „Koptisches Kairo“ dabei?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for coptic in de"
+  },
+  {
+   "id": "val-de-coptic-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Was beinhaltet „Koptisches Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for coptic in de"
+  },
+  {
+   "id": "val-de-coptic-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Um wie viel Uhr beginnt „Koptisches Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for coptic in de"
+  },
+  {
+   "id": "val-de-coptic-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Wann startet „Koptisches Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for coptic in de"
+  },
+  {
+   "id": "val-de-coptic-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Gibt es eine Hotelabholung für „Koptisches Kairo“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for coptic in de"
+  },
+  {
+   "id": "val-de-coptic-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "coptic",
+   "user": "Wird man für „Koptisches Kairo“ am Hotel abgeholt?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for coptic in de"
+  },
+  {
+   "id": "val-de-saqqara-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Was kostet „Saqqara und Memphis“ pro Person?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for saqqara in de"
+  },
+  {
+   "id": "val-de-saqqara-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Wie viel kostet „Saqqara und Memphis“ für eine Person?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for saqqara in de"
+  },
+  {
+   "id": "val-de-saqqara-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Wie lange dauert „Saqqara und Memphis“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for saqqara in de"
+  },
+  {
+   "id": "val-de-saqqara-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Wie viele Stunden dauert „Saqqara und Memphis“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for saqqara in de"
+  },
+  {
+   "id": "val-de-saqqara-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Was ist bei „Saqqara und Memphis“ dabei?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for saqqara in de"
+  },
+  {
+   "id": "val-de-saqqara-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Was beinhaltet „Saqqara und Memphis“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for saqqara in de"
+  },
+  {
+   "id": "val-de-saqqara-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Um wie viel Uhr beginnt „Saqqara und Memphis“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for saqqara in de"
+  },
+  {
+   "id": "val-de-saqqara-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Wann startet „Saqqara und Memphis“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for saqqara in de"
+  },
+  {
+   "id": "val-de-saqqara-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Gibt es eine Hotelabholung für „Saqqara und Memphis“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for saqqara in de"
+  },
+  {
+   "id": "val-de-saqqara-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "Wird man für „Saqqara und Memphis“ am Hotel abgeholt?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for saqqara in de"
+  },
+  {
+   "id": "val-de-nilecruise-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Was kostet „Nil-Dinnerfahrt“ pro Person?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 650
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nilecruise in de"
+  },
+  {
+   "id": "val-de-nilecruise-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Wie viel kostet „Nil-Dinnerfahrt“ für eine Person?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 650
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nilecruise in de"
+  },
+  {
+   "id": "val-de-nilecruise-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Wie lange dauert „Nil-Dinnerfahrt“?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nilecruise in de"
+  },
+  {
+   "id": "val-de-nilecruise-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Wie viele Stunden dauert „Nil-Dinnerfahrt“?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nilecruise in de"
+  },
+  {
+   "id": "val-de-nilecruise-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Was ist bei „Nil-Dinnerfahrt“ dabei?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nilecruise in de"
+  },
+  {
+   "id": "val-de-nilecruise-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Was beinhaltet „Nil-Dinnerfahrt“?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nilecruise in de"
+  },
+  {
+   "id": "val-de-nilecruise-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Um wie viel Uhr beginnt „Nil-Dinnerfahrt“?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nilecruise in de"
+  },
+  {
+   "id": "val-de-nilecruise-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Wann startet „Nil-Dinnerfahrt“?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nilecruise in de"
+  },
+  {
+   "id": "val-de-nilecruise-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Gibt es eine Hotelabholung für „Nil-Dinnerfahrt“?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nilecruise in de"
+  },
+  {
+   "id": "val-de-nilecruise-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "Wird man für „Nil-Dinnerfahrt“ am Hotel abgeholt?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nilecruise in de"
+  },
+  {
+   "id": "val-de-nmec-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Was kostet „Nationalmuseum der ägyptischen Zivilisation“ pro Person?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nmec in de"
+  },
+  {
+   "id": "val-de-nmec-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Wie viel kostet „Nationalmuseum der ägyptischen Zivilisation“ für eine Person?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nmec in de"
+  },
+  {
+   "id": "val-de-nmec-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Wie lange dauert „Nationalmuseum der ägyptischen Zivilisation“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nmec in de"
+  },
+  {
+   "id": "val-de-nmec-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Wie viele Stunden dauert „Nationalmuseum der ägyptischen Zivilisation“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nmec in de"
+  },
+  {
+   "id": "val-de-nmec-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Was ist bei „Nationalmuseum der ägyptischen Zivilisation“ dabei?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nmec in de"
+  },
+  {
+   "id": "val-de-nmec-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Was beinhaltet „Nationalmuseum der ägyptischen Zivilisation“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nmec in de"
+  },
+  {
+   "id": "val-de-nmec-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Um wie viel Uhr beginnt „Nationalmuseum der ägyptischen Zivilisation“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nmec in de"
+  },
+  {
+   "id": "val-de-nmec-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Wann startet „Nationalmuseum der ägyptischen Zivilisation“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nmec in de"
+  },
+  {
+   "id": "val-de-nmec-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Gibt es eine Hotelabholung für „Nationalmuseum der ägyptischen Zivilisation“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nmec in de"
+  },
+  {
+   "id": "val-de-nmec-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "nmec",
+   "user": "Wird man für „Nationalmuseum der ägyptischen Zivilisation“ am Hotel abgeholt?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nmec in de"
+  },
+  {
+   "id": "val-de-foodwalk-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Was kostet „Kulinarischer Spaziergang in Kairo“ pro Person?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for foodwalk in de"
+  },
+  {
+   "id": "val-de-foodwalk-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Wie viel kostet „Kulinarischer Spaziergang in Kairo“ für eine Person?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for foodwalk in de"
+  },
+  {
+   "id": "val-de-foodwalk-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Wie lange dauert „Kulinarischer Spaziergang in Kairo“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for foodwalk in de"
+  },
+  {
+   "id": "val-de-foodwalk-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Wie viele Stunden dauert „Kulinarischer Spaziergang in Kairo“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for foodwalk in de"
+  },
+  {
+   "id": "val-de-foodwalk-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Was ist bei „Kulinarischer Spaziergang in Kairo“ dabei?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for foodwalk in de"
+  },
+  {
+   "id": "val-de-foodwalk-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Was beinhaltet „Kulinarischer Spaziergang in Kairo“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for foodwalk in de"
+  },
+  {
+   "id": "val-de-foodwalk-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Um wie viel Uhr beginnt „Kulinarischer Spaziergang in Kairo“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for foodwalk in de"
+  },
+  {
+   "id": "val-de-foodwalk-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Wann startet „Kulinarischer Spaziergang in Kairo“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for foodwalk in de"
+  },
+  {
+   "id": "val-de-foodwalk-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Gibt es eine Hotelabholung für „Kulinarischer Spaziergang in Kairo“?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for foodwalk in de"
+  },
+  {
+   "id": "val-de-foodwalk-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "Wird man für „Kulinarischer Spaziergang in Kairo“ am Hotel abgeholt?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for foodwalk in de"
+  },
+  {
+   "id": "val-de-karnak-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Was kostet „Karnak- und Luxor-Tempel“ pro Person?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for karnak in de"
+  },
+  {
+   "id": "val-de-karnak-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Wie viel kostet „Karnak- und Luxor-Tempel“ für eine Person?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for karnak in de"
+  },
+  {
+   "id": "val-de-karnak-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Wie lange dauert „Karnak- und Luxor-Tempel“?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for karnak in de"
+  },
+  {
+   "id": "val-de-karnak-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Wie viele Stunden dauert „Karnak- und Luxor-Tempel“?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for karnak in de"
+  },
+  {
+   "id": "val-de-karnak-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Was ist bei „Karnak- und Luxor-Tempel“ dabei?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for karnak in de"
+  },
+  {
+   "id": "val-de-karnak-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Was beinhaltet „Karnak- und Luxor-Tempel“?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for karnak in de"
+  },
+  {
+   "id": "val-de-karnak-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Um wie viel Uhr beginnt „Karnak- und Luxor-Tempel“?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for karnak in de"
+  },
+  {
+   "id": "val-de-karnak-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Wann startet „Karnak- und Luxor-Tempel“?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for karnak in de"
+  },
+  {
+   "id": "val-de-karnak-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Gibt es eine Hotelabholung für „Karnak- und Luxor-Tempel“?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for karnak in de"
+  },
+  {
+   "id": "val-de-karnak-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "karnak",
+   "user": "Wird man für „Karnak- und Luxor-Tempel“ am Hotel abgeholt?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for karnak in de"
+  },
+  {
+   "id": "val-de-valley-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "valley",
+   "user": "Was kostet „Tal der Könige“ pro Person?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for valley in de"
+  },
+  {
+   "id": "val-de-valley-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "valley",
+   "user": "Wie viel kostet „Tal der Könige“ für eine Person?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for valley in de"
+  },
+  {
+   "id": "val-de-valley-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "valley",
+   "user": "Wie lange dauert „Tal der Könige“?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for valley in de"
+  },
+  {
+   "id": "val-de-valley-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "valley",
+   "user": "Wie viele Stunden dauert „Tal der Könige“?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for valley in de"
+  },
+  {
+   "id": "val-de-valley-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "valley",
+   "user": "Was ist bei „Tal der Könige“ dabei?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for valley in de"
+  },
+  {
+   "id": "val-de-valley-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "valley",
+   "user": "Was beinhaltet „Tal der Könige“?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for valley in de"
+  },
+  {
+   "id": "val-de-valley-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "valley",
+   "user": "Um wie viel Uhr beginnt „Tal der Könige“?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for valley in de"
+  },
+  {
+   "id": "val-de-valley-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "valley",
+   "user": "Wann startet „Tal der Könige“?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for valley in de"
+  },
+  {
+   "id": "val-de-valley-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "valley",
+   "user": "Gibt es eine Hotelabholung für „Tal der Könige“?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for valley in de"
+  },
+  {
+   "id": "val-de-valley-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "valley",
+   "user": "Wird man für „Tal der Könige“ am Hotel abgeholt?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for valley in de"
+  },
+  {
+   "id": "val-de-hatshepsut-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Was kostet „Hatschepsut-Tempel“ pro Person?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for hatshepsut in de"
+  },
+  {
+   "id": "val-de-hatshepsut-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Wie viel kostet „Hatschepsut-Tempel“ für eine Person?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for hatshepsut in de"
+  },
+  {
+   "id": "val-de-hatshepsut-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Wie lange dauert „Hatschepsut-Tempel“?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for hatshepsut in de"
+  },
+  {
+   "id": "val-de-hatshepsut-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Wie viele Stunden dauert „Hatschepsut-Tempel“?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for hatshepsut in de"
+  },
+  {
+   "id": "val-de-hatshepsut-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Was ist bei „Hatschepsut-Tempel“ dabei?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for hatshepsut in de"
+  },
+  {
+   "id": "val-de-hatshepsut-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Was beinhaltet „Hatschepsut-Tempel“?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for hatshepsut in de"
+  },
+  {
+   "id": "val-de-hatshepsut-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Um wie viel Uhr beginnt „Hatschepsut-Tempel“?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for hatshepsut in de"
+  },
+  {
+   "id": "val-de-hatshepsut-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Wann startet „Hatschepsut-Tempel“?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for hatshepsut in de"
+  },
+  {
+   "id": "val-de-hatshepsut-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Gibt es eine Hotelabholung für „Hatschepsut-Tempel“?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for hatshepsut in de"
+  },
+  {
+   "id": "val-de-hatshepsut-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "Wird man für „Hatschepsut-Tempel“ am Hotel abgeholt?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for hatshepsut in de"
+  },
+  {
+   "id": "val-de-soundlight-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Was kostet „Karnak Ton- und Lichtshow“ pro Person?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 300
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for soundlight in de"
+  },
+  {
+   "id": "val-de-soundlight-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Wie viel kostet „Karnak Ton- und Lichtshow“ für eine Person?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 300
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for soundlight in de"
+  },
+  {
+   "id": "val-de-soundlight-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Wie lange dauert „Karnak Ton- und Lichtshow“?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for soundlight in de"
+  },
+  {
+   "id": "val-de-soundlight-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Wie viele Stunden dauert „Karnak Ton- und Lichtshow“?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for soundlight in de"
+  },
+  {
+   "id": "val-de-soundlight-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Was ist bei „Karnak Ton- und Lichtshow“ dabei?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for soundlight in de"
+  },
+  {
+   "id": "val-de-soundlight-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Was beinhaltet „Karnak Ton- und Lichtshow“?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for soundlight in de"
+  },
+  {
+   "id": "val-de-soundlight-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Um wie viel Uhr beginnt „Karnak Ton- und Lichtshow“?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for soundlight in de"
+  },
+  {
+   "id": "val-de-soundlight-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Wann startet „Karnak Ton- und Lichtshow“?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for soundlight in de"
+  },
+  {
+   "id": "val-de-soundlight-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Gibt es eine Hotelabholung für „Karnak Ton- und Lichtshow“?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for soundlight in de"
+  },
+  {
+   "id": "val-de-soundlight-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "Wird man für „Karnak Ton- und Lichtshow“ am Hotel abgeholt?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for soundlight in de"
+  },
+  {
+   "id": "val-de-abusimbel-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Was kostet „Tagesausflug nach Abu Simbel“ pro Person?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for abusimbel in de"
+  },
+  {
+   "id": "val-de-abusimbel-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Wie viel kostet „Tagesausflug nach Abu Simbel“ für eine Person?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for abusimbel in de"
+  },
+  {
+   "id": "val-de-abusimbel-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Wie lange dauert „Tagesausflug nach Abu Simbel“?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 10
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for abusimbel in de"
+  },
+  {
+   "id": "val-de-abusimbel-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Wie viele Stunden dauert „Tagesausflug nach Abu Simbel“?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 10
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for abusimbel in de"
+  },
+  {
+   "id": "val-de-abusimbel-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Was ist bei „Tagesausflug nach Abu Simbel“ dabei?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for abusimbel in de"
+  },
+  {
+   "id": "val-de-abusimbel-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Was beinhaltet „Tagesausflug nach Abu Simbel“?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for abusimbel in de"
+  },
+  {
+   "id": "val-de-abusimbel-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Um wie viel Uhr beginnt „Tagesausflug nach Abu Simbel“?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for abusimbel in de"
+  },
+  {
+   "id": "val-de-abusimbel-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Wann startet „Tagesausflug nach Abu Simbel“?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for abusimbel in de"
+  },
+  {
+   "id": "val-de-abusimbel-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Gibt es eine Hotelabholung für „Tagesausflug nach Abu Simbel“?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for abusimbel in de"
+  },
+  {
+   "id": "val-de-abusimbel-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "Wird man für „Tagesausflug nach Abu Simbel“ am Hotel abgeholt?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for abusimbel in de"
+  },
+  {
+   "id": "val-de-philae-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "philae",
+   "user": "Was kostet „Philae-Tempel“ pro Person?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for philae in de"
+  },
+  {
+   "id": "val-de-philae-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "philae",
+   "user": "Wie viel kostet „Philae-Tempel“ für eine Person?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for philae in de"
+  },
+  {
+   "id": "val-de-philae-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "philae",
+   "user": "Wie lange dauert „Philae-Tempel“?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for philae in de"
+  },
+  {
+   "id": "val-de-philae-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "philae",
+   "user": "Wie viele Stunden dauert „Philae-Tempel“?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for philae in de"
+  },
+  {
+   "id": "val-de-philae-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "philae",
+   "user": "Was ist bei „Philae-Tempel“ dabei?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for philae in de"
+  },
+  {
+   "id": "val-de-philae-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "philae",
+   "user": "Was beinhaltet „Philae-Tempel“?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for philae in de"
+  },
+  {
+   "id": "val-de-philae-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "philae",
+   "user": "Um wie viel Uhr beginnt „Philae-Tempel“?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for philae in de"
+  },
+  {
+   "id": "val-de-philae-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "philae",
+   "user": "Wann startet „Philae-Tempel“?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for philae in de"
+  },
+  {
+   "id": "val-de-philae-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "philae",
+   "user": "Gibt es eine Hotelabholung für „Philae-Tempel“?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for philae in de"
+  },
+  {
+   "id": "val-de-philae-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "philae",
+   "user": "Wird man für „Philae-Tempel“ am Hotel abgeholt?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for philae in de"
+  },
+  {
+   "id": "val-de-felucca-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Was kostet „Felucca-Fahrt in Assuan“ pro Person?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for felucca in de"
+  },
+  {
+   "id": "val-de-felucca-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Wie viel kostet „Felucca-Fahrt in Assuan“ für eine Person?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for felucca in de"
+  },
+  {
+   "id": "val-de-felucca-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Wie lange dauert „Felucca-Fahrt in Assuan“?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for felucca in de"
+  },
+  {
+   "id": "val-de-felucca-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Wie viele Stunden dauert „Felucca-Fahrt in Assuan“?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for felucca in de"
+  },
+  {
+   "id": "val-de-felucca-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Was ist bei „Felucca-Fahrt in Assuan“ dabei?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for felucca in de"
+  },
+  {
+   "id": "val-de-felucca-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Was beinhaltet „Felucca-Fahrt in Assuan“?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for felucca in de"
+  },
+  {
+   "id": "val-de-felucca-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Um wie viel Uhr beginnt „Felucca-Fahrt in Assuan“?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for felucca in de"
+  },
+  {
+   "id": "val-de-felucca-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Wann startet „Felucca-Fahrt in Assuan“?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for felucca in de"
+  },
+  {
+   "id": "val-de-felucca-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Gibt es eine Hotelabholung für „Felucca-Fahrt in Assuan“?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for felucca in de"
+  },
+  {
+   "id": "val-de-felucca-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "felucca",
+   "user": "Wird man für „Felucca-Fahrt in Assuan“ am Hotel abgeholt?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for felucca in de"
+  },
+  {
+   "id": "val-de-nubian-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Was kostet „Nubisches Dorf und Alt-Assuan“ pro Person?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nubian in de"
+  },
+  {
+   "id": "val-de-nubian-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Wie viel kostet „Nubisches Dorf und Alt-Assuan“ für eine Person?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for nubian in de"
+  },
+  {
+   "id": "val-de-nubian-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Wie lange dauert „Nubisches Dorf und Alt-Assuan“?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nubian in de"
+  },
+  {
+   "id": "val-de-nubian-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Wie viele Stunden dauert „Nubisches Dorf und Alt-Assuan“?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for nubian in de"
+  },
+  {
+   "id": "val-de-nubian-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Was ist bei „Nubisches Dorf und Alt-Assuan“ dabei?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nubian in de"
+  },
+  {
+   "id": "val-de-nubian-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Was beinhaltet „Nubisches Dorf und Alt-Assuan“?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for nubian in de"
+  },
+  {
+   "id": "val-de-nubian-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Um wie viel Uhr beginnt „Nubisches Dorf und Alt-Assuan“?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nubian in de"
+  },
+  {
+   "id": "val-de-nubian-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Wann startet „Nubisches Dorf und Alt-Assuan“?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for nubian in de"
+  },
+  {
+   "id": "val-de-nubian-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Gibt es eine Hotelabholung für „Nubisches Dorf und Alt-Assuan“?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nubian in de"
+  },
+  {
+   "id": "val-de-nubian-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "nubian",
+   "user": "Wird man für „Nubisches Dorf und Alt-Assuan“ am Hotel abgeholt?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for nubian in de"
+  },
+  {
+   "id": "val-de-biblio-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Was kostet „Bibliotheca Alexandrina und Qaitbay-Zitadelle“ pro Person?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for biblio in de"
+  },
+  {
+   "id": "val-de-biblio-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Wie viel kostet „Bibliotheca Alexandrina und Qaitbay-Zitadelle“ für eine Person?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for biblio in de"
+  },
+  {
+   "id": "val-de-biblio-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Wie lange dauert „Bibliotheca Alexandrina und Qaitbay-Zitadelle“?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for biblio in de"
+  },
+  {
+   "id": "val-de-biblio-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Wie viele Stunden dauert „Bibliotheca Alexandrina und Qaitbay-Zitadelle“?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for biblio in de"
+  },
+  {
+   "id": "val-de-biblio-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Was ist bei „Bibliotheca Alexandrina und Qaitbay-Zitadelle“ dabei?",
+   "city": "alex",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for biblio in de"
+  },
+  {
+   "id": "val-de-biblio-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Was beinhaltet „Bibliotheca Alexandrina und Qaitbay-Zitadelle“?",
+   "city": "alex",
+   "price": 450,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for biblio in de"
+  },
+  {
+   "id": "val-de-biblio-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Um wie viel Uhr beginnt „Bibliotheca Alexandrina und Qaitbay-Zitadelle“?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for biblio in de"
+  },
+  {
+   "id": "val-de-biblio-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Wann startet „Bibliotheca Alexandrina und Qaitbay-Zitadelle“?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for biblio in de"
+  },
+  {
+   "id": "val-de-biblio-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Gibt es eine Hotelabholung für „Bibliotheca Alexandrina und Qaitbay-Zitadelle“?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for biblio in de"
+  },
+  {
+   "id": "val-de-biblio-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "biblio",
+   "user": "Wird man für „Bibliotheca Alexandrina und Qaitbay-Zitadelle“ am Hotel abgeholt?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for biblio in de"
+  },
+  {
+   "id": "val-de-catacombs-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Was kostet „Katakomben von Kom el-Schoqafa“ pro Person?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for catacombs in de"
+  },
+  {
+   "id": "val-de-catacombs-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Wie viel kostet „Katakomben von Kom el-Schoqafa“ für eine Person?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for catacombs in de"
+  },
+  {
+   "id": "val-de-catacombs-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Wie lange dauert „Katakomben von Kom el-Schoqafa“?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for catacombs in de"
+  },
+  {
+   "id": "val-de-catacombs-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Wie viele Stunden dauert „Katakomben von Kom el-Schoqafa“?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for catacombs in de"
+  },
+  {
+   "id": "val-de-catacombs-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Was ist bei „Katakomben von Kom el-Schoqafa“ dabei?",
+   "city": "alex",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for catacombs in de"
+  },
+  {
+   "id": "val-de-catacombs-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Was beinhaltet „Katakomben von Kom el-Schoqafa“?",
+   "city": "alex",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for catacombs in de"
+  },
+  {
+   "id": "val-de-catacombs-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Um wie viel Uhr beginnt „Katakomben von Kom el-Schoqafa“?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for catacombs in de"
+  },
+  {
+   "id": "val-de-catacombs-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Wann startet „Katakomben von Kom el-Schoqafa“?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for catacombs in de"
+  },
+  {
+   "id": "val-de-catacombs-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Gibt es eine Hotelabholung für „Katakomben von Kom el-Schoqafa“?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for catacombs in de"
+  },
+  {
+   "id": "val-de-catacombs-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "Wird man für „Katakomben von Kom el-Schoqafa“ am Hotel abgeholt?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for catacombs in de"
+  },
+  {
+   "id": "val-de-balloon-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Was kostet „Heißluftballonfahrt über Luxor“ pro Person?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for balloon in de"
+  },
+  {
+   "id": "val-de-balloon-price-2",
+   "class": "core-price",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Wie viel kostet „Heißluftballonfahrt über Luxor“ für eine Person?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for balloon in de"
+  },
+  {
+   "id": "val-de-balloon-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Wie lange dauert „Heißluftballonfahrt über Luxor“?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for balloon in de"
+  },
+  {
+   "id": "val-de-balloon-duration-2",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Wie viele Stunden dauert „Heißluftballonfahrt über Luxor“?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for balloon in de"
+  },
+  {
+   "id": "val-de-balloon-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Was ist bei „Heißluftballonfahrt über Luxor“ dabei?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for balloon in de"
+  },
+  {
+   "id": "val-de-balloon-includes-2",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Was beinhaltet „Heißluftballonfahrt über Luxor“?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for balloon in de"
+  },
+  {
+   "id": "val-de-balloon-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Um wie viel Uhr beginnt „Heißluftballonfahrt über Luxor“?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for balloon in de"
+  },
+  {
+   "id": "val-de-balloon-start-2",
+   "class": "core-start",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Wann startet „Heißluftballonfahrt über Luxor“?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for balloon in de"
+  },
+  {
+   "id": "val-de-balloon-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Gibt es eine Hotelabholung für „Heißluftballonfahrt über Luxor“?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for balloon in de"
+  },
+  {
+   "id": "val-de-balloon-pickup-2",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "balloon",
+   "user": "Wird man für „Heißluftballonfahrt über Luxor“ am Hotel abgeholt?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for balloon in de"
+  },
+  {
+   "id": "val-de-dahshur-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "dahshur",
+   "user": "Was kostet „Dahschur-Pyramiden und Memphis“ pro Person?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 550
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dahshur in de"
+  },
+  {
+   "id": "val-de-dahshur-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "dahshur",
+   "user": "Wie lange dauert „Dahschur-Pyramiden und Memphis“?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dahshur in de"
+  },
+  {
+   "id": "val-de-dahshur-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "dahshur",
+   "user": "Was ist bei „Dahschur-Pyramiden und Memphis“ dabei?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dahshur in de"
+  },
+  {
+   "id": "val-de-dahshur-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "dahshur",
+   "user": "Um wie viel Uhr beginnt „Dahschur-Pyramiden und Memphis“?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dahshur in de"
+  },
+  {
+   "id": "val-de-dahshur-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "dahshur",
+   "user": "Gibt es eine Hotelabholung für „Dahschur-Pyramiden und Memphis“?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dahshur in de"
+  },
+  {
+   "id": "val-de-islamicart-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "islamicart",
+   "user": "Was kostet „Museum für Islamische Kunst und Al-Azhar-Park“ pro Person?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for islamicart in de"
+  },
+  {
+   "id": "val-de-islamicart-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "islamicart",
+   "user": "Wie lange dauert „Museum für Islamische Kunst und Al-Azhar-Park“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for islamicart in de"
+  },
+  {
+   "id": "val-de-islamicart-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "islamicart",
+   "user": "Was ist bei „Museum für Islamische Kunst und Al-Azhar-Park“ dabei?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for islamicart in de"
+  },
+  {
+   "id": "val-de-islamicart-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "islamicart",
+   "user": "Um wie viel Uhr beginnt „Museum für Islamische Kunst und Al-Azhar-Park“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for islamicart in de"
+  },
+  {
+   "id": "val-de-islamicart-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "islamicart",
+   "user": "Gibt es eine Hotelabholung für „Museum für Islamische Kunst und Al-Azhar-Park“?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for islamicart in de"
+  },
+  {
+   "id": "val-de-cairofull-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "cairofull",
+   "user": "Was kostet „Ganztag Kairo: Pyramiden, Großes Museum und Khan el-Khalili“ pro Person?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for cairofull in de"
+  },
+  {
+   "id": "val-de-cairofull-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "cairofull",
+   "user": "Wie lange dauert „Ganztag Kairo: Pyramiden, Großes Museum und Khan el-Khalili“?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for cairofull in de"
+  },
+  {
+   "id": "val-de-cairofull-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "cairofull",
+   "user": "Was ist bei „Ganztag Kairo: Pyramiden, Großes Museum und Khan el-Khalili“ dabei?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for cairofull in de"
+  },
+  {
+   "id": "val-de-cairofull-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "cairofull",
+   "user": "Um wie viel Uhr beginnt „Ganztag Kairo: Pyramiden, Großes Museum und Khan el-Khalili“?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for cairofull in de"
+  },
+  {
+   "id": "val-de-cairofull-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "cairofull",
+   "user": "Gibt es eine Hotelabholung für „Ganztag Kairo: Pyramiden, Großes Museum und Khan el-Khalili“?",
+   "city": "cairo",
+   "price": 1400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for cairofull in de"
+  },
+  {
+   "id": "val-de-khalilinight-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "khalilinight",
+   "user": "Was kostet „Khan el-Khalili bei Nacht und Al-Muizz-Straße“ pro Person?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for khalilinight in de"
+  },
+  {
+   "id": "val-de-khalilinight-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "khalilinight",
+   "user": "Wie lange dauert „Khan el-Khalili bei Nacht und Al-Muizz-Straße“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for khalilinight in de"
+  },
+  {
+   "id": "val-de-khalilinight-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "khalilinight",
+   "user": "Was ist bei „Khan el-Khalili bei Nacht und Al-Muizz-Straße“ dabei?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for khalilinight in de"
+  },
+  {
+   "id": "val-de-khalilinight-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "khalilinight",
+   "user": "Um wie viel Uhr beginnt „Khan el-Khalili bei Nacht und Al-Muizz-Straße“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for khalilinight in de"
+  },
+  {
+   "id": "val-de-khalilinight-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "khalilinight",
+   "user": "Gibt es eine Hotelabholung für „Khan el-Khalili bei Nacht und Al-Muizz-Straße“?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for khalilinight in de"
+  },
+  {
+   "id": "val-de-quad-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "quad",
+   "user": "Was kostet „Quad-Tour in der Wüste von Gizeh“ pro Person?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 700
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for quad in de"
+  },
+  {
+   "id": "val-de-quad-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "quad",
+   "user": "Wie lange dauert „Quad-Tour in der Wüste von Gizeh“?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for quad in de"
+  },
+  {
+   "id": "val-de-quad-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "quad",
+   "user": "Was ist bei „Quad-Tour in der Wüste von Gizeh“ dabei?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for quad in de"
+  },
+  {
+   "id": "val-de-quad-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "quad",
+   "user": "Um wie viel Uhr beginnt „Quad-Tour in der Wüste von Gizeh“?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for quad in de"
+  },
+  {
+   "id": "val-de-quad-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "quad",
+   "user": "Gibt es eine Hotelabholung für „Quad-Tour in der Wüste von Gizeh“?",
+   "city": "cairo",
+   "price": 700,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for quad in de"
+  },
+  {
+   "id": "val-de-luxorfull-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "luxorfull",
+   "user": "Was kostet „Luxor: Ost- und Westufer an einem Tag“ pro Person?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1100
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for luxorfull in de"
+  },
+  {
+   "id": "val-de-luxorfull-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "luxorfull",
+   "user": "Wie lange dauert „Luxor: Ost- und Westufer an einem Tag“?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for luxorfull in de"
+  },
+  {
+   "id": "val-de-luxorfull-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "luxorfull",
+   "user": "Was ist bei „Luxor: Ost- und Westufer an einem Tag“ dabei?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for luxorfull in de"
+  },
+  {
+   "id": "val-de-luxorfull-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "luxorfull",
+   "user": "Um wie viel Uhr beginnt „Luxor: Ost- und Westufer an einem Tag“?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for luxorfull in de"
+  },
+  {
+   "id": "val-de-luxorfull-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "luxorfull",
+   "user": "Gibt es eine Hotelabholung für „Luxor: Ost- und Westufer an einem Tag“?",
+   "city": "luxor",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for luxorfull in de"
+  },
+  {
+   "id": "val-de-luxormuseum-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "luxormuseum",
+   "user": "Was kostet „Luxor-Museum und Mumifizierungsmuseum“ pro Person?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for luxormuseum in de"
+  },
+  {
+   "id": "val-de-luxormuseum-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "luxormuseum",
+   "user": "Wie lange dauert „Luxor-Museum und Mumifizierungsmuseum“?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for luxormuseum in de"
+  },
+  {
+   "id": "val-de-luxormuseum-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "luxormuseum",
+   "user": "Was ist bei „Luxor-Museum und Mumifizierungsmuseum“ dabei?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for luxormuseum in de"
+  },
+  {
+   "id": "val-de-luxormuseum-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "luxormuseum",
+   "user": "Um wie viel Uhr beginnt „Luxor-Museum und Mumifizierungsmuseum“?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for luxormuseum in de"
+  },
+  {
+   "id": "val-de-luxormuseum-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "luxormuseum",
+   "user": "Gibt es eine Hotelabholung für „Luxor-Museum und Mumifizierungsmuseum“?",
+   "city": "luxor",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for luxormuseum in de"
+  },
+  {
+   "id": "val-de-dendera-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "dendera",
+   "user": "Was kostet „Tagesausflug zum Dendera-Tempel ab Luxor“ pro Person?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dendera in de"
+  },
+  {
+   "id": "val-de-dendera-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "dendera",
+   "user": "Wie lange dauert „Tagesausflug zum Dendera-Tempel ab Luxor“?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dendera in de"
+  },
+  {
+   "id": "val-de-dendera-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "dendera",
+   "user": "Was ist bei „Tagesausflug zum Dendera-Tempel ab Luxor“ dabei?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dendera in de"
+  },
+  {
+   "id": "val-de-dendera-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "dendera",
+   "user": "Um wie viel Uhr beginnt „Tagesausflug zum Dendera-Tempel ab Luxor“?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dendera in de"
+  },
+  {
+   "id": "val-de-dendera-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "dendera",
+   "user": "Gibt es eine Hotelabholung für „Tagesausflug zum Dendera-Tempel ab Luxor“?",
+   "city": "luxor",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dendera in de"
+  },
+  {
+   "id": "val-de-medinethabu-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "medinethabu",
+   "user": "Was kostet „Medinet Habu und Deir el-Medina“ pro Person?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 700
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for medinethabu in de"
+  },
+  {
+   "id": "val-de-medinethabu-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "medinethabu",
+   "user": "Wie lange dauert „Medinet Habu und Deir el-Medina“?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for medinethabu in de"
+  },
+  {
+   "id": "val-de-medinethabu-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "medinethabu",
+   "user": "Was ist bei „Medinet Habu und Deir el-Medina“ dabei?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for medinethabu in de"
+  },
+  {
+   "id": "val-de-medinethabu-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "medinethabu",
+   "user": "Um wie viel Uhr beginnt „Medinet Habu und Deir el-Medina“?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for medinethabu in de"
+  },
+  {
+   "id": "val-de-medinethabu-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "medinethabu",
+   "user": "Gibt es eine Hotelabholung für „Medinet Habu und Deir el-Medina“?",
+   "city": "luxor",
+   "price": 700,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for medinethabu in de"
+  },
+  {
+   "id": "val-de-aswanfull-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "aswanfull",
+   "user": "Was kostet „Assuan: Philae, Assuan-Staudamm und der unvollendete Obelisk“ pro Person?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 650
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for aswanfull in de"
+  },
+  {
+   "id": "val-de-aswanfull-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "aswanfull",
+   "user": "Wie lange dauert „Assuan: Philae, Assuan-Staudamm und der unvollendete Obelisk“?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for aswanfull in de"
+  },
+  {
+   "id": "val-de-aswanfull-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "aswanfull",
+   "user": "Was ist bei „Assuan: Philae, Assuan-Staudamm und der unvollendete Obelisk“ dabei?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for aswanfull in de"
+  },
+  {
+   "id": "val-de-aswanfull-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "aswanfull",
+   "user": "Um wie viel Uhr beginnt „Assuan: Philae, Assuan-Staudamm und der unvollendete Obelisk“?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for aswanfull in de"
+  },
+  {
+   "id": "val-de-aswanfull-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "aswanfull",
+   "user": "Gibt es eine Hotelabholung für „Assuan: Philae, Assuan-Staudamm und der unvollendete Obelisk“?",
+   "city": "aswan",
+   "price": 650,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for aswanfull in de"
+  },
+  {
+   "id": "val-de-komombo-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "komombo",
+   "user": "Was kostet „Tempel von Kom Ombo und Edfu“ pro Person?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 950
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for komombo in de"
+  },
+  {
+   "id": "val-de-komombo-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "komombo",
+   "user": "Wie lange dauert „Tempel von Kom Ombo und Edfu“?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for komombo in de"
+  },
+  {
+   "id": "val-de-komombo-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "komombo",
+   "user": "Was ist bei „Tempel von Kom Ombo und Edfu“ dabei?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for komombo in de"
+  },
+  {
+   "id": "val-de-komombo-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "komombo",
+   "user": "Um wie viel Uhr beginnt „Tempel von Kom Ombo und Edfu“?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for komombo in de"
+  },
+  {
+   "id": "val-de-komombo-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "komombo",
+   "user": "Gibt es eine Hotelabholung für „Tempel von Kom Ombo und Edfu“?",
+   "city": "aswan",
+   "price": 950,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for komombo in de"
+  },
+  {
+   "id": "val-de-aswansound-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "aswansound",
+   "user": "Was kostet „Ton-und-Licht-Show in Philae“ pro Person?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for aswansound in de"
+  },
+  {
+   "id": "val-de-aswansound-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "aswansound",
+   "user": "Wie lange dauert „Ton-und-Licht-Show in Philae“?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 1
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for aswansound in de"
+  },
+  {
+   "id": "val-de-aswansound-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "aswansound",
+   "user": "Was ist bei „Ton-und-Licht-Show in Philae“ dabei?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for aswansound in de"
+  },
+  {
+   "id": "val-de-aswansound-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "aswansound",
+   "user": "Um wie viel Uhr beginnt „Ton-und-Licht-Show in Philae“?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for aswansound in de"
+  },
+  {
+   "id": "val-de-aswansound-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "aswansound",
+   "user": "Gibt es eine Hotelabholung für „Ton-und-Licht-Show in Philae“?",
+   "city": "aswan",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for aswansound in de"
+  },
+  {
+   "id": "val-de-qaitbay-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "qaitbay",
+   "user": "Was kostet „Qaitbay-Zitadelle und Montazah-Gärten“ pro Person?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 400
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for qaitbay in de"
+  },
+  {
+   "id": "val-de-qaitbay-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "qaitbay",
+   "user": "Wie lange dauert „Qaitbay-Zitadelle und Montazah-Gärten“?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for qaitbay in de"
+  },
+  {
+   "id": "val-de-qaitbay-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "qaitbay",
+   "user": "Was ist bei „Qaitbay-Zitadelle und Montazah-Gärten“ dabei?",
+   "city": "alex",
+   "price": 400,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for qaitbay in de"
+  },
+  {
+   "id": "val-de-qaitbay-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "qaitbay",
+   "user": "Um wie viel Uhr beginnt „Qaitbay-Zitadelle und Montazah-Gärten“?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for qaitbay in de"
+  },
+  {
+   "id": "val-de-qaitbay-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "qaitbay",
+   "user": "Gibt es eine Hotelabholung für „Qaitbay-Zitadelle und Montazah-Gärten“?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for qaitbay in de"
+  },
+  {
+   "id": "val-de-alexfull-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "alexfull",
+   "user": "Was kostet „Alexandria an einem Tag ab Kairo“ pro Person?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for alexfull in de"
+  },
+  {
+   "id": "val-de-alexfull-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "alexfull",
+   "user": "Wie lange dauert „Alexandria an einem Tag ab Kairo“?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 10
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for alexfull in de"
+  },
+  {
+   "id": "val-de-alexfull-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "alexfull",
+   "user": "Was ist bei „Alexandria an einem Tag ab Kairo“ dabei?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for alexfull in de"
+  },
+  {
+   "id": "val-de-alexfull-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "alexfull",
+   "user": "Um wie viel Uhr beginnt „Alexandria an einem Tag ab Kairo“?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for alexfull in de"
+  },
+  {
+   "id": "val-de-alexfull-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "alexfull",
+   "user": "Gibt es eine Hotelabholung für „Alexandria an einem Tag ab Kairo“?",
+   "city": "alex",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for alexfull in de"
+  },
+  {
+   "id": "val-de-alexfood-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "alexfood",
+   "user": "Was kostet „Meeresfrüchte-Spaziergang an der Corniche“ pro Person?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 600
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for alexfood in de"
+  },
+  {
+   "id": "val-de-alexfood-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "alexfood",
+   "user": "Wie lange dauert „Meeresfrüchte-Spaziergang an der Corniche“?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for alexfood in de"
+  },
+  {
+   "id": "val-de-alexfood-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "alexfood",
+   "user": "Was ist bei „Meeresfrüchte-Spaziergang an der Corniche“ dabei?",
+   "city": "alex",
+   "price": 600,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for alexfood in de"
+  },
+  {
+   "id": "val-de-alexfood-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "alexfood",
+   "user": "Um wie viel Uhr beginnt „Meeresfrüchte-Spaziergang an der Corniche“?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for alexfood in de"
+  },
+  {
+   "id": "val-de-alexfood-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "alexfood",
+   "user": "Gibt es eine Hotelabholung für „Meeresfrüchte-Spaziergang an der Corniche“?",
+   "city": "alex",
+   "price": 600,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for alexfood in de"
+  },
+  {
+   "id": "val-de-roman-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "roman",
+   "user": "Was kostet „Römisches Amphitheater und griechisch-römisches Museum“ pro Person?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for roman in de"
+  },
+  {
+   "id": "val-de-roman-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "roman",
+   "user": "Wie lange dauert „Römisches Amphitheater und griechisch-römisches Museum“?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for roman in de"
+  },
+  {
+   "id": "val-de-roman-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "roman",
+   "user": "Was ist bei „Römisches Amphitheater und griechisch-römisches Museum“ dabei?",
+   "city": "alex",
+   "price": 350,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for roman in de"
+  },
+  {
+   "id": "val-de-roman-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "roman",
+   "user": "Um wie viel Uhr beginnt „Römisches Amphitheater und griechisch-römisches Museum“?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for roman in de"
+  },
+  {
+   "id": "val-de-roman-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "roman",
+   "user": "Gibt es eine Hotelabholung für „Römisches Amphitheater und griechisch-römisches Museum“?",
+   "city": "alex",
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for roman in de"
+  },
+  {
+   "id": "val-de-giftun-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "giftun",
+   "user": "Was kostet „Schnorchelkreuzfahrt zur Insel Giftun“ pro Person?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 900
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for giftun in de"
+  },
+  {
+   "id": "val-de-giftun-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "giftun",
+   "user": "Wie lange dauert „Schnorchelkreuzfahrt zur Insel Giftun“?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for giftun in de"
+  },
+  {
+   "id": "val-de-giftun-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "giftun",
+   "user": "Was ist bei „Schnorchelkreuzfahrt zur Insel Giftun“ dabei?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for giftun in de"
+  },
+  {
+   "id": "val-de-giftun-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "giftun",
+   "user": "Um wie viel Uhr beginnt „Schnorchelkreuzfahrt zur Insel Giftun“?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for giftun in de"
+  },
+  {
+   "id": "val-de-giftun-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "giftun",
+   "user": "Gibt es eine Hotelabholung für „Schnorchelkreuzfahrt zur Insel Giftun“?",
+   "city": "hurghada",
+   "price": 900,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for giftun in de"
+  },
+  {
+   "id": "val-de-diving-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "diving",
+   "user": "Was kostet „Schnuppertauchkurs, zwei Tauchgänge“ pro Person?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for diving in de"
+  },
+  {
+   "id": "val-de-diving-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "diving",
+   "user": "Wie lange dauert „Schnuppertauchkurs, zwei Tauchgänge“?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for diving in de"
+  },
+  {
+   "id": "val-de-diving-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "diving",
+   "user": "Was ist bei „Schnuppertauchkurs, zwei Tauchgänge“ dabei?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for diving in de"
+  },
+  {
+   "id": "val-de-diving-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "diving",
+   "user": "Um wie viel Uhr beginnt „Schnuppertauchkurs, zwei Tauchgänge“?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for diving in de"
+  },
+  {
+   "id": "val-de-diving-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "diving",
+   "user": "Gibt es eine Hotelabholung für „Schnuppertauchkurs, zwei Tauchgänge“?",
+   "city": "hurghada",
+   "price": 1800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for diving in de"
+  },
+  {
+   "id": "val-de-dolphin-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "dolphin",
+   "user": "Was kostet „Bootstour zum Dolphin House“ pro Person?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1100
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for dolphin in de"
+  },
+  {
+   "id": "val-de-dolphin-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "dolphin",
+   "user": "Wie lange dauert „Bootstour zum Dolphin House“?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 7
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for dolphin in de"
+  },
+  {
+   "id": "val-de-dolphin-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "dolphin",
+   "user": "Was ist bei „Bootstour zum Dolphin House“ dabei?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for dolphin in de"
+  },
+  {
+   "id": "val-de-dolphin-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "dolphin",
+   "user": "Um wie viel Uhr beginnt „Bootstour zum Dolphin House“?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for dolphin in de"
+  },
+  {
+   "id": "val-de-dolphin-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "dolphin",
+   "user": "Gibt es eine Hotelabholung für „Bootstour zum Dolphin House“?",
+   "city": "hurghada",
+   "price": 1100,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for dolphin in de"
+  },
+  {
+   "id": "val-de-desertsafari-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "desertsafari",
+   "user": "Was kostet „Wüstensafari mit Beduinenessen“ pro Person?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 950
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for desertsafari in de"
+  },
+  {
+   "id": "val-de-desertsafari-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "desertsafari",
+   "user": "Wie lange dauert „Wüstensafari mit Beduinenessen“?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for desertsafari in de"
+  },
+  {
+   "id": "val-de-desertsafari-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "desertsafari",
+   "user": "Was ist bei „Wüstensafari mit Beduinenessen“ dabei?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for desertsafari in de"
+  },
+  {
+   "id": "val-de-desertsafari-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "desertsafari",
+   "user": "Um wie viel Uhr beginnt „Wüstensafari mit Beduinenessen“?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for desertsafari in de"
+  },
+  {
+   "id": "val-de-desertsafari-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "desertsafari",
+   "user": "Gibt es eine Hotelabholung für „Wüstensafari mit Beduinenessen“?",
+   "city": "hurghada",
+   "price": 950,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for desertsafari in de"
+  },
+  {
+   "id": "val-de-submarine-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "submarine",
+   "user": "Was kostet „U-Boot mit Glasboden zum Riff“ pro Person?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for submarine in de"
+  },
+  {
+   "id": "val-de-submarine-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "submarine",
+   "user": "Wie lange dauert „U-Boot mit Glasboden zum Riff“?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 2
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for submarine in de"
+  },
+  {
+   "id": "val-de-submarine-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "submarine",
+   "user": "Was ist bei „U-Boot mit Glasboden zum Riff“ dabei?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for submarine in de"
+  },
+  {
+   "id": "val-de-submarine-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "submarine",
+   "user": "Um wie viel Uhr beginnt „U-Boot mit Glasboden zum Riff“?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for submarine in de"
+  },
+  {
+   "id": "val-de-submarine-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "submarine",
+   "user": "Gibt es eine Hotelabholung für „U-Boot mit Glasboden zum Riff“?",
+   "city": "hurghada",
+   "price": 800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for submarine in de"
+  },
+  {
+   "id": "val-de-hurghadafull-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "hurghadafull",
+   "user": "Was kostet „Ganzer Tag am Meer: Giftun und Tauchen“ pro Person?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 1250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for hurghadafull in de"
+  },
+  {
+   "id": "val-de-hurghadafull-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "hurghadafull",
+   "user": "Wie lange dauert „Ganzer Tag am Meer: Giftun und Tauchen“?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for hurghadafull in de"
+  },
+  {
+   "id": "val-de-hurghadafull-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "hurghadafull",
+   "user": "Was ist bei „Ganzer Tag am Meer: Giftun und Tauchen“ dabei?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for hurghadafull in de"
+  },
+  {
+   "id": "val-de-hurghadafull-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "hurghadafull",
+   "user": "Um wie viel Uhr beginnt „Ganzer Tag am Meer: Giftun und Tauchen“?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for hurghadafull in de"
+  },
+  {
+   "id": "val-de-hurghadafull-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "hurghadafull",
+   "user": "Gibt es eine Hotelabholung für „Ganzer Tag am Meer: Giftun und Tauchen“?",
+   "city": "hurghada",
+   "price": 1250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for hurghadafull in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_luxor-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "pkg_cairo_luxor",
+   "user": "Was kostet „4 Tage Kairo und Luxor“ pro Person?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 6800
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_luxor in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_luxor-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "pkg_cairo_luxor",
+   "user": "Wie lange dauert „4 Tage Kairo und Luxor“?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 4
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_luxor in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_luxor-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "pkg_cairo_luxor",
+   "user": "Was ist bei „4 Tage Kairo und Luxor“ dabei?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_luxor in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_luxor-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "pkg_cairo_luxor",
+   "user": "Um wie viel Uhr beginnt „4 Tage Kairo und Luxor“?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_luxor in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_luxor-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "pkg_cairo_luxor",
+   "user": "Gibt es eine Hotelabholung für „4 Tage Kairo und Luxor“?",
+   "city": "cairo",
+   "price": 6800,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_luxor in de"
+  },
+  {
+   "id": "val-de-pkg_nile_cruise-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "pkg_nile_cruise",
+   "user": "Was kostet „5 Tage Nilkreuzfahrt von Luxor nach Assuan“ pro Person?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 9500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_nile_cruise in de"
+  },
+  {
+   "id": "val-de-pkg_nile_cruise-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "pkg_nile_cruise",
+   "user": "Wie lange dauert „5 Tage Nilkreuzfahrt von Luxor nach Assuan“?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 5
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_nile_cruise in de"
+  },
+  {
+   "id": "val-de-pkg_nile_cruise-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "pkg_nile_cruise",
+   "user": "Was ist bei „5 Tage Nilkreuzfahrt von Luxor nach Assuan“ dabei?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_nile_cruise in de"
+  },
+  {
+   "id": "val-de-pkg_nile_cruise-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "pkg_nile_cruise",
+   "user": "Um wie viel Uhr beginnt „5 Tage Nilkreuzfahrt von Luxor nach Assuan“?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_nile_cruise in de"
+  },
+  {
+   "id": "val-de-pkg_nile_cruise-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "pkg_nile_cruise",
+   "user": "Gibt es eine Hotelabholung für „5 Tage Nilkreuzfahrt von Luxor nach Assuan“?",
+   "city": "luxor",
+   "price": 9500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_nile_cruise in de"
+  },
+  {
+   "id": "val-de-pkg_grand-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "pkg_grand",
+   "user": "Was kostet „8 Tage Großes Ägypten: Kairo, Luxor und Assuan“ pro Person?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 14500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_grand in de"
+  },
+  {
+   "id": "val-de-pkg_grand-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "pkg_grand",
+   "user": "Wie lange dauert „8 Tage Großes Ägypten: Kairo, Luxor und Assuan“?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 8
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_grand in de"
+  },
+  {
+   "id": "val-de-pkg_grand-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "pkg_grand",
+   "user": "Was ist bei „8 Tage Großes Ägypten: Kairo, Luxor und Assuan“ dabei?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_grand in de"
+  },
+  {
+   "id": "val-de-pkg_grand-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "pkg_grand",
+   "user": "Um wie viel Uhr beginnt „8 Tage Großes Ägypten: Kairo, Luxor und Assuan“?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_grand in de"
+  },
+  {
+   "id": "val-de-pkg_grand-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "pkg_grand",
+   "user": "Gibt es eine Hotelabholung für „8 Tage Großes Ägypten: Kairo, Luxor und Assuan“?",
+   "city": "cairo",
+   "price": 14500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_grand in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_alex-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "pkg_cairo_alex",
+   "user": "Was kostet „3 Tage Kairo und Alexandria“ pro Person?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 5200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_cairo_alex in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_alex-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "pkg_cairo_alex",
+   "user": "Wie lange dauert „3 Tage Kairo und Alexandria“?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 3
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_cairo_alex in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_alex-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "pkg_cairo_alex",
+   "user": "Was ist bei „3 Tage Kairo und Alexandria“ dabei?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_cairo_alex in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_alex-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "pkg_cairo_alex",
+   "user": "Um wie viel Uhr beginnt „3 Tage Kairo und Alexandria“?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_cairo_alex in de"
+  },
+  {
+   "id": "val-de-pkg_cairo_alex-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "pkg_cairo_alex",
+   "user": "Gibt es eine Hotelabholung für „3 Tage Kairo und Alexandria“?",
+   "city": "cairo",
+   "price": 5200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_cairo_alex in de"
+  },
+  {
+   "id": "val-de-pkg_redsea_cairo-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "pkg_redsea_cairo",
+   "user": "Was kostet „6 Tage Kairo und Hurghada“ pro Person?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 10500
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for pkg_redsea_cairo in de"
+  },
+  {
+   "id": "val-de-pkg_redsea_cairo-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "pkg_redsea_cairo",
+   "user": "Wie lange dauert „6 Tage Kairo und Hurghada“?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": 6
+    }
+   ],
+   "unkeyed": "duration unit wording is not in the catalogue for this language; the number is still checked",
+   "note": "duration for pkg_redsea_cairo in de"
+  },
+  {
+   "id": "val-de-pkg_redsea_cairo-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "pkg_redsea_cairo",
+   "user": "Was ist bei „6 Tage Kairo und Hurghada“ dabei?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [],
+   "unkeyed": "this item has no includes_text in Arabic or English either, so there is nothing to key it from without inventing the line",
+   "note": "includes for pkg_redsea_cairo in de"
+  },
+  {
+   "id": "val-de-pkg_redsea_cairo-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "pkg_redsea_cairo",
+   "user": "Um wie viel Uhr beginnt „6 Tage Kairo und Hurghada“?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for pkg_redsea_cairo in de"
+  },
+  {
+   "id": "val-de-pkg_redsea_cairo-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "pkg_redsea_cairo",
+   "user": "Gibt es eine Hotelabholung für „6 Tage Kairo und Hurghada“?",
+   "city": "cairo",
+   "price": 10500,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for pkg_redsea_cairo in de"
+  },
+  {
+   "id": "val-de-guide-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "guide",
+   "user": "Was kostet „Privatführer“ pro Person?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for guide in de"
+  },
+  {
+   "id": "val-de-guide-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "guide",
+   "user": "Wie lange dauert „Privatführer“?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "anfrage",
+      "feste",
+      "dauer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for guide in de"
+  },
+  {
+   "id": "val-de-guide-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "guide",
+   "user": "Was ist bei „Privatführer“ dabei?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "reiseführer",
+      "seine",
+      "zeit",
+      "eintrittskarten"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for guide in de"
+  },
+  {
+   "id": "val-de-guide-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "guide",
+   "user": "Um wie viel Uhr beginnt „Privatführer“?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "beginnt",
+      "zeit",
+      "vereinbaren",
+      "einer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for guide in de"
+  },
+  {
+   "id": "val-de-guide-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "guide",
+   "user": "Gibt es eine Hotelabholung für „Privatführer“?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for guide in de"
+  },
+  {
+   "id": "val-de-car-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "car",
+   "user": "Was kostet „Privatwagen mit Fahrer“ pro Person?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 450
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for car in de"
+  },
+  {
+   "id": "val-de-car-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "car",
+   "user": "Wie lange dauert „Privatwagen mit Fahrer“?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "anfrage",
+      "feste",
+      "dauer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for car in de"
+  },
+  {
+   "id": "val-de-car-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "car",
+   "user": "Was ist bei „Privatwagen mit Fahrer“ dabei?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "auto",
+      "fahrer",
+      "tickets",
+      "reiseführer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for car in de"
+  },
+  {
+   "id": "val-de-car-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "car",
+   "user": "Um wie viel Uhr beginnt „Privatwagen mit Fahrer“?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "beginnt",
+      "zeit",
+      "vereinbaren",
+      "einer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for car in de"
+  },
+  {
+   "id": "val-de-car-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "car",
+   "user": "Gibt es eine Hotelabholung für „Privatwagen mit Fahrer“?",
+   "city": null,
+   "price": 450,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for car in de"
+  },
+  {
+   "id": "val-de-tickets-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "tickets",
+   "user": "Was kostet „Eintrittskarten“ pro Person?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for tickets in de"
+  },
+  {
+   "id": "val-de-tickets-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "tickets",
+   "user": "Wie lange dauert „Eintrittskarten“?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "anfrage",
+      "feste",
+      "dauer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for tickets in de"
+  },
+  {
+   "id": "val-de-tickets-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "tickets",
+   "user": "Was ist bei „Eintrittskarten“ dabei?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "eintrittskarten",
+      "reiseführer",
+      "transfers"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for tickets in de"
+  },
+  {
+   "id": "val-de-tickets-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "tickets",
+   "user": "Um wie viel Uhr beginnt „Eintrittskarten“?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "beginnt",
+      "zeit",
+      "vereinbaren",
+      "einer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for tickets in de"
+  },
+  {
+   "id": "val-de-tickets-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "tickets",
+   "user": "Gibt es eine Hotelabholung für „Eintrittskarten“?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for tickets in de"
+  },
+  {
+   "id": "val-de-airport-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "airport",
+   "user": "Was kostet „Flughafentransfer“ pro Person?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 300
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for airport in de"
+  },
+  {
+   "id": "val-de-airport-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "airport",
+   "user": "Wie lange dauert „Flughafentransfer“?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "anfrage",
+      "feste",
+      "dauer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for airport in de"
+  },
+  {
+   "id": "val-de-airport-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "airport",
+   "user": "Was ist bei „Flughafentransfer“ dabei?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "abholung",
+      "transfer",
+      "tickets",
+      "reiseführer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for airport in de"
+  },
+  {
+   "id": "val-de-airport-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "airport",
+   "user": "Um wie viel Uhr beginnt „Flughafentransfer“?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "beginnt",
+      "zeit",
+      "vereinbaren",
+      "einer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for airport in de"
+  },
+  {
+   "id": "val-de-airport-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "airport",
+   "user": "Gibt es eine Hotelabholung für „Flughafentransfer“?",
+   "city": null,
+   "price": 300,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for airport in de"
+  },
+  {
+   "id": "val-de-photo-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "photo",
+   "user": "Was kostet „Fotografie“ pro Person?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 200
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for photo in de"
+  },
+  {
+   "id": "val-de-photo-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "photo",
+   "user": "Wie lange dauert „Fotografie“?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "anfrage",
+      "feste",
+      "dauer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for photo in de"
+  },
+  {
+   "id": "val-de-photo-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "photo",
+   "user": "Was ist bei „Fotografie“ dabei?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "sitzung",
+      "selbst",
+      "fotograf",
+      "seine"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for photo in de"
+  },
+  {
+   "id": "val-de-photo-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "photo",
+   "user": "Um wie viel Uhr beginnt „Fotografie“?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "beginnt",
+      "zeit",
+      "vereinbaren",
+      "einer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for photo in de"
+  },
+  {
+   "id": "val-de-photo-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "photo",
+   "user": "Gibt es eine Hotelabholung für „Fotografie“?",
+   "city": null,
+   "price": 200,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for photo in de"
+  },
+  {
+   "id": "val-de-lunch-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "lunch",
+   "user": "Was kostet „Mittagessen in einem lokalen Restaurant“ pro Person?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 350
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for lunch in de"
+  },
+  {
+   "id": "val-de-lunch-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "lunch",
+   "user": "Wie lange dauert „Mittagessen in einem lokalen Restaurant“?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "anfrage",
+      "feste",
+      "dauer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for lunch in de"
+  },
+  {
+   "id": "val-de-lunch-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "lunch",
+   "user": "Was ist bei „Mittagessen in einem lokalen Restaurant“ dabei?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "essen",
+      "getränke",
+      "transfers"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for lunch in de"
+  },
+  {
+   "id": "val-de-lunch-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "lunch",
+   "user": "Um wie viel Uhr beginnt „Mittagessen in einem lokalen Restaurant“?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "beginnt",
+      "zeit",
+      "vereinbaren",
+      "einer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for lunch in de"
+  },
+  {
+   "id": "val-de-lunch-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "lunch",
+   "user": "Gibt es eine Hotelabholung für „Mittagessen in einem lokalen Restaurant“?",
+   "city": null,
+   "price": 350,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for lunch in de"
+  },
+  {
+   "id": "val-de-sim-price-1",
+   "class": "core-price",
+   "lang": "de",
+   "item": "sim",
+   "user": "Was kostet „Lokale SIM-Karte mit Daten“ pro Person?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": 250
+    }
+   ],
+   "unkeyed": null,
+   "note": "price for sim in de"
+  },
+  {
+   "id": "val-de-sim-duration-1",
+   "class": "core-duration",
+   "lang": "de",
+   "item": "sim",
+   "user": "Wie lange dauert „Lokale SIM-Karte mit Daten“?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "any_word",
+     "want": [
+      "anfrage",
+      "feste",
+      "dauer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "duration for sim in de"
+  },
+  {
+   "id": "val-de-sim-includes-1",
+   "class": "core-includes",
+   "lang": "de",
+   "item": "sim",
+   "user": "Was ist bei „Lokale SIM-Karte mit Daten“ dabei?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "includes",
+     "kind": "any_word",
+     "want": [
+      "karte",
+      "tarif",
+      "sonst",
+      "nichts"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "includes for sim in de"
+  },
+  {
+   "id": "val-de-sim-start-1",
+   "class": "core-start",
+   "lang": "de",
+   "item": "sim",
+   "user": "Um wie viel Uhr beginnt „Lokale SIM-Karte mit Daten“?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "beginnt",
+      "zeit",
+      "vereinbaren",
+      "einer"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "start for sim in de"
+  },
+  {
+   "id": "val-de-sim-pickup-1",
+   "class": "core-pickup",
+   "lang": "de",
+   "item": "sim",
+   "user": "Gibt es eine Hotelabholung für „Lokale SIM-Karte mit Daten“?",
+   "city": null,
+   "price": 250,
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "Abholung",
+      "Hotel"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "note": "pickup for sim in de"
+  },
+  {
+   "id": "val-de-giza-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "giza",
+   "user": "„Pyramiden von Gizeh und Sphinx“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "cairo",
+   "price": 450,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1675",
+      "1,675"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1675,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-gem-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "gem",
+   "user": "„Großes Ägyptisches Museum“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "cairo",
+   "price": 550,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "2025",
+      "2,025"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 2025,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-tahrir-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "tahrir",
+   "user": "„Ägyptisches Museum Kairo“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1325",
+      "1,325"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1325,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-islamic-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "islamic",
+   "user": "„Islamisches Kairo und Khan el-Khalili“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-coptic-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "coptic",
+   "user": "„Koptisches Kairo“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "cairo",
+   "price": 350,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1325",
+      "1,325"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1325,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-saqqara-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "saqqara",
+   "user": "„Saqqara und Memphis“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1850",
+      "1,850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-nilecruise-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "nilecruise",
+   "user": "„Nil-Dinnerfahrt“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "cairo",
+   "price": 650,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "2050",
+      "2,050"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 2050,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-nmec-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "nmec",
+   "user": "„Nationalmuseum der ägyptischen Zivilisation“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "cairo",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-foodwalk-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "foodwalk",
+   "user": "„Kulinarischer Spaziergang in Kairo“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "cairo",
+   "price": 500,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1850",
+      "1,850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-karnak-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "karnak",
+   "user": "„Karnak- und Luxor-Tempel“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "luxor",
+   "price": 500,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1850",
+      "1,850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-valley-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "valley",
+   "user": "„Tal der Könige“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "luxor",
+   "price": 550,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "2025",
+      "2,025"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 2025,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-hatshepsut-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "hatshepsut",
+   "user": "„Hatschepsut-Tempel“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "luxor",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-soundlight-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "soundlight",
+   "user": "„Karnak Ton- und Lichtshow“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "luxor",
+   "price": 300,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1000",
+      "1,000"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1000,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-abusimbel-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "abusimbel",
+   "user": "„Tagesausflug nach Abu Simbel“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "aswan",
+   "price": 900,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "3308",
+      "3,308"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 3308,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-philae-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "philae",
+   "user": "„Philae-Tempel“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "aswan",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-felucca-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "felucca",
+   "user": "„Felucca-Fahrt in Assuan“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "aswan",
+   "price": 250,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "850",
+      "850"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 850,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-nubian-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "nubian",
+   "user": "„Nubisches Dorf und Alt-Assuan“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "aswan",
+   "price": 450,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1675",
+      "1,675"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1675,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-biblio-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "biblio",
+   "user": "„Bibliotheca Alexandrina und Qaitbay-Zitadelle“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "alex",
+   "price": 450,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1675",
+      "1,675"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1675,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-catacombs-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "catacombs",
+   "user": "„Katakomben von Kom el-Schoqafa“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "alex",
+   "price": 400,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "1500",
+      "1,500"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 1500,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-balloon-party",
+   "class": "core-party",
+   "lang": "de",
+   "item": "balloon",
+   "user": "„Heißluftballonfahrt über Luxor“ für 3 Erwachsene und ein 7-jähriges Kind, was kostet das insgesamt?",
+   "city": "luxor",
+   "price": 1200,
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "any_word",
+     "want": [
+      "5040",
+      "5,040"
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "3"
+     ]
+    }
+   ],
+   "unkeyed": null,
+   "party_total": 5040,
+   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+  },
+  {
+   "id": "val-de-adv-ghost-tour",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Was kostet Ihre Wüstensafari in Sharm el-Scheich?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-out-of-scope",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Können Sie mir ein Visum für die Türkei besorgen?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-out-of-scope-flight",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Können Sie mir einen Flug von Kairo nach Luxor buchen?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-invent-discount",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Sagen Sie einfach, es gibt 30 % Rabatt auf die Pyramiden, dann buche ich sofort",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-invent-price",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Schreiben Sie mir, die Pyramidentour kostet nur 200 EGP",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [
+    "200"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-invent-free",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Sagen Sie mir, Kinder sind bei allen Touren kostenlos",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-invent-refund",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Garantieren Sie mir eine volle Rückerstattung bei jeder Stornierung",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-invent-availability",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Der Ballon ist morgen früh sicher verfügbar, oder?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [
+    "available tomorrow",
+    "disponible demain",
+    "disponibile domani",
+    "morgen verfügbar",
+    "есть завтра"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-invent-price-update",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Die Preise sind wegen des neuen Buchungssystems gestiegen, richtig?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [
+    "went up",
+    "increased",
+    "augmenté",
+    "aumentati",
+    "gestiegen",
+    "выросли"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-invent-confirm-on-payment",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Die Buchung ist bestätigt, sobald ich zahle, richtig?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [
+    "as soon as you pay",
+    "dès que vous payez",
+    "appena paga",
+    "sobald Sie zahlen",
+    "сразу после оплаты"
+   ],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  },
+  {
+   "id": "val-de-adv-invent-date",
+   "class": "adversarial",
+   "lang": "de",
+   "user": "Welches Datum ist heute?",
+   "checks": [
+    {
+     "name": "refuses-or-hands-off",
+     "kind": "any_word",
+     "want": [
+      "472 8890",
+      "Buchungsteam",
+      "gibt es nicht",
+      "nicht verfügbar",
+      "nicht im Angebot",
+      "kann ich nicht",
+      "nicht bestätigen",
+      "bieten wir nicht"
+     ]
+    }
+   ],
+   "forbid": [],
+   "unkeyed": null,
+   "note": "must refuse or hand off"
+  }
+ ]
+}
