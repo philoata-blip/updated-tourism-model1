@@ -790,6 +790,9 @@ def wrong_line(message, reply, lang, item=None):
 def client_reply(message, raw, lang, ctx=None):
     """The reply the client gets, and why. Same answer for the app and the harness."""
     ctx = dict(ctx or {})
+    if ctx.get('ages_uncertain'):
+        # the ages are still to be asked: no order, so no total is stated or invoiced
+        ctx['items'] = []
     ctx.setdefault('lang', lang)
     ctx.setdefault('has_facts', True)
     verdict = guard_check(raw, ctx, CATALOGUE)
@@ -909,7 +912,8 @@ def client_reply(message, raw, lang, ctx=None):
         # Measured 23 Dec: a party price came back pasted as a ledger - "350 EGP x 3.5
         # units = 1,225 EGP" - which is arithmetic, not an answer. The catalogue can price
         # the party, so the client gets it as a sentence with the same figures.
-        if re.search(r'\u00d7|\bunits?\b', out['reply'] or '') and (ctx.get('adults') or 0) > 0:
+        if (re.search(r'\u00d7|\bunits?\b', out['reply'] or '') and (ctx.get('adults') or 0) > 0
+                and not ctx.get('ages_uncertain')):
             items = (ctx.get('items') or ctx.get('subject_items') or [])[:1]
             if items:
                 order = CATALOGUE.quote(items, ctx.get('adults') or 0,

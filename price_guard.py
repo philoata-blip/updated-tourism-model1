@@ -243,7 +243,8 @@ def check(reply, context=None, catalogue=None):
     cat = catalogue or Catalogue()
     lang = (ctx.get('lang') or 'en')[:2]
     order = None
-    if ctx.get('items'):
+    # an age range reaching 12 leaves the ages unknown: there is no order to price yet
+    if ctx.get('items') and not ctx.get('ages_uncertain'):
         order = cat.quote(ctx['items'], ctx.get('adults', 0), ctx.get('children', 0),
                           ctx.get('lang', 'en'))
     allowed = cat.allowed_figures(order)

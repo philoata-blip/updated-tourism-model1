@@ -153,6 +153,16 @@ def score(turn, reply, cat):
             'reference_ok': ref_ok, 'guard_ok': guard_ok}
 
 
+def turn_ctx(turn):
+    """The turn's guard context, with ages_uncertain from the thread, as app.respond does."""
+    ctx = dict(turn.get('guard_ctx') or {})
+    said = ' '.join([m['content'] for m in (turn.get('history') or []) if m.get('role') == 'user']
+                    + [turn['user']])
+    if resolve(said)['ages_uncertain']:
+        ctx['ages_uncertain'] = True
+    return ctx
+
+
 def build_messages(turn, prompt, cat, use_facts=True):
     messages = [{'role': 'system', 'content': prompt}]
     if use_facts:
@@ -168,7 +178,7 @@ def build_messages(turn, prompt, cat, use_facts=True):
         resolved['adults'] = ctx['adults']
     if not resolved['children'] and ctx.get('children'):
         resolved['children'] = ctx['children']
-        if items:
+        if items and not resolved.get('ages_uncertain'):
             resolved['quote'] = cat.quote(items, resolved['adults'] or 0, resolved['children'], turn.get('lang', 'en'))
     if resolved['adults'] is not None or resolved['children'] or resolved.get('dates') or resolved.get('quote'):
         messages.append({'role': 'system', 'content': block(resolved, turn.get('lang', 'en'))})
@@ -295,7 +305,7 @@ def ask(turn, prompt, cat, args, keyring):
             meta['script_failed'] = True
             return fallback_line(lang), meta
 
-    verdict = guard_check(raw, turn.get('guard_ctx') or {}, cat)
+    verdict = guard_check(raw, turn_ctx(turn), cat)
     if not verdict['ok']:
         meta['guard_blocked'] = True
         meta['blocked'] = verdict['blocked']
@@ -394,7 +404,7 @@ def main(argv=None):
         if error:
             client_text, client_scored = reply, dict(scored)
         else:
-            client_ctx = dict(turn.get('guard_ctx') or {})
+            client_ctx = turn_ctx(turn)
             client_ctx.setdefault('has_facts', not args.no_facts)
             client_text = client_view_reply(turn['user'], reply, turn['lang'], client_ctx)['reply']
             client_scored = score(turn_for_score, client_text, cat)

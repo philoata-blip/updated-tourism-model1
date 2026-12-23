@@ -495,7 +495,8 @@ def respond(state, message):
     # attributes the tour's price to another item named in the same sentence
     ctx = {'items': quote_items, 'subject_items': (found.get('items') or [])[:2],
            'adults': resolved['adults'] or 0,
-           'children': resolved['children'] or [], 'has_facts': True}
+           'children': resolved['children'] or [], 'has_facts': True,
+           'ages_uncertain': resolved.get('ages_uncertain', False)}
     out.update(client_reply(message, raw, out['lang'], ctx))
 
     remember(state, message, out['reply'], out['lang'], out['handoff'], out['invoice'])
