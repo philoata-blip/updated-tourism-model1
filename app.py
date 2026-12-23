@@ -143,6 +143,19 @@ class UpstreamError(Exception):
         self.status = status
 
 
+def retry_wait(header, attempt):
+    """Seconds to sleep before a retry, always in [0, 20].
+
+    A numeric Retry-After is used as-is. A missing or HTTP-date value (which float()
+    cannot read) falls back to the linear backoff.
+    """
+    try:
+        wait = float(header)
+    except (TypeError, ValueError):
+        wait = 3.0 * attempt
+    return min(20.0, max(0.0, wait))
+
+
 def call_model(messages, timeout=90, retries=3):
     """One OpenAI-compatible chat call. The key never leaves this process."""
     if not API_KEY:
@@ -173,8 +186,7 @@ def call_model(messages, timeout=90, retries=3):
             detail = e.read().decode()[:300]
             if e.code in (429, 500, 502, 503, 504) and attempt < retries:
                 attempt += 1
-                wait = e.headers.get('Retry-After')
-                time.sleep(float(wait) if wait else min(20.0, 3.0 * attempt))
+                time.sleep(retry_wait(e.headers.get('Retry-After'), attempt))
                 continue
             if e.code == 429:
                 raise UpstreamError('The model is rate-limited right now. '
