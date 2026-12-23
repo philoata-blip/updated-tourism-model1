@@ -88,6 +88,11 @@ class PartyTest(unittest.TestCase):
             self.assertIs(r['ages_uncertain'], True, later)
             self.assertNotIn('quote', r, later)
 
+    def test_arabic_feminine_child_read(self):
+        self.assertEqual(parse_party('طفلة عندها 5'), (None, [5], []))
+        self.assertEqual(parse_party('2 بالغين وطفلة عندها 5')[:2], (2, [5]))
+        self.assertEqual(parse_party('2 بالغين و طفلة عمرها 8')[:2], (2, [8]))
+
 
 if __name__ == '__main__':
     unittest.main()

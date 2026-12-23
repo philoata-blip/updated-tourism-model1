@@ -43,7 +43,7 @@ NUM = (r'(?:(?<!\d)\d{1,2}(?!\d)|(?<!\w)(?:' + '|'.join(sorted(NUM_WORDS, key=le
 # proclitics 40 Arabic party turns lost their child.
 CHILD = (r'(?:(?<![^\W\d_])|(?<=[وبلف]))(?:welad|awlad|atfal|children|child|kids|kid|أطفال|اطفال|ولاد|أولاد|طفل|اولاد'
          r'|kindern|kinder|enfants|enfant|bambini|bambino|bimbi|bimbo'
-         r'|ребёнок|ребёнка|ребенок|ребенка|детей|дети)(?:ي|نا|هم)?(?!\w)')
+         r'|ребёнок|ребёнка|ребенок|ребенка|детей|дети)(?:ي|نا|هم|ة)?(?!\w)')
 ADULT = (r'(?<!\w)(?:adults|adult|people|persons|person|pax|بالغين|كبار|أفراد|افراد|اشخاص|أشخاص|نفر'
          r'|erwachsene|erwachsenen|erwachsener|adultes|adulte|adulti|adulto'
          r'|взрослых|взрослые|взрослый|взрослого)(?!\w)')
@@ -227,7 +227,7 @@ def _parse_party(message):
 ADULT_W = r'(?:erwachsene[nmrs]?|adultes?|adulti?|adulto|взросл\w+)'
 # "kind of 3 hour tour" is English, not a child of 3; German "Kind von 7" still reads
 CHILD_W = (r'(?:(?<![^\W\d_])|(?<=[وبلف]))(?:children|child|kids|kid|kinder(?:n)?|kind(?:es)?(?!\s+of\b)|enfants?'
-           r'|bambin[oi]|bimbi?|ребён\w+|ребен\w+|дет(?:ей|и|ям))(?:ي|نا|هم)?(?!\w)')
+           r'|bambin[oi]|bimbi?|ребён\w+|ребен\w+|дет(?:ей|и|ям))(?:ي|نا|هم|ة)?(?!\w)')
 AGE_UNIT = (r'(?:jährig\w*|jahre?n?|ans?|anni|anno|лет|года|год|years?[- ]old|year[- ]old)'
             r'(?![a-zà-ÿа-я])')
 
