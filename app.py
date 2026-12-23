@@ -25,7 +25,7 @@ import uuid
 from flask import Flask, Response, jsonify, request, session
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CORE = os.environ.get('CORE_DIR') or os.path.join(HERE, 'tourism-model')
+CORE = os.environ.get('CORE_DIR') or HERE
 sys.path.insert(0, CORE)
 
 import languages  # noqa: E402
