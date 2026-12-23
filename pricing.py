@@ -73,12 +73,13 @@ class Catalogue:
                 # a child at or over 12 on the tour day pays full; under 6 free where the item says so
                 child_units = 0.0
                 for age in ages:
-                    if age is None:
+                    if factor == 0:
+                        # under 6 free; 6 and over, or an unknown age, pays full
+                        child_units += 0.0 if (age is not None and age < 6) else 1.0
+                    elif age is None:
                         child_units += factor
                     elif age >= 12:
                         child_units += 1.0
-                    elif age < 6 and factor == 0:
-                        child_units += 0.0
                     else:
                         child_units += factor
             else:
