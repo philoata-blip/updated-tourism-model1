@@ -47,6 +47,16 @@ class PartyTest(unittest.TestCase):
         self.assertEqual(adults, 12)
         self.assertEqual(len(ages), 5)
 
+    def test_count_phrases(self):
+        for msg, n in [('2 Erwachsene mit 2 Kindern', 2), ('2 Erwachsene mit zwei Kindern', 2),
+                       ('2 Erwachsene und 3 Kindern im Alter von 4, 6 und 9', 3),
+                       ('2 adults + 2kids', 2), ('2 بالغين و 2 اطفالي', 2),
+                       ('2 adults and 2 اطفال', 2), ('2 بالغين و ٣ أطفال', 3),
+                       ('двое взрослых и 2 ребенка', 2), ('deux adultes et deux enfants', 2),
+                       ('due adulti e due bambini', 2)]:
+            with self.subTest(msg):
+                self.assertEqual(len(parse_party(msg)[1]), n)
+
 
 if __name__ == '__main__':
     unittest.main()

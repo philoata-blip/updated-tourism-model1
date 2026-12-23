@@ -38,9 +38,9 @@ NUM_WORDS = {
 
 NUM = (r'(?:(?<!\d)\d{1,2}(?!\d)|(?<!\w)(?:' + '|'.join(sorted(NUM_WORDS, key=len, reverse=True))
        + r')(?!\w))')
-CHILD = (r'(?<!\w)(?:welad|awlad|atfal|children|child|kids|kid|أطفال|اطفال|ولاد|أولاد|طفل|اولاد'
-         r'|kinder|enfants|enfant|bambini|bambino|bimbi|bimbo'
-         r'|ребёнок|ребёнка|ребенок|ребенка|детей|дети)(?!\w)')
+CHILD = (r'(?<![^\W\d_])(?:welad|awlad|atfal|children|child|kids|kid|أطفال|اطفال|ولاد|أولاد|طفل|اولاد'
+         r'|kindern|kinder|enfants|enfant|bambini|bambino|bimbi|bimbo'
+         r'|ребёнок|ребёнка|ребенок|ребенка|детей|дети)(?:ي|نا|هم)?(?!\w)')
 ADULT = (r'(?<!\w)(?:adults|adult|people|persons|person|pax|بالغين|كبار|أفراد|افراد|اشخاص|أشخاص|نفر'
          r'|erwachsene|erwachsenen|erwachsener|adultes|adulte|adulti|adulto'
          r'|взрослых|взрослые|взрослый|взрослого)(?!\w)')
@@ -198,8 +198,8 @@ def parse_party(message):
 # ein 7-jähriges Kind" priced nothing. These patterns only ever fill a slot the earlier
 # rules left empty, so a phrase the parser already read keeps the value it had.
 ADULT_W = r'(?:erwachsene[nmrs]?|adultes?|adulti?|adulto|взросл\w+)'
-CHILD_W = (r'(?<!\w)(?:children|child|kids|kid|kinder|kind(?:es)?|enfants?|bambin[oi]|bimbi?'
-           r'|ребён\w+|ребен\w+|дет(?:ей|и|ям))(?!\w)')
+CHILD_W = (r'(?<![^\W\d_])(?:children|child|kids|kid|kinder(?:n)?|kind(?:es)?|enfants?|bambin[oi]|bimbi?'
+           r'|ребён\w+|ребен\w+|дет(?:ей|и|ям))(?:ي|نا|هم)?(?!\w)')
 AGE_UNIT = (r'(?:jährig\w*|jahre?n?|ans?|anni|anno|лет|года|год|years?[- ]old|year[- ]old)'
             r'(?![a-zà-ÿа-я])')
 
