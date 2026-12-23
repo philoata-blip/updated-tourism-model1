@@ -58,5 +58,29 @@ class PartyTest(unittest.TestCase):
                 self.assertEqual(len(parse_party(msg)[1]), n)
 
 
+    def test_arabic_proclitic_child_read(self):
+        self.assertEqual(parse_party('3 كبار وطفل عنده 7 سنين'), (3, [7], []))
+        self.assertEqual(parse_party('2 بالغين وطفلنا عنده 5')[1], [5])
+        self.assertEqual(parse_party('الطفل عنده 7')[1], [7])
+
+    def test_kind_of_is_not_child(self):
+        self.assertEqual(parse_party('2 adults, what kind of 3 hour tour do you have')[1], [])
+        self.assertEqual(parse_party('any kind of 2 day trip')[1], [])
+        self.assertEqual(parse_party('2 Erwachsene und ein Kind von 7')[1], [7])
+
+    def test_later_listed_ages_clear_range(self):
+        said = ('how much is the total for the giza tour, 2 adults and five children between '
+                '2 and 14? the 5 kids are aged 3, 5, 8, 10 and 13')
+        r = resolve(said, cat, ['giza'])
+        self.assertEqual(r['children'], [3, 5, 8, 10, 13])
+        self.assertIs(r['ages_uncertain'], False)
+        self.assertIn('quote', r)
+        self.assertFalse(any('range' in n for n in r['notes']))
+
+    def test_later_partial_ages_keep_range(self):
+        said = '2 adults and five children between 2 and 14. the 5 kids are aged 3 and 5'
+        self.assertIs(resolve(said, cat, ['giza'])['ages_uncertain'], True)
+
+
 if __name__ == '__main__':
     unittest.main()

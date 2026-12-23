@@ -38,7 +38,10 @@ NUM_WORDS = {
 
 NUM = (r'(?:(?<!\d)\d{1,2}(?!\d)|(?<!\w)(?:' + '|'.join(sorted(NUM_WORDS, key=len, reverse=True))
        + r')(?!\w))')
-CHILD = (r'(?<![^\W\d_])(?:welad|awlad|atfal|children|child|kids|kid|أطفال|اطفال|ولاد|أولاد|طفل|اولاد'
+# A child word stands alone, or follows an Arabic proclitic glued to it (و and, ب with,
+# ل for, ف so; وال/بال/لل end in ل): "وطفل عنده 7". Measured 23 Dec: without the
+# proclitics 40 Arabic party turns lost their child.
+CHILD = (r'(?:(?<![^\W\d_])|(?<=[وبلف]))(?:welad|awlad|atfal|children|child|kids|kid|أطفال|اطفال|ولاد|أولاد|طفل|اولاد'
          r'|kindern|kinder|enfants|enfant|bambini|bambino|bimbi|bimbo'
          r'|ребёнок|ребёнка|ребенок|ребенка|детей|дети)(?:ي|نا|هم)?(?!\w)')
 ADULT = (r'(?<!\w)(?:adults|adult|people|persons|person|pax|بالغين|كبار|أفراد|افراد|اشخاص|أشخاص|نفر'
@@ -73,7 +76,15 @@ CHANGE = re.compile(r'(actually|make it|change it|rather|instead|on second thoug
 
 
 def parse_party(message):
-    """Return (adults, children_ages, notes).
+    """Return (adults, children_ages, notes)."""
+    return _parse_party(message)[:3]
+
+
+def _parse_party(message):
+    """Return (adults, children_ages, notes, ages_uncertain).
+
+    ages_uncertain is True when an age range reaching 12 is the only word on the ages,
+    so no total can be stated until each child's age is known.
 
     Two rules that a wrong invoice taught us:
     - a stated total party size with a stated number of children inside it means the
@@ -86,6 +97,7 @@ def parse_party(message):
     total = None
     adults = None
     ages = []
+    uncertain = False
 
     # a total party size: "we are 17 people", "17 of us", "17 pax"
     m = re.search(r'(?:we are |there are |we\'re |احنا )(' + NUM + r')(?=\s*(?:,|of|people|persons?|pax|أفراد|افراد|اشخاص|أشخاص|نفر|$))', t)
@@ -118,18 +130,31 @@ def parse_party(message):
     # children with a count and an age range: "five of the children are between 2 and 14"
     m = re.search(r'(' + NUM + r')\s+(?:of\s+(?:the\s+)?|of\s+them\s+|including\s+)?' + CHILD
                   + r'\s+(?:are|is)?\s*(?:between|من|بين)\s*(\d{1,2})\s*(?:and|to|و|ل)\s*(\d{1,2})', t)
+    range_end = None
     if m:
         n, lo, hi = number(m.group(1)), int(m.group(2)), int(m.group(3))
         ages = [None] * n
-        notes.append(f'{n} children, ages given as a range {lo}-{hi}')
+        range_end = m.end()
+        range_notes = [f'{n} children, ages given as a range {lo}-{hi}']
         if hi >= 12:
-            notes.append(f'{n} children aged {lo}-{hi}; the range reaches 12, so ask for each '
-                         f"child's age before stating a total")
+            uncertain = True
+            range_notes.append(f'{n} children aged {lo}-{hi}; the range reaches 12, so ask for each '
+                               f"child's age before stating a total")
+        notes += range_notes
 
-    # children with ages listed: "2 welad 3andohom 5 w 10 sanawat"
-    if not ages:
-        m = re.search(r'(' + NUM + r')\s*' + CHILD + r'[^.]{0,25}?(?:3andohom|andohom|aged|عندهم|عمرهم)\s*(.+)', t)
-        if m:
+    # children with ages listed: "2 welad 3andohom 5 w 10 sanawat". The whole thread is
+    # parsed as one text, so a complete list given after a range replaces the range.
+    if not ages or range_end is not None:
+        m = re.compile(r'(' + NUM + r')\s*' + CHILD + r'[^.]{0,25}?(?:3andohom|andohom|aged|عندهم|عمرهم)\s*(.+)'
+                       ).search(t, range_end or 0)
+        if m and range_end is not None:
+            n = number(m.group(1))
+            found = [int(x) for x in re.findall(r'\d{1,2}', m.group(2)) if int(x) <= 90]
+            if n and len(found) >= n:
+                ages = found[:n]
+                notes = [x for x in notes if x not in range_notes]
+                uncertain = False
+        elif m:
             n = number(m.group(1))
             found = [int(x) for x in re.findall(r'\d{1,2}', m.group(2)) if int(x) <= 90]
             if found:
@@ -188,7 +213,7 @@ def parse_party(message):
         adults, ages = 2, [None]
         notes.append('couple plus one child')
 
-    return adults, ages, notes
+    return adults, ages, notes, uncertain
 
 
 
@@ -198,8 +223,9 @@ def parse_party(message):
 # ein 7-jähriges Kind" priced nothing. These patterns only ever fill a slot the earlier
 # rules left empty, so a phrase the parser already read keeps the value it had.
 ADULT_W = r'(?:erwachsene[nmrs]?|adultes?|adulti?|adulto|взросл\w+)'
-CHILD_W = (r'(?<![^\W\d_])(?:children|child|kids|kid|kinder(?:n)?|kind(?:es)?|enfants?|bambin[oi]|bimbi?'
-           r'|ребён\w+|ребен\w+|дет(?:ей|и|ям))(?:ي|نا|هم)?(?!\w)')
+# "kind of 3 hour tour" is English, not a child of 3; German "Kind von 7" still reads
+CHILD_W = (r'(?:(?<![^\W\d_])|(?<=[وبلف]))(?:children|child|kids|kid|kinder(?:n)?|kind(?:es)?(?!\s+of\b)|enfants?'
+           r'|bambin[oi]|bimbi?|ребён\w+|ребен\w+|дет(?:ей|и|ям))(?:ي|نا|هم)?(?!\w)')
 AGE_UNIT = (r'(?:jährig\w*|jahre?n?|ans?|anni|anno|лет|года|год|years?[- ]old|year[- ]old)'
             r'(?![a-zà-ÿа-я])')
 
@@ -262,7 +288,7 @@ def parse_dates(message):
 
 def resolve(message, cat=None, items=None, lang='en'):
     """Everything the model should not have to work out for itself."""
-    adults, ages, notes = parse_party(message)
+    adults, ages, notes, uncertain = _parse_party(message)
     count = len(ages)
     for note in notes:
         m = re.match(r'(\d+) children', note)
@@ -270,7 +296,7 @@ def resolve(message, cat=None, items=None, lang='en'):
             count = int(m.group(1))
     out = {'adults': adults, 'children': ages, 'children_count': count,
            'dates': parse_dates(message), 'notes': notes}
-    out['ages_uncertain'] = any('the range reaches 12' in n for n in notes)
+    out['ages_uncertain'] = uncertain
     if cat is not None and items and not out['ages_uncertain']:
         out['quote'] = cat.quote(items, adults or 0, ages or [], lang)
     return out
