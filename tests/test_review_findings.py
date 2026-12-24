@@ -217,6 +217,68 @@ class AgeListWithoutACount(unittest.TestCase):
         self.assertEqual(resolve('طفلة عندها 5')['children'], [5])
 
 
+class RewriteNeverEatsAMoney(Group if False else object):
+    pass
+
+
+class RewriteKeepsTheTotal(unittest.TestCase):
+    """12. The rewrite layer never replaces a reply that carries a computed total or a price.
+
+    Measured 24 Dec: 14 of 20 Russian party turns had a correct total replaced by the
+    start-time line, because "во сколько" was read as a time question.
+    """
+
+    def test_a_reply_with_money_is_never_replaced(self):
+        import client_view as cv
+        self.assertIsNone(cv.wrong_line(
+            'Во сколько это станет?', 'Итого 1325 EGP, включая сбор.',
+            'ru', 'tahrir'))
+        self.assertTrue(cv.carries_money('Итого 1325 EGP'))
+        self.assertFalse(cv.carries_money('Экскурсии начинаются в 8 утра.'))
+
+    def test_a_russian_how_much_is_not_a_time_question(self):
+        import client_view as cv
+        for ask in ('Во сколько это станет?', 'Во сколько обойдётся на троих?',
+                    'Сколько стоит на троих?'):
+            self.assertFalse(bool(cv.START_ASK_ALL.search(ask)), ask)
+        for ask in ('Во сколько начинается экскурсия?', 'В какое время старт?',
+                    'Когда начинается?'):
+            self.assertTrue(bool(cv.START_ASK_ALL.search(ask)), ask)
+
+    def test_the_other_languages_keep_their_time_phrasings(self):
+        import client_view as cv
+        for ask in ('What time does it start?', 'À quelle heure commence la visite ?',
+                    'Um wie viel Uhr beginnt die Tour?', 'A che ora inizia?',
+                    'بكام الجولة؟'.replace('بكام', 'الساعة كام')):
+            self.assertTrue(bool(cv.START_ASK_ALL.search(ask)), ask)
+
+    def test_an_italian_total_question_is_heard(self):
+        import client_view as cv
+        self.assertTrue(bool(cv.TOTAL_ASK.search('quanto spendiamo in tutto?')))
+        self.assertTrue(bool(cv.TOTAL_ASK.search('was macht das zusammen?')))
+        self.assertTrue(bool(cv.TOTAL_ASK.search('сколько всего на троих?')))
+
+    def test_the_party_comes_back_even_on_a_phrasing_we_did_not_list(self):
+        import client_view as cv
+        out = cv.party_echo('Veniamo in tre con un bambino di sette anni, quanto spendiamo in tutto?',
+                            'Il totale complessivo è di 1500 EGP.',
+                            {'adults': 3, 'children': [7], 'quote': {'total': 1500}}, 'it')
+        self.assertIn('3', out)
+        self.assertIn('7', out)
+
+
+class NoInternalIds(unittest.TestCase):
+    """13. An internal catalogue id never reaches the client."""
+
+    def test_the_id_is_stripped(self):
+        import client_view as cv
+        out = cv.strip_item_ids('The 6 days Cairo & Hurghada package (`pkg_redsea_cairo`) is a trip.')
+        self.assertNotIn('pkg_redsea_cairo', out)
+        self.assertNotIn('()', out)
+        out2 = cv.strip_item_ids('The tour (`cairofull`) is 1400 EGP.')
+        self.assertNotIn('cairofull', out2)
+
+
 class DeadBranches(unittest.TestCase):
     """10. The unreachable "hotel pickup" branches are gone."""
 

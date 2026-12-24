@@ -314,7 +314,8 @@ HOTEL_WORD_ANY = re.compile(r'(hotel|hôtel|فندق|отел|albergo|Hotel)', r
 START_ASK_ALL = re.compile(
     r'(بتبدأ|تبدأ|امتى|إمتى|الساعة كام|what time|start|wann|um wie viel uhr|beginnt|startet|abfahrt'
     r'|à quelle heure|commence|départ|débute|a che ora|inizia|partenza|parte il'
-    r'|во сколько|когда начина|начало|отправлен)', re.I)
+    r'|во сколько (?:начин|отправ|выезж|старту)|в какое время|когда начина|когда отправ'
+    r'|начало|отправлен)', re.I)
 
 BARE_FIELDS = ('service_start_text', 'duration_text', 'includes_text')
 
@@ -511,7 +512,8 @@ INTENT_LINES = [
                          r'|geht .{0,12}los|losgeht|ab wann|läuft'
                          r'|à quelle heure|on part|commence|débute|départ|démarre'
                          r'|a che ora|si esce|si parte|inizia|partenza|parte il'
-                         r'|во сколько|с какого часа|когда начина|когда отправление|начало|отправлен|стартует)', re.I),
+                         r'|во сколько (?:начин|отправ|выезж|старту)|в какое время|с какого часа'
+                         r'|когда начина|когда отправление|начало|отправлен|стартует)', re.I),
      # a reply that states a clock time answers the question; one that does not is replaced
      # by the sheet's own start-time answer, which carries both halves of the policy
      ['الساعة', 'الصبح', 'الميعاد', 'يأكد', 'confirm', 'starts at', 'starts',
@@ -639,8 +641,10 @@ PARTY_ASK = re.compile(r'(كبار|بالغ|بالغين|أفراد|adults?|peop
 # combien ?" was answered "Le total s'élève à 2025 EGP." The total was right and the party
 # was gone, because the total-ask list held only the English and Arabic ways of asking.
 TOTAL_ASK = re.compile(r'(إجمالي|اجمالي|الإجمالي|كام الكل|total|altogether|combien|ça monte'
-                       r'|ca monte|en tout|insieme|quanto viene|insgesamt|zusammen'
-                       r'|итого|всего|сколько всего|стоимость)', re.I)
+                       r'|ca monte|en tout|au total|ça fait|ca fait|insieme|quanto viene'
+                       r'|quanto spend|in tutto|spendiamo|totale complessivo'
+                       r'|insgesamt|zusammen|gesamt|was kostet|was macht das'
+                       r'|итого|всего|сколько всего|сколько сто|обойд|в общей сложности|стоимость)', re.I)
 
 # A price question is not a booking: the invoice text says so in its first line, and a
 # reply that opens "Booking noted" and then asks whether to confirm is wrong to the client.
@@ -660,7 +664,12 @@ def party_echo(message, reply, ctx, lang):
     answered with a bare "الإجمالي هو 1675 EGP". The figure was right and the party was
     gone, which reads as the agent having priced something else.
     """
-    if not PARTY_ASK.search(message or '') or not TOTAL_ASK.search(message or ''):
+    if not PARTY_ASK.search(message or ''):
+        return reply
+    # a stated party with a reply that carries the computed total is enough, whatever words
+    # the client used for it: measured 24 Dec, "quanto spendiamo in tutto?" was not on the
+    # list and the Italian party went missing from a right total
+    if not TOTAL_ASK.search(message or '') and not total_matches(reply, ctx):
         return reply
     if not AMOUNT.search(reply or '') or PARTY_SAID.search(reply or ''):
         return reply
@@ -720,12 +729,53 @@ DURATION_ANSWERED = re.compile(
     r'|\bдлится\b|\bдлятся\b|\bдлительность\b|\bдлится\b|\bпродолжительность\b)', re.I)
 
 
+def strip_item_ids(reply):
+    """Take an internal catalogue id out of a reply a client will read.
+
+    Measured 24 Dec: "The 6 days Cairo & Hurghada package (`pkg_redsea_cairo`)" and
+    "(`cairofull`)" reached the client. The id is ours, not theirs.
+    """
+    text = reply or ''
+    for item_id in CATALOGUE.items:
+        if len(item_id) < 4:
+            continue
+        text = re.sub(r'\s*[\(\[]?\s*`?\s*' + re.escape(item_id)
+                        + r'\s*`?\s*[\)\]]?', '', text)
+    text = re.sub(r'\(\s*\)|\[\s*\]', '', text)
+    return re.sub(r'[ \t]{2,}', ' ', text)
+
+
+CURRENCY = re.compile(r'(EGP|جنيه|جنية|EUR|USD|руб|фунт|livre|euro|dollar|€|\$)', re.I)
+
+
+def carries_money(reply):
+    """True when the reply states an amount with a currency on it."""
+    text = reply or ''
+    return bool(AMOUNT.search(text) and CURRENCY.search(text))
+
+
+def total_matches(reply, ctx):
+    """True when the reply states the total computed for this party."""
+    total = ((ctx or {}).get('quote') or {}).get('total')
+    if not total:
+        return False
+    flat = re.sub(r'[,\u00a0\u202f ]', '', reply or '')
+    return str(total) in flat
+
+
 def wrong_line(message, reply, lang, item=None):
     """The sheet's answer when the reply answers a different line of the tour, else None.
 
     Services that are not tours (a SIM, a lunch, an airport pickup) have no start time and
     no length of their own, so their own service answer stands and is never replaced.
+
+    A reply that carries a computed total or a catalogue price is never replaced either: the
+    guard exists to stop a wrong number, and a rewrite that deletes a right one is worse than
+    the gap it fills (measured 24 Dec: 14 Russian party turns lost a correct total to the
+    start line because "во сколько" was read as a time question).
     """
+    if carries_money(reply):
+        return None
     if item:
         it = CATALOGUE.items.get(item)
         if it is not None and it.get('duration_hours') is None:
@@ -758,7 +808,11 @@ def wrong_line(message, reply, lang, item=None):
                            (it.get('duration_text') or {}).get('en')
                 if name == 'includes':
                     return includes_answer(item, lang)
-                return pickup_answer(item, lang) or sheet_answer('start_city', lang) or None
+                # a pickup question is never answered with the start-city line: that is a
+                # different question, and when we do not know the item we leave the reply
+                # alone rather than answer something else (measured 24 Dec: 20 of 74
+                # Russian pickup turns got the start-city line)
+                return pickup_answer(item, lang) or None
             return None
     text = reply or ''
     for name, pattern, markers, topic in INTENT_LINES:
@@ -898,6 +952,13 @@ def client_reply(message, raw, lang, ctx=None):
         if asks_pickup(message) and subject0:
             out['reply'] = (pickup_answer(subject0, answer_lang(raw, lang))
                             or out['reply'])
+        elif subject0 and PICKUP_ASK.search(message or ''):
+            # "is the hotel transfer included in X?" is an includes question about the
+            # transfer, so asks_pickup says no, and the start-city line used to answer it:
+            # a different question, and the wrong one (measured 24 Dec, 20 of 74 Russian
+            # pickup turns). The catalogue's own row answers it.
+            out['reply'] = (pickup_answer(subject0, answer_lang(raw, lang))
+                            or out['reply'])
         else:
             out['reply'] = (topic_answer(message, answer_lang(raw, lang), prefer='start_city')
                             or out['reply'])
@@ -933,4 +994,5 @@ def client_reply(message, raw, lang, ctx=None):
         if rebuilt:
             out['reply'] = rebuilt
             out['handoff'] = 'rebuilt a bare catalogue field'
+    out['reply'] = strip_item_ids(out['reply'])
     return out
