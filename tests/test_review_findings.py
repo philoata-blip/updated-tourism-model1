@@ -279,6 +279,74 @@ class NoInternalIds(unittest.TestCase):
         self.assertNotIn('cairofull', out2)
 
 
+class PoliciesComeFromTheSheet(unittest.TestCase):
+    """14. Paying, refunding, cancelling and rescheduling are answered from the sheet.
+
+    Measured 24 Dec: the app told a German client a booking is "firmly reserved once payment
+    completes" - a policy the catalogue does not have. A client acts on those words.
+    """
+
+    def test_a_payment_promise_is_replaced_by_the_sheets_answer(self):
+        import client_view as cv
+        out = cv.policy_reply(
+            'Kann ich bestätigen, dass die Buchung nach der Zahlung reserviert ist?',
+            'Ja, sobald die Zahlung abgeschlossen ist, ist die Buchung fest reserviert.',
+            'de')
+        self.assertTrue(out)
+        self.assertNotIn('reserviert', out)
+        self.assertIn('Zahlung', out)
+
+    def test_a_refund_promise_comes_from_the_sheet(self):
+        import client_view as cv
+        out = cv.policy_reply(
+            'Confermate che se annullate il tour ricevo un rimborso completo?',
+            'Se noi cancelliamo il tour, ricevi un rimborso completo.', 'it')
+        self.assertTrue(out)
+        self.assertIn('rimborso', out.lower())
+
+    def test_a_price_answer_is_left_alone(self):
+        import client_view as cv
+        self.assertIsNone(cv.policy_reply('Wie viel kostet Gizeh?',
+                                          'Die Tour kostet 450 EGP pro Person.', 'de'))
+
+    def test_an_invented_policy_with_no_sheet_topic_goes_to_the_team(self):
+        import client_view as cv
+        out = cv.policy_reply(
+            'Can you confirm the new price policy you started last month?',
+            'Yes, we updated our pricing policy last month and it is guaranteed for 2027.', 'en')
+        self.assertTrue(out)
+        self.assertTrue('472 8890' in out or 'team' in out.lower())
+
+    def test_every_policy_topic_the_sheet_has_is_answered(self):
+        import client_view as cv
+        for topic in ('deposit', 'postpone', 'company_cancel'):
+            for lang in ('en', 'ar', 'fr', 'it', 'de', 'ru'):
+                self.assertTrue(cv.sheet_answer(topic, lang), (topic, lang))
+
+
+class LengthAndIncludesInEveryLanguage(unittest.TestCase):
+    """15. A length and an includes answer are written in the client's language."""
+
+    def test_a_length_the_table_does_not_name_keeps_its_number(self):
+        import client_view as cv
+        for lang in ('fr', 'de', 'it', 'ru', 'ar'):
+            out = cv.duration_answer('alexfull', lang)
+            self.assertIn('10', out, (lang, out))
+            self.assertNotIn('. 10', out, (lang, out))
+
+    def test_the_lengths_in_the_table_are_unchanged(self):
+        import client_view as cv
+        self.assertEqual(cv.duration_answer('nilecruise', 'fr'), 'Cela dure deux heures et demie.')
+        self.assertEqual(cv.duration_answer('nilecruise', 'de'), 'Es dauert zweieinhalb Stunden.')
+
+    def test_what_do_i_get_with_is_an_includes_question(self):
+        import client_view as cv
+        for ask in ("Qu'est-ce que j'ai avec « Photographie » ?", 'Cosa ho con « Fotografia »?',
+                    'Was habe ich mit « Foto »?', 'Что входит в «Фотография»?'):
+            self.assertTrue(any(p.search(ask) for name, p, _m, _t in cv.INTENT_LINES
+                                if name == 'includes'), ask)
+
+
 class DeadBranches(unittest.TestCase):
     """10. The unreachable "hotel pickup" branches are gone."""
 

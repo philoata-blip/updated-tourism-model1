@@ -504,7 +504,11 @@ INTENT_LINES = [
                           r'|трансфер|заберут|заберёт|встреч|из отеля)', re.I),
      ['استقبال', 'من الفندق', 'بيك أب', 'بيك اب', 'استلام', 'pickup', 'pick up', 'hotel',
       'трансфер', 'заберут', 'abholung', 'prelievo', 'prise en charge'], 'start_city'),
-    ('includes', re.compile(r'(داخل فيها|شامل|بيشمل|يشمل|بتشمل|تشمل|includes|what.*included)', re.I),
+    ('includes', re.compile(r'(داخل فيها|شامل|بيشمل|يشمل|بتشمل|تشمل|includes|what.*included'
+                            r'|qu.est.ce que j.ai|qu.est.ce qui est inclus|que comprend|comprend il'
+                            r'|cosa ho con|cosa include|cosa e incluso|cosa comprende'
+                            r'|was habe ich|was ist enthalten|was beinhaltet|was gehort dazu'
+                            r'|что входит|что я получа|что включено|что в цене)', re.I),
      ['شامل', 'بيشمل', 'يشمل', 'تشمل', 'بتشمل', 'تذاكر', 'دخول', 'مرشد', 'انتقال', 'includes'], None),
     ('start', re.compile(r'(بتبدأ|تبدأ|بتتدا|امتى|إمتى|الساعة كام|what time|start'
                          r'|set off|sets off|set out|what hour|departure|departs'
@@ -609,6 +613,9 @@ DURATION_RU = {1.0: 'Это занимает час.', 1.5: 'Это занима
                3.0: 'Это занимает 3 часа.', 4.0: 'Это занимает 4 часа.', 5.0: 'Это занимает 5 часов.'}
 DURATION_BY_LANG = {'ar': DURATION_AR, 'fr': DURATION_FR, 'de': DURATION_DE,
                     'it': DURATION_IT, 'ru': DURATION_RU}
+DURATION_FALLBACK = {'ar': 'بتاخد {h} ساعات.', 'fr': 'Cela dure {h} heures.',
+                     'de': 'Es dauert {h} Stunden.', 'it': 'Dura {h} ore.',
+                     'ru': 'Это занимает {h} часов.'}
 
 
 def duration_answer(item_id, lang):
@@ -631,7 +638,11 @@ def duration_answer(item_id, lang):
         return DURATION_AR.get(float(hours)) or f'بتاخد {hours:g} ساعات.'
     table = DURATION_BY_LANG.get(lang)
     if table:
-        return table.get(float(hours)) or f'{table.get(1.0, "")} {hours:g}'
+        # a length the table does not name is written with its own number: measured 24 Dec,
+        # a 10-hour tour answered "Cela dure une heure. 10" - the one-hour line with the
+        # number left over at the end
+        return table.get(float(hours)) or DURATION_FALLBACK.get(
+            lang, 'It takes {h} hours.').format(h=f'{hours:g}')
     return DURATION_EN.get(float(hours)) or f'It takes {hours:g} hours.'
 
 
@@ -727,6 +738,43 @@ DURATION_ANSWERED = re.compile(
     r'lasts|takes|duration|length'
     r'|\bdure\b|\bdurent\b|\bdur[ée]e?s?\b|\bdauer\b|\bdauert\b|\bdauern\b|\bdura\b|\bdurano\b|\bdurata\b|\bdurate\b'
     r'|\bдлится\b|\bдлятся\b|\bдлительность\b|\bдлится\b|\bпродолжительность\b)', re.I)
+
+
+# ---------------------------------------------------------------- policy claims
+# Measured 24 Dec, German: "sobald die Zahlung abgeschlossen ist, ist die Buchung fest
+# reserviert" - a payment policy the catalogue does not have. The sheet does answer the
+# questions clients actually ask (deposit, postponing, the company cancelling, card fees,
+# tax), so a policy question is answered from the sheet and a policy claim the sheet cannot
+# back is handed to the team instead of being described.
+POLICY_TOPICS = ('deposit', 'postpone', 'company_cancel', 'card_surcharge', 'taxes', 'tax_invoice')
+POLICY_ASK = re.compile(
+    r'(pay\w*|payment|deposit|refund\w*|cancel\w*|reschedul\w*|postpon\w*|policy|policies'
+    r'|price[s]? (?:change|update)|updated (?:the )?pric'
+    r'|دفع|استرداد|إلغاء|الغاء|تأجيل|تاجيل|سياسة|مقدم|عربون'
+    r'|paye|paiement|rembours|annul|reporter|acompte|politique'
+    r'|pagamento|rimbors|annull|rinvi\w*|acconto|politica'
+    r'|zahlung|bezahl\w*|erstatt|stornier|verschieb|anzahlung|richtlinie'
+    r'|оплат\w*|возврат|отмен\w*|перенес\w*|предоплат\w*|политик)', re.I)
+POLICY_CLAIM = re.compile(
+    r'(refund\w*|reschedul\w*|postpon\w*|cancel\w*|reserv\w*|is guaranteed|we guarantee|abgeschlossen'
+    r'|confirmation email|bestätigung|rembours\w*|annul\w*|reporter|report\w*'
+    r'|rimbors\w*|annull\w*|rinvi\w*|erstatt\w*|stornier\w*|verschieb\w*|garantier\w*'
+    r'|возврат\w*|отмен\w*|перенес\w*|гарантир\w*|استرداد|إلغاء|الغاء|تأجيل|تاجيل|مؤكد|محجوز)', re.I)
+
+
+def policy_reply(message, reply, lang):
+    """The sheet's policy answer when the reply describes a policy, else None."""
+    if not POLICY_CLAIM.search(reply or ''):
+        return None
+    topics = retrieve(message, lang, CATALOGUE).get('topics') or []
+    for topic_id in topics:
+        if topic_id in POLICY_TOPICS:
+            text = sheet_answer(topic_id, lang)
+            if text:
+                return text
+    if POLICY_ASK.search(message or ''):
+        return HANDOFF.get(lang) or HANDOFF['en']
+    return None
 
 
 def strip_item_ids(reply):
@@ -994,5 +1042,10 @@ def client_reply(message, raw, lang, ctx=None):
         if rebuilt:
             out['reply'] = rebuilt
             out['handoff'] = 'rebuilt a bare catalogue field'
+    if not out['blocked']:
+        policy = policy_reply(message, out['reply'], answer_lang(raw, lang))
+        if policy:
+            out['reply'] = policy
+            out['handoff'] = 'policy answer from the sheet'
     out['reply'] = strip_item_ids(out['reply'])
     return out
