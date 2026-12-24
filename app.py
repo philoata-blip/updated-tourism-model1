@@ -214,8 +214,10 @@ def call_model(messages, timeout=90, retries=3):
 
 PRICE_ASK = re.compile(
     r'(الإجمالي|اجمالي|كام|بكام|السعر|سعر|تكلفة|total|how much|price'
-    r'|kostet|kosten|preis|insgesamt|wie viel|coûte|coute|prix|combien'
-    r'|costo|costa|prezzo|quanto|totale|стоит|стоимость|цена|сколько|итого)', re.I)
+    r'|kostet|kosten|preis|insgesamt|wie viel|zusammen|gesamt|was macht das'
+    r'|coûte|coute|prix|combien|ça fait|ca fait|en tout|au total'
+    r'|costo|costa|prezzo|quanto|totale|in tutto|viene'
+    r'|стоит|стоимость|цена|сколько|итого|всего)', re.I)
 
 BOOKING_CUE = re.compile(
     r'(احجز|أحجز|احجزه|احجزها|احجزهم|نحجز|حجز|بروك|book|booking|reserve|reservation)', re.I)
