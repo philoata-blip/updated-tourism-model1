@@ -16,7 +16,8 @@ CORE = ROOT
 sys.path.insert(0, ROOT)
 sys.path.insert(0, CORE)
 
-from pricing import Catalogue            # noqa: E402
+from pricing import Catalogue
+from slots import resolve            # noqa: E402
 from slots import parse_party            # noqa: E402
 import client_view                       # noqa: E402
 import app as app_module                 # noqa: E402
@@ -169,6 +170,51 @@ class PartyEcho(unittest.TestCase):
             'we are 2 adults with a baby, how much altogether', 'The total is 2500 EGP.',
             {'adults': 2, 'children': [0]}, 'en')
         self.assertIn('0-year-old', out)
+
+
+class AgeListWithoutACount(unittest.TestCase):
+    """11. A list of ages is read as a list even with no count in front of it.
+
+    Measured 24 Dec on the merged tree: "2 adults with children aged 8 and 10" priced one
+    child, 2050 EGP for a cruise that is 2730, because the list was only read when a
+    number came before the child word.
+    """
+
+    def test_the_reviewers_first_case(self):
+        r = resolve('We are 2 adults with children aged 8 and 10 for the Nile dinner '
+                    'cruise, how much altogether?')
+        self.assertEqual(r['children'], [8, 10])
+        q = Catalogue().quote(['nilecruise'], r['adults'], r['children'])
+        self.assertEqual(q['total'], 2730)
+
+    def test_the_reviewers_second_case(self):
+        r = resolve('2 adults and two children aged 4 and 5 for the Nile dinner cruise, '
+                    'what is the total?')
+        self.assertEqual(r['children'], [4, 5])
+        q = Catalogue().quote(['nilecruise'], r['adults'], r['children'])
+        self.assertEqual(q['total'], 1400)
+
+    def test_a_list_without_a_count_word(self):
+        for msg in ('children aged 8 and 10', 'children aged 8, 10', 'children aged 8,10',
+                    'kids aged 8 and 10', 'children 8 and 10', '2 kids (8 and 10)'):
+            self.assertEqual(resolve(msg)['children'], [8, 10], msg)
+
+    def test_three_ages_are_three_children(self):
+        self.assertEqual(resolve('children aged 8, 10 and 12')['children'], [8, 10, 12])
+
+    def test_a_headcount_after_the_ages_is_not_an_age(self):
+        r = resolve('children aged 8 and 10 for 2 adults')
+        self.assertEqual(r['children'], [8, 10])
+        self.assertEqual(r['adults'], 2)
+
+    def test_the_same_list_in_the_other_languages(self):
+        self.assertEqual(resolve('2 adultes avec des enfants de 8 et 10 ans')['children'], [8, 10])
+        self.assertEqual(resolve('2 Erwachsene mit Kindern im Alter von 8 und 10')['children'], [8, 10])
+        self.assertEqual(resolve('اطفال عندهم 8 و 10 سنين')['children'], [8, 10])
+
+    def test_one_child_named_with_one_age_still_reads(self):
+        self.assertEqual(resolve('a child aged 10')['children'], [10])
+        self.assertEqual(resolve('طفلة عندها 5')['children'], [5])
 
 
 class DeadBranches(unittest.TestCase):

@@ -68,6 +68,35 @@ def number(tok):
     return NUM_WORDS.get(tok)
 
 
+# A list of ages after the child word: "8 and 10", "4, 5", "8,10", "8 و 10".
+AGE_SEP = re.compile(r'\s*(?:,|/|&|\+|and|und|et|y|e|w|و|и)\s*')
+NOT_AGE = re.compile(r'\s*(?:adults?|people|persons?|pax|بالغين|كبار|أفراد|افراد|اشخاص|أشخاص|نفر'
+                     r'|erwachsene\w*|adultes?|adulti|взросл\w*)')
+
+
+def age_chain(seg):
+    """Read a run of ages from the start of seg: '8 and 10' is two children, not one.
+
+    Measured 24 Dec: "2 adults with children aged 8 and 10" priced one child (2050 for a
+    cruise that is 2730), because the list was only read when a count came before it.
+    Stops at the first number that cannot be an age and at an adults word, so
+    "children aged 8 and 10 for 2 adults" reads two ages and not three.
+    """
+    out = []
+    while True:
+        m = re.match(r'\s*(\d{1,2})(?!\d)', seg)
+        if not m:
+            return out
+        age = int(m.group(1))
+        if age > 17 or NOT_AGE.match(seg[m.end():]):
+            return out
+        out.append(age)
+        sep = AGE_SEP.match(seg[m.end():])
+        if not sep:
+            return out
+        seg = seg[m.end() + sep.end():]
+
+
 # A client who changes their mind mid-conversation says so: "we said 3 adults, but actually
 # make it 2". Measured 23 Dec: the resolver read the first count and priced 3.
 CHANGE = re.compile(r'(actually|make it|change it|rather|instead|on second thought'
@@ -166,6 +195,35 @@ def _parse_party(message):
             elif n:
                 ages = [None] * n
 
+    # "a child aged 10", "children aged 8 and 10", "kids aged 8, 10 and 12"
+    if not ages or all(a is None for a in ages):
+        for m in re.finditer(r'(?:a |an |one |my |واحد )?' + CHILD
+                             + r'[^.]{0,15}?(?:aged|is|عمره|عندو|عنده|عندها|عمرها)'
+                             + r'(?=\s*[\(\[]?\s*\d)', t):
+            found = age_chain(t[m.end():])
+            if found:
+                ages.extend(found)
+                break
+
+    # the same list in the other languages: "enfants de 8 et 10 ans", "Kindern im Alter
+    # von 8 und 10", "اطفال عندهم 8 و 10 سنين"
+    if not ages or all(a is None for a in ages):
+        m = re.search(CHILD + r'[^.]{0,30}?(?:im\s+alter\s+von|alter\s+von|возрасте'
+                      r'|de|des|di|von|عندهم|عمرهم|أعمارهم|اعمارهم|بأعمار|باعمار)\s*', t)
+        if m:
+            found = age_chain(t[m.end():])
+            if found:
+                ages = found
+
+    # "2 kids (8 and 10)", "children 8 and 10": ages right after the child word
+    if not ages or all(a is None for a in ages):
+        m = re.search(r'(?:(' + NUM + r')\s*)?' + CHILD + r'\s*[\(\[]?\s*', t)
+        if m:
+            found = age_chain(t[m.end():])
+            if found:
+                n = number(m.group(1)) if m.group(1) else None
+                ages = (found[:n] + [None] * max(0, n - len(found))) if n else found
+
     # children with a count only: "five children", "2 kids"
     if not ages:
         m = re.search(r'(' + NUM + r')\s*(?:of\s+(?:the\s+)?|of\s+them\s+|including\s+)?' + CHILD, t)
@@ -178,11 +236,6 @@ def _parse_party(message):
                       r'\s+kind(?:es)?(?!\w)', t)
         if m and number(m.group(1)) is not None:
             ages = [None] * number(m.group(1))
-
-    # "a child aged 10"
-    if not ages:
-        for m in re.finditer(r'(?:a |an |one |my |واحد )?' + CHILD + r'[^.]{0,15}?(?:aged|is|عمره|عندو|عنده|عندها|عمرها|عمره)\s*(\d{1,2})\b', t):
-            ages.append(int(m.group(1)))
 
     if re.search(r'(no children|no kids|بدون أطفال|مفيش أطفال|mafeesh atfal'
                  r'|keine kinder|ohne kinder|pas d.enfants|aucun enfant|sans enfant'
