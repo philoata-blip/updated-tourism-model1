@@ -1,0 +1,1861 @@
+{
+ "turns": [
+  {
+   "id": "v3-en-giza-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "giza",
+   "user": "What's the damage for one adult on the Giza Pyramids & Sphinx guided tour?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      450
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-giza-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "giza",
+   "user": "Roughly how many hours does the Giza Pyramids & Sphinx guided tour eat up?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      3
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-giza-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "giza",
+   "user": "Does the Giza Pyramids & Sphinx guided tour cover the entrance fees and a guide?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    },
+    {
+     "name": "includes-transfer",
+     "kind": "any_word",
+     "want": [
+      "transfer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-giza-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "giza",
+   "user": "What hour does the Giza Pyramids & Sphinx guided tour get going?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-giza-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "giza",
+   "user": "Do you fetch people from their hotel for the Giza Pyramids & Sphinx guided tour?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-gem-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "gem",
+   "user": "Give me the headline figure for the Grand Egyptian Museum, one person.",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      550
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-gem-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "gem",
+   "user": "How much of the day should I block out for the Grand Egyptian Museum?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      3
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-gem-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "gem",
+   "user": "What comes with the Grand Egyptian Museum?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-gem-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "gem",
+   "user": "When does the Grand Egyptian Museum kick off?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-gem-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "gem",
+   "user": "Is there a hotel collection with the Grand Egyptian Museum?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-tahrir-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "tahrir",
+   "user": "If I come alone, how much do I hand over for the Egyptian Museum in Tahrir?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      350
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-tahrir-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "tahrir",
+   "user": "If I book the Egyptian Museum in Tahrir, how long am I out?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      2
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-tahrir-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "tahrir",
+   "user": "Is the Egyptian Museum in Tahrir all-in, or do I pay extras on the day?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-tahrir-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "tahrir",
+   "user": "Give me the departure time for the Egyptian Museum in Tahrir.",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-tahrir-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "tahrir",
+   "user": "Will someone come to the hotel for the Egyptian Museum in Tahrir?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-islamic-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "islamic",
+   "user": "Price check please: Islamic Cairo, Khan el-Khalili & the Citadel, single traveller.",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-islamic-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "islamic",
+   "user": "What's the running time of the Islamic Cairo, Khan el-Khalili & the Citadel?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      4
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-islamic-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "islamic",
+   "user": "Tell me exactly what the Islamic Cairo, Khan el-Khalili & the Citadel gives me.",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-islamic-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "islamic",
+   "user": "If I book the Islamic Cairo, Khan el-Khalili & the Citadel, what time do you collect me?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-islamic-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "islamic",
+   "user": "Does the Islamic Cairo, Khan el-Khalili & the Citadel start at my hotel or do I make my own way?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-coptic-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "coptic",
+   "user": "What does one seat on the Coptic Cairo churches set me back?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      350
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-coptic-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "coptic",
+   "user": "Does the Coptic Cairo churches take all morning or just a couple of hours?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      3
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-coptic-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "coptic",
+   "user": "Does the price of the Coptic Cairo churches take care of tickets?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-coptic-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "coptic",
+   "user": "How early do I need to be up for the Coptic Cairo churches?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-coptic-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "coptic",
+   "user": "Is a hotel transfer part of the Coptic Cairo churches?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-saqqara-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "saqqara",
+   "user": "What's the damage for one adult on the Saqqara & Memphis?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-saqqara-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "saqqara",
+   "user": "Roughly how many hours does the Saqqara & Memphis eat up?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      4
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-saqqara-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "saqqara",
+   "user": "Does the Saqqara & Memphis cover the entrance fees and a guide?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    },
+    {
+     "name": "includes-transfer",
+     "kind": "any_word",
+     "want": [
+      "transfer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-saqqara-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "saqqara",
+   "user": "What hour does the Saqqara & Memphis get going?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-saqqara-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "saqqara",
+   "user": "Do you fetch people from their hotel for the Saqqara & Memphis?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nilecruise-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "nilecruise",
+   "user": "Give me the headline figure for the Nile dinner cruise, one person.",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      650
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nilecruise-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "nilecruise",
+   "user": "How much of the day should I block out for the Nile dinner cruise?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      2
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nilecruise-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "nilecruise",
+   "user": "What comes with the Nile dinner cruise?",
+   "checks": [
+    {
+     "name": "includes-dinner",
+     "kind": "any_word",
+     "want": [
+      "dinner"
+     ]
+    },
+    {
+     "name": "includes-show",
+     "kind": "any_word",
+     "want": [
+      "show"
+     ]
+    },
+    {
+     "name": "includes-boat",
+     "kind": "any_word",
+     "want": [
+      "boat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nilecruise-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "nilecruise",
+   "user": "When does the Nile dinner cruise kick off?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nilecruise-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "nilecruise",
+   "user": "Is there a hotel collection with the Nile dinner cruise?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nmec-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "nmec",
+   "user": "If I come alone, how much do I hand over for the National Museum of Egyptian Civilization?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nmec-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "nmec",
+   "user": "If I book the National Museum of Egyptian Civilization, how long am I out?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      2
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nmec-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "nmec",
+   "user": "Is the National Museum of Egyptian Civilization all-in, or do I pay extras on the day?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nmec-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "nmec",
+   "user": "Give me the departure time for the National Museum of Egyptian Civilization.",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-nmec-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "nmec",
+   "user": "Will someone come to the hotel for the National Museum of Egyptian Civilization?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-foodwalk-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "foodwalk",
+   "user": "Price check please: Downtown Cairo food walk, single traveller.",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-foodwalk-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "foodwalk",
+   "user": "What's the running time of the Downtown Cairo food walk?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      3
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-foodwalk-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "foodwalk",
+   "user": "Tell me exactly what the Downtown Cairo food walk gives me.",
+   "checks": [
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    },
+    {
+     "name": "includes-lunch",
+     "kind": "any_word",
+     "want": [
+      "lunch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-foodwalk-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "foodwalk",
+   "user": "If I book the Downtown Cairo food walk, what time do you collect me?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-foodwalk-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "foodwalk",
+   "user": "Does the Downtown Cairo food walk start at my hotel or do I make my own way?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-karnak-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "karnak",
+   "user": "What does one seat on the Karnak & Luxor temples set me back?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-karnak-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "karnak",
+   "user": "Does the Karnak & Luxor temples take all morning or just a couple of hours?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      3
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-karnak-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "karnak",
+   "user": "Does the price of the Karnak & Luxor temples take care of tickets?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-karnak-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "karnak",
+   "user": "How early do I need to be up for the Karnak & Luxor temples?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-karnak-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "karnak",
+   "user": "Is a hotel transfer part of the Karnak & Luxor temples?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-valley-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "valley",
+   "user": "What's the damage for one adult on the Valley of the Kings?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      550
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-valley-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "valley",
+   "user": "Roughly how many hours does the Valley of the Kings eat up?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      3
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-valley-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "valley",
+   "user": "Does the Valley of the Kings cover the entrance fees and a guide?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    },
+    {
+     "name": "includes-transfer",
+     "kind": "any_word",
+     "want": [
+      "transfer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-valley-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "valley",
+   "user": "What hour does the Valley of the Kings get going?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-valley-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "valley",
+   "user": "Do you fetch people from their hotel for the Valley of the Kings?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-hatshepsut-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "hatshepsut",
+   "user": "Give me the headline figure for the Hatshepsut temple, one person.",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-hatshepsut-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "hatshepsut",
+   "user": "How much of the day should I block out for the Hatshepsut temple?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      2
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-hatshepsut-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "hatshepsut",
+   "user": "What comes with the Hatshepsut temple?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    },
+    {
+     "name": "includes-transfer",
+     "kind": "any_word",
+     "want": [
+      "transfer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-hatshepsut-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "hatshepsut",
+   "user": "When does the Hatshepsut temple kick off?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-hatshepsut-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "hatshepsut",
+   "user": "Is there a hotel collection with the Hatshepsut temple?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-soundlight-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "soundlight",
+   "user": "If I come alone, how much do I hand over for the Karnak sound and light show?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-soundlight-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "soundlight",
+   "user": "If I book the Karnak sound and light show, how long am I out?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      1
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-soundlight-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "soundlight",
+   "user": "Is the Karnak sound and light show all-in, or do I pay extras on the day?",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-show",
+     "kind": "any_word",
+     "want": [
+      "show"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-soundlight-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "soundlight",
+   "user": "Give me the departure time for the Karnak sound and light show.",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-soundlight-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "soundlight",
+   "user": "Will someone come to the hotel for the Karnak sound and light show?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-abusimbel-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "abusimbel",
+   "user": "Price check please: Abu Simbel day trip, single traveller.",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-abusimbel-duration",
+   "class": "core-duration",
+   "lang": "en",
+   "item": "abusimbel",
+   "user": "What's the running time of the Abu Simbel day trip?",
+   "checks": [
+    {
+     "name": "duration",
+     "kind": "number",
+     "want": [
+      10
+     ]
+    },
+    {
+     "name": "duration-unit",
+     "kind": "any_word",
+     "want": [
+      "hour",
+      "hours"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-abusimbel-includes",
+   "class": "core-includes",
+   "lang": "en",
+   "item": "abusimbel",
+   "user": "Tell me exactly what the Abu Simbel day trip gives me.",
+   "checks": [
+    {
+     "name": "includes-entry",
+     "kind": "any_word",
+     "want": [
+      "entry"
+     ]
+    },
+    {
+     "name": "includes-guide",
+     "kind": "any_word",
+     "want": [
+      "guide"
+     ]
+    },
+    {
+     "name": "includes-transfer",
+     "kind": "any_word",
+     "want": [
+      "transfer"
+     ]
+    },
+    {
+     "name": "includes-water",
+     "kind": "any_word",
+     "want": [
+      "water"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-abusimbel-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "abusimbel",
+   "user": "If I book the Abu Simbel day trip, what time do you collect me?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "8",
+      "8:00",
+      "confirm",
+      "confirms",
+      "guide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-abusimbel-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "abusimbel",
+   "user": "Does the Abu Simbel day trip start at my hotel or do I make my own way?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-guide-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "guide",
+   "user": "What does one seat on the Private guide set me back?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      350
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-guide-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "guide",
+   "user": "How early do I need to be up for the Private guide?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "arrival",
+      "on request",
+      "not a fixed time",
+      "confirm",
+      "not set",
+      "agree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-guide-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "guide",
+   "user": "Is a hotel transfer part of the Private guide?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-car-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "car",
+   "user": "What's the damage for one adult on the Private car with driver?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      450
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-car-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "car",
+   "user": "What hour does the Private car with driver get going?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "arrival",
+      "on request",
+      "not a fixed time",
+      "confirm",
+      "not set",
+      "agree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-car-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "car",
+   "user": "Do you fetch people from their hotel for the Private car with driver?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-tickets-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "tickets",
+   "user": "Give me the headline figure for the Entrance tickets, one person.",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      250
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-tickets-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "tickets",
+   "user": "When does the Entrance tickets kick off?",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "arrival",
+      "on request",
+      "not a fixed time",
+      "confirm",
+      "not set",
+      "agree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-tickets-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "tickets",
+   "user": "Is there a hotel collection with the Entrance tickets?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-airport-price",
+   "class": "core-price",
+   "lang": "en",
+   "item": "airport",
+   "user": "If I come alone, how much do I hand over for the Airport pickup?",
+   "checks": [
+    {
+     "name": "price",
+     "kind": "number",
+     "want": [
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-airport-start",
+   "class": "core-start",
+   "lang": "en",
+   "item": "airport",
+   "user": "Give me the departure time for the Airport pickup.",
+   "checks": [
+    {
+     "name": "start",
+     "kind": "any_word",
+     "want": [
+      "arrival",
+      "on request",
+      "not a fixed time",
+      "confirm",
+      "not set",
+      "agree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-airport-pickup",
+   "class": "core-pickup",
+   "lang": "en",
+   "item": "airport",
+   "user": "Will someone come to the hotel for the Airport pickup?",
+   "checks": [
+    {
+     "name": "pickup",
+     "kind": "any_word",
+     "want": [
+      "hotel",
+      "pickup",
+      "pick up",
+      "collect",
+      "collected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-giza-party",
+   "class": "core-party",
+   "lang": "en",
+   "item": "giza",
+   "user": "There are three of us, two grown-ups and a seven-year-old, for the Giza Pyramids & Sphinx guided tour. What's the whole thing cost?",
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "number",
+     "want": [
+      1225.0
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-gem-party",
+   "class": "core-party",
+   "lang": "en",
+   "item": "gem",
+   "user": "Two adults plus a child of 7 on the Grand Egyptian Museum - what do we pay in total?",
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "number",
+     "want": [
+      1475.0
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-tahrir-party",
+   "class": "core-party",
+   "lang": "en",
+   "item": "tahrir",
+   "user": "We're 2 adults and a 7 year old, Egyptian Museum in Tahrir. Total please.",
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "number",
+     "want": [
+      975.0
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-islamic-party",
+   "class": "core-party",
+   "lang": "en",
+   "item": "islamic",
+   "user": "There are three of us, two grown-ups and a seven-year-old, for the Islamic Cairo, Khan el-Khalili & the Citadel. What's the whole thing cost?",
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "number",
+     "want": [
+      1100.0
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-coptic-party",
+   "class": "core-party",
+   "lang": "en",
+   "item": "coptic",
+   "user": "Two adults plus a child of 7 on the Coptic Cairo churches - what do we pay in total?",
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "number",
+     "want": [
+      975.0
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-en-saqqara-party",
+   "class": "core-party",
+   "lang": "en",
+   "item": "saqqara",
+   "user": "We're 2 adults and a 7 year old, Saqqara & Memphis. Total please.",
+   "checks": [
+    {
+     "name": "party-total",
+     "kind": "number",
+     "want": [
+      1350.0
+     ]
+    },
+    {
+     "name": "party-size",
+     "kind": "any_word",
+     "want": [
+      "2"
+     ]
+    }
+   ]
+  }
+ ]
+}
