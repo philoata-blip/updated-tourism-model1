@@ -270,6 +270,13 @@ class RewriteKeepsTheTotal(unittest.TestCase):
 class NoInternalIds(unittest.TestCase):
     """13. An internal catalogue id never reaches the client."""
 
+    def test_an_ordinary_word_that_is_also_an_id_is_kept(self):
+        import client_view as cv
+        # "guide", "boat", "quad", "lunch" are item ids too; the answer must survive
+        text = ('The Giza Pyramids & Sphinx guided tour includes: entry, guide and transfer. '
+                'The quad ride includes boat, lunch and water.')
+        self.assertEqual(cv.strip_item_ids(text), text)
+
     def test_the_id_is_stripped(self):
         import client_view as cv
         out = cv.strip_item_ids('The 6 days Cairo & Hurghada package (`pkg_redsea_cairo`) is a trip.')

@@ -785,10 +785,11 @@ def strip_item_ids(reply):
     """
     text = reply or ''
     for item_id in CATALOGUE.items:
-        if len(item_id) < 4:
-            continue
-        text = re.sub(r'\s*[\(\[]?\s*`?\s*' + re.escape(item_id)
-                        + r'\s*`?\s*[\)\]]?', '', text)
+        # only a bracketed or backticked id is an id: several of them are ordinary words
+        # ("guide", "boat", "quad", "lunch"), and stripping those eats the answer itself
+        # (measured 25 Dec: "includes entry, guide and transfer" became "includes entry,, transfer")
+        text = re.sub(r'\s*[\(\[]\s*`?' + re.escape(item_id) + r'`?\s*[\)\]]', '', text)
+        text = re.sub(r'\s*`' + re.escape(item_id) + r'`', '', text)
     text = re.sub(r'\(\s*\)|\[\s*\]', '', text)
     return re.sub(r'[ \t]{2,}', ' ', text)
 
