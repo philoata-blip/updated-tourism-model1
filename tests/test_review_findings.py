@@ -354,6 +354,31 @@ class LengthAndIncludesInEveryLanguage(unittest.TestCase):
                                 if name == 'includes'), ask)
 
 
+class ANumberInTheItemNameIsNotAPrice(unittest.TestCase):
+    """16. The guard does not read a number in the item's own name as a figure.
+
+    Measured 25 Dec: a correct French answer, "5 jours de croisière ... est de 9500 EGP par
+    personne", was refused because the 5 in the item's name was not derivable.
+    """
+
+    def test_the_five_days_is_not_a_figure(self):
+        import price_guard as pg
+        from pricing import Catalogue
+        cat = Catalogue()
+        ctx = {'items': ['pkg_nile_cruise'], 'subject_items': ['pkg_nile_cruise'], 'lang': 'fr'}
+        raw = ('Le prix pour le « 5 jours de croisière sur le Nil de Louxor à Assouan » est de '
+               '9500 EGP par personne.')
+        self.assertFalse(pg.check(raw, ctx, cat).get('blocked'))
+
+    def test_an_invented_figure_is_still_refused(self):
+        import price_guard as pg
+        from pricing import Catalogue
+        cat = Catalogue()
+        ctx = {'items': ['pkg_nile_cruise'], 'subject_items': ['pkg_nile_cruise'], 'lang': 'fr'}
+        raw = 'Le prix pour le « 5 jours de croisière » est de 1234 EGP par personne.'
+        self.assertTrue(pg.check(raw, ctx, cat).get('blocked'))
+
+
 class DeadBranches(unittest.TestCase):
     """10. The unreachable "hotel pickup" branches are gone."""
 

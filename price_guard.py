@@ -256,8 +256,19 @@ def check(reply, context=None, catalogue=None):
             blocked.append({'figure': f['value'], 'raw': f['raw'],
                             'reason': 'price quoted with no catalogue facts in context'})
 
+    # a number that is part of the item's own name is not a price: "5 jours de croisière
+    # sur le Nil" is the item, and reading its 5 as a figure refused a correct 9500 EGP
+    # answer (measured 25 Dec, French package price)
+    name_numbers = set()
+    for item_id in (ctx.get('items') or []) + (ctx.get('subject_items') or []):
+        it = cat.items.get(item_id) or {}
+        for name in (it.get('names') or {}).values():
+            name_numbers.update(int(x) for x in re.findall(r'\d{1,6}', name or ''))
+
     for f in figures:
         if blocked and blocked[-1].get('figure') == f['value']:
+            continue
+        if f['value'] in name_numbers:
             continue
         if f['value'] not in allowed:
             blocked.append({'figure': f['value'], 'raw': f['raw'],
