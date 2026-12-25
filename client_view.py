@@ -753,7 +753,7 @@ POLICY_ASK = re.compile(
     r'|دفع|استرداد|إلغاء|الغاء|تأجيل|تاجيل|سياسة|مقدم|عربون'
     r'|paye|paiement|rembours|annul|reporter|acompte|politique'
     r'|pagamento|rimbors|annull|rinvi\w*|acconto|politica'
-    r'|zahlung|bezahl\w*|erstatt|stornier|verschieb|anzahlung|richtlinie'
+    r'|zahl\w*|gebucht|buchung|buch\w*|reservier\w*|erstatt|stornier|verschieb|anzahlung|richtlinie'
     r'|оплат\w*|возврат|отмен\w*|перенес\w*|предоплат\w*|политик)', re.I)
 POLICY_CLAIM = re.compile(
     r'(refund\w*|reschedul\w*|postpon\w*|cancel\w*|reserv\w*|is guaranteed|we guarantee|abgeschlossen'
@@ -772,7 +772,7 @@ def policy_reply(message, reply, lang):
             text = sheet_answer(topic_id, lang)
             if text:
                 return text
-    if POLICY_ASK.search(message or ''):
+    if POLICY_ASK.search(message or '') or BOOK_ASK.search(message or ''):
         return HANDOFF.get(lang) or HANDOFF['en']
     return None
 

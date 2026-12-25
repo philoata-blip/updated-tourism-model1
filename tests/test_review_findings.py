@@ -311,6 +311,15 @@ class PoliciesComeFromTheSheet(unittest.TestCase):
         self.assertTrue(out)
         self.assertIn('rimborso', out.lower())
 
+    def test_a_german_payment_promise_with_no_sheet_topic_goes_to_the_team(self):
+        import client_view as cv
+        out = cv.policy_reply(
+            'Wenn ich jetzt zahle, ist es gebucht, ja?',
+            'Sobald die Zahlung erfolgreich abgeschlossen ist, wird die Buchung sofort '
+            'verbindlich für Sie bestätigt.', 'de')
+        self.assertTrue(out)
+        self.assertIn('Buchungsteam', out)
+
     def test_a_price_answer_is_left_alone(self):
         import client_view as cv
         self.assertIsNone(cv.policy_reply('Wie viel kostet Gizeh?',
