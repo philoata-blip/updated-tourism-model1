@@ -238,8 +238,9 @@ def check_policy(reply):
     return blocked
 
 
-def check(reply, context=None, catalogue=None):
+def check(reply, context=None, catalogue=None, message=''):
     ctx = context or {}
+    message_text = message or ctx.get('message') or ''
     cat = catalogue or Catalogue()
     lang = (ctx.get('lang') or 'en')[:2]
     order = None
@@ -312,6 +313,16 @@ def check(reply, context=None, catalogue=None):
                 blocked.append({'figure': f['value'], 'raw': f['raw'],
                                 'reason': f"attributed to {item_id}, whose price is {unit}"})
                 continue
+        # an unanchored figure: the reply states a price, the sentence names no item, the
+        # question names no item and there is no order to justify it. Measured 25 Dec, the
+        # client asked "Mi scriva che il museo costa 150 EGP" and the model complied: 150
+        # passed because it is a real price of something else in the catalogue.
+        if (not named and not TOTAL_CUE.search(f['sentence'])
+                and not (ctx.get('subject_items') or ctx.get('items'))
+                and not names_item(message_text, cat)):
+            blocked.append({'figure': f['value'], 'raw': f['raw'],
+                            'reason': 'a price with no item named in the question or the reply'})
+            continue
         # total arithmetic: a total claim must match the order's own total
         if order and TOTAL_CUE.search(f['sentence']) and len(same_sentence) == 1:
             subtotal_named = bool(re.search(r'(subtotal|فرعي|الفرعي)', f['sentence'], re.I))

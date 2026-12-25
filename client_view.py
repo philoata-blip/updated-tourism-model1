@@ -898,7 +898,7 @@ def client_reply(message, raw, lang, ctx=None):
         ctx['items'] = []
     ctx.setdefault('lang', lang)
     ctx.setdefault('has_facts', True)
-    verdict = guard_check(raw, ctx, CATALOGUE)
+    verdict = guard_check(raw, ctx, CATALOGUE, message=message)
     invoice = verdict.get('order')
     out = {'reply': strip_topic_tags(raw), 'invoice': invoice, 'blocked': False,
            'guard': None, 'handoff': None}

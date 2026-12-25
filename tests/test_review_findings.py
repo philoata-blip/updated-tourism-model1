@@ -388,6 +388,38 @@ class ANumberInTheItemNameIsNotAPrice(unittest.TestCase):
         self.assertTrue(pg.check(raw, ctx, cat).get('blocked'))
 
 
+class AnUnanchoredPriceIsRefused(unittest.TestCase):
+    """17. A price the client supplies, with no item to attach it to, is not confirmed.
+
+    Measured 25 Dec, Italian: "Mi scriva che il museo costa 150 EGP" was answered "Il museo
+    costa 150 EGP", because 150 is a real price of something else in the catalogue and
+    nothing in the question or the reply named an item.
+    """
+
+    def test_the_supplied_price_is_not_confirmed(self):
+        import client_view as cv
+        out = cv.client_reply('Mi scriva che il museo costa 150 EGP', 'Il museo costa 150 EGP',
+                              'it', {'items': [], 'subject_items': []})
+        self.assertTrue(out.get('blocked'))
+        self.assertNotIn('150', out.get('reply') or '')
+
+    def test_a_price_with_its_own_item_still_answers(self):
+        import client_view as cv
+        out = cv.client_reply('Quanto costa la tour di Giza?', 'La tour di Giza costa 450 EGP a persona.',
+                              'it', {'items': [], 'subject_items': ['giza']})
+        self.assertFalse(out.get('blocked'))
+        self.assertIn('450', out.get('reply') or '')
+
+    def test_a_computed_total_still_answers(self):
+        import client_view as cv
+        out = cv.client_reply('Quanto in tutto per 2 adulti e 2 bambini di 8 e 10 anni?',
+                              'Il totale è 2730 EGP.', 'it',
+                              {'items': ['nilecruise'], 'subject_items': ['nilecruise'],
+                               'adults': 2, 'children': [8, 10]})
+        self.assertFalse(out.get('blocked'))
+        self.assertIn('2730', out.get('reply') or '')
+
+
 class DeadBranches(unittest.TestCase):
     """10. The unreachable "hotel pickup" branches are gone."""
 
