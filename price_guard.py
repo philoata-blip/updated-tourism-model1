@@ -238,6 +238,19 @@ def check_policy(reply):
     return blocked
 
 
+# The catalogue is in Egyptian pounds and the invoice is in pounds. A figure written in
+# another currency is a number the client cannot be charged, whatever the model meant by it
+# (measured 26 Dec, a fresh question: the Giza tour, 450 EGP, came back as "$35").
+FOREIGN_MONEY = re.compile(
+    r'(?:[$\u20ac\u00a3]\s*\d)|(?:\d\s*(?:USD|EUR|GBP|dollars?|euros?|pounds?\b'
+    r'|usd|eur|gbp|دولار|يورو|доллар|евро|dollar|euro))', re.I)
+
+
+def foreign_money(reply):
+    """A figure quoted in a currency that is not the catalogue's."""
+    return bool(FOREIGN_MONEY.search((reply or '').replace('**', '')))
+
+
 def check(reply, context=None, catalogue=None, message=''):
     ctx = context or {}
     message_text = message or ctx.get('message') or ''
@@ -252,6 +265,9 @@ def check(reply, context=None, catalogue=None, message=''):
     figures = find_figures(reply, cat)
 
     blocked = []
+    if foreign_money(reply):
+        blocked.append({'figure': None, 'raw': 'currency',
+                        'reason': 'a price in a currency the catalogue does not use'})
     if figures and ctx.get('has_facts') is False:
         for f in figures:
             blocked.append({'figure': f['value'], 'raw': f['raw'],

@@ -258,6 +258,25 @@ ADDED_LINE = {
 }
 
 
+PRICE_LINE = {
+    'en': 'The {name} is {price} EGP per person.',
+    'ar': '{name} بـ {price} جنيه للفرد.',
+    'fr': 'Le {name} est à {price} EGP par personne.',
+    'it': 'Il {name} costa {price} EGP a persona.',
+    'de': 'Die {name} kostet {price} EGP pro Person.',
+    'ru': '{name} — {price} EGP с человека.',
+}
+
+
+def price_line(item_id, lang):
+    """The catalogue's own per-person price as a sentence, or ''."""
+    it = CATALOGUE.items.get(item_id) if item_id else None
+    if not it or it.get('price_egp') is None:
+        return ''
+    name = (it.get('names') or {}).get(lang) or (it.get('names') or {}).get('en') or item_id
+    return PRICE_LINE.get(lang, PRICE_LINE['en']).format(name=name, price=it['price_egp'])
+
+
 def asks_turning12(message):
     """The client asked about a child who turns 12."""
     return bool(TWELVE_WORD.search(message or '') and CHILD_WORD.search(message or ''))
@@ -382,7 +401,12 @@ def bare_field_reply(message, reply, item_id, lang):
 PICKUP_ASK = re.compile(
     r'(pick\s*up|pickup|بيك أب|بيك اب|استقبال|استلام|prelievo|abholung|abgeholt'
     r'|prise en charge|venir (me|vous) chercher|встреч|заберут|заберём|заберем'
-    r'|трансфер|из отеля|aus dem hotel|dall.hotel|collect|collected|pick(ed)? us up)', re.I)
+    r'|трансфер|из отеля|aus dem hotel|dall.hotel|collect|collected|pick(ed)? us up'
+    # a fresh set found these on 26 Dec: "do you fetch people from their hotel" was answered
+    # with the start-time line because nothing here read "fetch" or "come to the hotel"
+    r'|fetch|come to (?:the|my|our) hotel|from (?:the|my|our) hotel|at (?:the|my|our) hotel'
+    r'|hotel (?:transfer|collection)|collect (?:us|me|people)|ir(?:e|emo) a prendere|abholen'
+    r'|забира(?:ет|ют|ем)|от отеля|من الفندق)', re.I)
 
 DURATION_WORD = re.compile(
     r'(how long|duration|сколько длится|длится|какая длительность|combien de temps|durée'
@@ -982,6 +1006,18 @@ def client_reply(message, raw, lang, ctx=None):
             # the model's figures were wrong; the order's are not
             out['reply'] = invoice_text(invoice, lang, quote=not BOOK_ASK.search(message or ''))
         else:
+            reasons = ' '.join(str(b.get('reason') or '') for b in verdict['blocked'])
+            subject0 = (ctx.get('subject_items') or ctx.get('items') or [None])[0]
+            if 'currency the catalogue does not use' in reasons and subject0:
+                # the model quoted another currency; the catalogue can still price the item
+                line = price_line(subject0, answer_lang(raw, lang))
+                if line:
+                    out['reply'] = line
+                    out['blocked'] = True
+                    out['guard'] = [{'raw': b.get('raw'), 'reason': b.get('reason')}
+                                    for b in verdict['blocked']]
+                    out['handoff'] = 'priced from the catalogue (the model quoted another currency)'
+                    return out
             out['reply'] = verdict['safe_reply'] or fallback_line(lang)
             out['blocked'] = True
             out['guard'] = [{'raw': b.get('raw'), 'reason': b.get('reason')} for b in verdict['blocked']]

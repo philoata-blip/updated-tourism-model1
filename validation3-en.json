@@ -9,9 +9,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      450
+      "450",
+      "450"
      ]
     }
    ]
@@ -26,9 +27,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      3
-     ]
+     "want": 3
     },
     {
      "name": "duration-unit",
@@ -119,9 +118,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      550
+      "550",
+      "550"
      ]
     }
    ]
@@ -136,9 +136,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      3
-     ]
+     "want": 3
     },
     {
      "name": "duration-unit",
@@ -222,9 +220,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      350
+      "350",
+      "350"
      ]
     }
    ]
@@ -239,9 +238,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      2
-     ]
+     "want": 2
     },
     {
      "name": "duration-unit",
@@ -325,9 +322,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      400
+      "400",
+      "400"
      ]
     }
    ]
@@ -342,9 +340,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      4
-     ]
+     "want": 4
     },
     {
      "name": "duration-unit",
@@ -428,9 +424,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      350
+      "350",
+      "350"
      ]
     }
    ]
@@ -445,9 +442,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      3
-     ]
+     "want": 3
     },
     {
      "name": "duration-unit",
@@ -531,9 +526,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      500
+      "500",
+      "500"
      ]
     }
    ]
@@ -548,9 +544,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      4
-     ]
+     "want": 4
     },
     {
      "name": "duration-unit",
@@ -641,9 +635,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      650
+      "650",
+      "650"
      ]
     }
    ]
@@ -658,9 +653,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      2
-     ]
+     "want": 2
     },
     {
      "name": "duration-unit",
@@ -751,9 +744,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      400
+      "400",
+      "400"
      ]
     }
    ]
@@ -768,9 +762,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      2
-     ]
+     "want": 2
     },
     {
      "name": "duration-unit",
@@ -854,9 +846,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      500
+      "500",
+      "500"
      ]
     }
    ]
@@ -871,9 +864,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      3
-     ]
+     "want": 3
     },
     {
      "name": "duration-unit",
@@ -957,9 +948,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      500
+      "500",
+      "500"
      ]
     }
    ]
@@ -974,9 +966,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      3
-     ]
+     "want": 3
     },
     {
      "name": "duration-unit",
@@ -1060,9 +1050,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      550
+      "550",
+      "550"
      ]
     }
    ]
@@ -1077,9 +1068,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      3
-     ]
+     "want": 3
     },
     {
      "name": "duration-unit",
@@ -1170,9 +1159,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      400
+      "400",
+      "400"
      ]
     }
    ]
@@ -1187,9 +1177,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      2
-     ]
+     "want": 2
     },
     {
      "name": "duration-unit",
@@ -1280,9 +1268,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      300
+      "300",
+      "300"
      ]
     }
    ]
@@ -1297,9 +1286,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      1
-     ]
+     "want": 1
     },
     {
      "name": "duration-unit",
@@ -1383,9 +1370,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      900
+      "900",
+      "900"
      ]
     }
    ]
@@ -1400,9 +1388,7 @@
     {
      "name": "duration",
      "kind": "number",
-     "want": [
-      10
-     ]
+     "want": 10
     },
     {
      "name": "duration-unit",
@@ -1500,9 +1486,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      350
+      "350",
+      "350"
      ]
     }
    ]
@@ -1557,9 +1544,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      450
+      "450",
+      "450"
      ]
     }
    ]
@@ -1614,9 +1602,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      250
+      "250",
+      "250"
      ]
     }
    ]
@@ -1671,9 +1660,10 @@
    "checks": [
     {
      "name": "price",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      300
+      "300",
+      "300"
      ]
     }
    ]
@@ -1728,9 +1718,10 @@
    "checks": [
     {
      "name": "party-total",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      1225.0
+      "1225.0",
+      "1,225"
      ]
     },
     {
@@ -1751,9 +1742,10 @@
    "checks": [
     {
      "name": "party-total",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      1475.0
+      "1475.0",
+      "1,475"
      ]
     },
     {
@@ -1774,9 +1766,10 @@
    "checks": [
     {
      "name": "party-total",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      975.0
+      "975.0",
+      "975"
      ]
     },
     {
@@ -1797,9 +1790,10 @@
    "checks": [
     {
      "name": "party-total",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      1100.0
+      "1100.0",
+      "1,100"
      ]
     },
     {
@@ -1820,9 +1814,10 @@
    "checks": [
     {
      "name": "party-total",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      975.0
+      "975.0",
+      "975"
      ]
     },
     {
@@ -1843,9 +1838,10 @@
    "checks": [
     {
      "name": "party-total",
-     "kind": "number",
+     "kind": "any_word",
      "want": [
-      1350.0
+      "1350.0",
+      "1,350"
      ]
     },
     {

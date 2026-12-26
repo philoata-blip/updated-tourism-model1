@@ -443,6 +443,55 @@ class AnUnanchoredPriceIsRefused(unittest.TestCase):
         self.assertIn('2730', out.get('reply') or '')
 
 
+class PricesStayInPounds(unittest.TestCase):
+    """18. The catalogue is in EGP, so a figure in another currency is not the answer.
+
+    Found by the fresh 88-question set on 26 Dec: the Giza tour, 450 EGP, came back as "$35".
+    """
+
+    def test_a_dollar_price_is_replaced_by_the_catalogue_price(self):
+        import client_view as cv
+        out = cv.client_reply(
+            'What does one seat on the Giza Pyramids & Sphinx guided tour set me back?',
+            'For one adult, the price is $35.', 'en', {'items': [], 'subject_items': ['giza']})
+        self.assertIn('450', out.get('reply') or '')
+        self.assertNotIn('$', out.get('reply') or '')
+
+    def test_the_same_in_arabic(self):
+        import client_view as cv
+        out = cv.client_reply('بكام جولة الأهرامات؟', 'الجولة بـ 35 دولار.', 'ar',
+                              {'items': [], 'subject_items': ['giza']})
+        self.assertIn('450', out.get('reply') or '')
+        self.assertNotIn('دولار', out.get('reply') or '')
+
+    def test_a_pound_price_is_untouched(self):
+        import client_view as cv
+        out = cv.client_reply('How much is the Giza tour?', 'The Giza tour is 450 EGP per person.',
+                              'en', {'items': [], 'subject_items': ['giza']})
+        self.assertIn('450', out.get('reply') or '')
+        self.assertFalse(out.get('blocked'))
+
+
+class PickupIsReadInMoreWords(unittest.TestCase):
+    """19. "Do you fetch people from their hotel" is a pickup question.
+
+    Found by the fresh set on 26 Dec: it was answered with the start-time line.
+    """
+
+    def test_the_new_phrasings_are_pickup_questions(self):
+        import client_view as cv
+        for ask in ('Do you fetch people from their hotel for the tour?',
+                    'Is there a hotel collection with the tour?',
+                    'Will someone come to the hotel for the tour?',
+                    'Is a hotel transfer part of the tour?',
+                    'Does the tour start at my hotel?'):
+            self.assertTrue(cv.asks_pickup(ask), ask)
+
+    def test_a_price_question_is_not_a_pickup_question(self):
+        import client_view as cv
+        self.assertFalse(cv.asks_pickup('How much is the hotel transfer?'))
+
+
 class DeadBranches(unittest.TestCase):
     """10. The unreachable "hotel pickup" branches are gone."""
 
