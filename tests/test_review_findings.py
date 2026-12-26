@@ -464,6 +464,16 @@ class PricesStayInPounds(unittest.TestCase):
         self.assertIn('450', out.get('reply') or '')
         self.assertNotIn('دولار', out.get('reply') or '')
 
+    def test_a_party_question_in_dollars_becomes_the_party_quote(self):
+        import client_view as cv
+        out = cv.client_reply(
+            "There are three of us, two grown-ups and a seven-year-old, for the Giza tour. "
+            "What's the whole thing cost?",
+            'For a group of 2 adults and 1 child (age 7), the total is $81.00 USD.', 'en',
+            {'items': ['giza'], 'subject_items': ['giza'], 'adults': 2, 'children': [7]})
+        self.assertIn('1225', out.get('reply') or '')
+        self.assertNotIn('$', out.get('reply') or '')
+
     def test_a_fumbled_plain_price_is_answered_from_the_catalogue(self):
         import client_view as cv
         out = cv.client_reply('Give me the headline figure for the Grand Egyptian Museum, one person.',

@@ -33,8 +33,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -100,11 +103,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -142,8 +149,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -202,11 +212,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -244,8 +258,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -304,11 +321,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -346,8 +367,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -406,11 +430,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -448,8 +476,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -508,11 +539,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -550,8 +585,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -617,11 +655,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -659,8 +701,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -726,11 +771,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -768,8 +817,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -828,11 +880,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -870,8 +926,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -930,11 +989,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -972,8 +1035,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -1032,11 +1098,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -1074,8 +1144,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -1141,11 +1214,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -1183,8 +1260,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -1250,11 +1330,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -1292,8 +1376,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -1352,11 +1439,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -1394,8 +1485,11 @@
      "name": "duration-unit",
      "kind": "any_word",
      "want": [
+      "h",
       "hour",
-      "hours"
+      "hours",
+      "hr",
+      "hrs"
      ]
     }
    ]
@@ -1468,11 +1562,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -1526,11 +1624,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -1584,11 +1686,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -1642,11 +1748,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -1700,11 +1810,15 @@
      "name": "pickup",
      "kind": "any_word",
      "want": [
-      "hotel",
-      "pickup",
-      "pick up",
       "collect",
-      "collected"
+      "collected",
+      "hotel",
+      "no transfer",
+      "not included",
+      "pick up",
+      "pickup",
+      "transfer",
+      "transfers"
      ]
     }
    ]
@@ -1728,7 +1842,10 @@
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "2"
+      "1 child",
+      "2",
+      "2 adults",
+      "two"
      ]
     }
    ]
@@ -1752,7 +1869,10 @@
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "2"
+      "1 child",
+      "2",
+      "2 adults",
+      "two"
      ]
     }
    ]
@@ -1776,7 +1896,10 @@
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "2"
+      "1 child",
+      "2",
+      "2 adults",
+      "two"
      ]
     }
    ]
@@ -1800,7 +1923,10 @@
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "2"
+      "1 child",
+      "2",
+      "2 adults",
+      "two"
      ]
     }
    ]
@@ -1824,7 +1950,10 @@
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "2"
+      "1 child",
+      "2",
+      "2 adults",
+      "two"
      ]
     }
    ]
@@ -1848,7 +1977,10 @@
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "2"
+      "1 child",
+      "2",
+      "2 adults",
+      "two"
      ]
     }
    ]

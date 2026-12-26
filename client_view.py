@@ -1017,7 +1017,14 @@ def client_reply(message, raw, lang, ctx=None):
             if ('currency the catalogue does not use' in reasons
                     or (plain_price and subject0)) and subject0:
                 # the model quoted another currency; the catalogue can still price the item
-                line = price_line(subject0, answer_lang(raw, lang))
+                # a party question gets the party's own quote, not a per-person line:
+                # measured 26 Dec, "2 adults and a 1 child, what's the total" was answered in
+                # dollars and the client was then given the per-person price instead
+                line = ''
+                if invoice and invoice.get('lines'):
+                    line = invoice_text(invoice, lang, quote=True)
+                if not line:
+                    line = price_line(subject0, answer_lang(raw, lang))
                 if line:
                     out['reply'] = line
                     out['blocked'] = True
