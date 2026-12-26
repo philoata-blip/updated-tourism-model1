@@ -135,7 +135,13 @@ class Catalogue:
             if it.get('includes_text'):
                 # a service whose inclusion is a sentence, not a list: the sheet's own words
                 inc = it['includes_text'].get(lang) or it['includes_text'].get('en') or inc
+            start = ''
+            if it.get('service_start_text'):
+                # a service with no fixed start: the sheet's own line for when it starts, so a
+                # start question gets that line and not the duration line beside it
+                start = ' | starts: ' + (it['service_start_text'].get(lang)
+                                         or it['service_start_text'].get('en') or '')
             rows.append(f"- {it['id']} | {name} | {it.get('city_label') or 'any city'} | "
                         f"{int(it['price_egp'])} EGP pp | {dur} | includes: {inc} | "
-                        f"children: {it['child_rule']}")
+                        f"children: {it['child_rule']}{start}")
         return rows
