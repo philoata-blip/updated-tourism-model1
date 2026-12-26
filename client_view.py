@@ -670,7 +670,7 @@ def duration_answer(item_id, lang):
     return DURATION_EN.get(float(hours)) or f'It takes {hours:g} hours.'
 
 
-PARTY_ASK = re.compile(r'(كبار|بالغ|بالغين|أفراد|adults?|people|adultes?|adulti|erwachsene'
+PARTY_ASK = re.compile(r'(كبار|بالغ|بالغين|أفراد|adults?|grown.?ups?|people|adultes?|adulti|erwachsene'
                        r'|взросл|enfants?|bambin[oi]|kinder|дет[ейи]|children|child)', re.I)
 # Measured 23 Dec in French: "On est trois adultes avec un enfant de 7 ans ... ça monte à
 # combien ?" was answered "Le total s'élève à 2025 EGP." The total was right and the party
@@ -679,7 +679,11 @@ TOTAL_ASK = re.compile(r'(إجمالي|اجمالي|الإجمالي|كام ال
                        r'|ca monte|en tout|au total|ça fait|ca fait|insieme|quanto viene'
                        r'|quanto spend|in tutto|spendiamo|totale complessivo'
                        r'|insgesamt|zusammen|gesamt|was kostet|was macht das'
-                       r'|итого|всего|сколько всего|сколько сто|обойд|в общей сложности|стоимость)', re.I)
+                       r'|итого|всего|сколько всего|сколько сто|обойд|в общей сложности|стоимость'
+                       # fresh set, 26 Dec: "what's the whole thing cost" and "total please" were
+                       # not read as total questions, so a party question got a per-person price
+                       r'|whole thing|all together|in total|the lot|cost me|set me back'
+                       r'|complessiv|insomma|в сумме|итогом)', re.I)
 
 # A price question is not a booking: the invoice text says so in its first line, and a
 # reply that opens "Booking noted" and then asks whether to confirm is wrong to the client.
