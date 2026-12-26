@@ -213,7 +213,7 @@ def call_model(messages, timeout=90, retries=3):
 
 
 PRICE_ASK = re.compile(
-    r'(الإجمالي|اجمالي|كام|بكام|السعر|سعر|تكلفة|total|how much|price'
+    r'(الإجمالي|اجمالي|كام|بكام|السعر|سعر|تكلفة|total|how much|price|cost|charge|figure'
     r'|kostet|kosten|preis|insgesamt|wie viel|zusammen|gesamt|was macht das'
     r'|coûte|coute|prix|combien|ça fait|ca fait|en tout|au total'
     r'|costo|costa|prezzo|quanto|totale|in tutto|viene'
