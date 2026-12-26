@@ -708,7 +708,10 @@ def party_echo(message, reply, ctx, lang):
     # a stated party with a reply that carries the computed total is enough, whatever words
     # the client used for it: measured 24 Dec, "quanto spendiamo in tutto?" was not on the
     # list and the Italian party went missing from a right total
-    if not TOTAL_ASK.search(message or '') and not total_matches(reply, ctx):
+    # when a total was computed, the reply must really state it before the party is echoed:
+    # appending a party to a per-person price reads as if that price were the total
+    # (measured 26 Dec). With no computed total there is nothing to check against.
+    if ((ctx or {}).get('quote') or {}).get('total') and not total_matches(reply, ctx):
         return reply
     if not AMOUNT.search(reply or '') or PARTY_SAID.search(reply or ''):
         return reply

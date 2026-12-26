@@ -464,6 +464,16 @@ class PricesStayInPounds(unittest.TestCase):
         self.assertIn('450', out.get('reply') or '')
         self.assertNotIn('دولار', out.get('reply') or '')
 
+    def test_the_party_is_not_echoed_onto_a_per_person_price(self):
+        import client_view as cv
+        msg = ("There are three of us, two grown-ups and a seven-year-old, for the Giza tour. "
+               "What's the whole thing cost?")
+        ctx = {'adults': 2, 'children': [7], 'quote': {'total': 1225}}
+        out = cv.party_echo(msg, 'The Giza tour is 450 EGP per person.', ctx, 'en')
+        self.assertNotIn('7-year-old', out)
+        out2 = cv.party_echo(msg, 'The total is 1225 EGP.', ctx, 'en')
+        self.assertIn('7-year-old', out2)
+
     def test_a_party_question_in_dollars_becomes_the_party_quote(self):
         import client_view as cv
         out = cv.client_reply(
