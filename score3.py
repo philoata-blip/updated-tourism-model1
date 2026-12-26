@@ -24,8 +24,10 @@ def check(reply, turn):
         want = c['want']
         if not isinstance(want, list):
             want = [want]
-        if c['kind'] == 'number':
-            if not any(str(w).replace(',', '') in text for w in want):
+        if c['kind'] == 'number' or c['name'] in ('party-total', 'price'):
+            nums = {int(x) for x in re.findall(r'\d+', text.replace(',', '').replace('.0', ''))}
+            wanted = {int(float(str(w).replace(',', ''))) for w in want}
+            if not (nums & wanted):
                 reasons.append(f"{c['name']}: expected {want}")
         else:
             if not any(str(w).lower() in text for w in want):
