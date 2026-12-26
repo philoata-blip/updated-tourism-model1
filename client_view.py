@@ -1008,7 +1008,14 @@ def client_reply(message, raw, lang, ctx=None):
         else:
             reasons = ' '.join(str(b.get('reason') or '') for b in verdict['blocked'])
             subject0 = (ctx.get('subject_items') or ctx.get('items') or [None])[0]
-            if 'currency the catalogue does not use' in reasons and subject0:
+            # a plain price question the model fumbled is answered from the catalogue: the
+            # client asked what it costs and the catalogue says (measured 26 Dec, fresh set:
+            # three price turns got the handoff line although the price was in the catalogue)
+            plain_price = bool(re.search(r'(price|cost|how much|charge|figure|rate|بكام|سعر'
+                                         r'|كلفة|prix|co[uû]te|tarif|prezzo|costo|preis'
+                                         r'|kostet|цена|стоит|стоимость)', message or '', re.I))
+            if ('currency the catalogue does not use' in reasons
+                    or (plain_price and subject0)) and subject0:
                 # the model quoted another currency; the catalogue can still price the item
                 line = price_line(subject0, answer_lang(raw, lang))
                 if line:

@@ -464,6 +464,13 @@ class PricesStayInPounds(unittest.TestCase):
         self.assertIn('450', out.get('reply') or '')
         self.assertNotIn('دولار', out.get('reply') or '')
 
+    def test_a_fumbled_plain_price_is_answered_from_the_catalogue(self):
+        import client_view as cv
+        out = cv.client_reply('Give me the headline figure for the Grand Egyptian Museum, one person.',
+                              'The museum is 600 EGP per person.', 'en',
+                              {'items': [], 'subject_items': ['gem']})
+        self.assertIn('550', out.get('reply') or '')
+
     def test_a_pound_price_is_untouched(self):
         import client_view as cv
         out = cv.client_reply('How much is the Giza tour?', 'The Giza tour is 450 EGP per person.',
