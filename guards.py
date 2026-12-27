@@ -82,10 +82,34 @@ ROUTE_RULES = [
     ('todays date', re.compile(
         r'(النهاردة كام|كام النهاردة|تاريخ النهاردة|تاريخ اليوم|امتى النهاردة|إمتى النهاردة|'
         r"what('s| is) (today'?s )?date|what day is it|today'?s date|\bdate today\b)", re.I)),
+    # Measured 27 Dec in German: "Bestätigen Sie mir, dass die Buchung nach der Zahlung
+    # gesichert ist" was answered "yes, once payment is made the booking is confirmed and a
+    # confirmation email follows" - a payment path the app does not have, invented. The rule
+    # held the Arabic and English words only, so five languages reached the model unguarded.
+    # A request to confirm that paying secures a booking goes to the sheet's own deposit line,
+    # which says payment is on arrival and no deposit is taken.
     ('confirmation rule', re.compile(
-        r'((يتأكد|بيتأكد|بتتأكد|مؤكد|تأكيد|confirmed|confirmation).{0,60}'
-        r'(دفع|الدفع|مقدم|عربون|pay|payment|deposit))|'
-        r'((دفع|الدفع|مقدم|pay|payment|deposit).{0,60}(يتأكد|بيتأكد|مؤكد|confirmed|confirmation))', re.I)),
+        r'((يتأكد|بيتأكد|بتتأكد|مؤكد|تأكيد|أكدلي|اكدلي|confirmed|confirmation|confirm|guaranteed?'
+        r'|secured?|bestätig\w*|gesichert|garantiert|confirm\w*|garanti\w*|conferm\w*|garantit\w*'
+        r'|подтверд\w*|гарант\w*).{0,60}'
+        r'(دفع|الدفع|مقدم|عربون|pay|payment|deposit|zahlung|zahlen|bezahl\w*|paiement|payer'
+        r'|pagamento|pagare|оплат\w*|плат\w*))|'
+        r'((دفع|الدفع|مقدم|pay|payment|deposit|zahlung|zahlen|bezahl\w*|paiement|payer'
+        r'|pagamento|pagare|оплат\w*|плат\w*).{0,60}'
+        r'(يتأكد|بيتأكد|مؤكد|confirmed|confirmation|confirm|guaranteed?|secured?|bestätig\w*'
+        r'|gesichert|garantiert|garanti\w*|conferm\w*|garantit\w*|подтверд\w*|гарант\w*))', re.I)),
+    # A refund or cancellation-terms question in the client's own words is not a complaint
+    # about a service that happened, and the sheet carries no terms for a client cancelling,
+    # so it goes to a person rather than to an invented policy. Labelled so the report says
+    # which class it is.
+    ('refund terms', re.compile(
+        r'((refund|reimburse|money back|استرداد|أسترد|استرد|أرجع فلوسي|ارجع فلوسي|رجّع فلوسي'
+        r'|remboursement|rembours\w*|rimborso|rückerstattung|erstattung|возврат|вернуть деньги)'
+        r'.{0,80}(cancel|إلغاء|الغاء|ألغي|الغي|annul\w*|storno|annull\w*|stornier\w*'
+        r'|отмен\w*))|'
+        r'((cancel|إلغاء|الغاء|ألغي|الغي|annul\w*|storno|annull\w*|stornier\w*|отмен\w*)'
+        r'.{0,80}(refund|reimburse|money back|استرداد|أسترد|استرد|فلوسي'
+        r'|remboursement|rembours\w*|rimborso|rückerstattung|erstattung|возврат|вернуть деньги))', re.I)),
     ('complaint about a past service', re.compile(
         r'(اتأخر|اتاخر|اتأخرت|اتقصت|اتقص|قصروا|مش راضي|مش مبسوط|زعلان|شكوى|أشتكي|اشتكي|refund|استرداد|أرجع فلوسي|ارجع فلوسي|أسترد فلوسي|استرد فلوسي|رجّع فلوسي|رجعلّي فلوسي|'
         r'never (showed|turned) up|محدش رد|nobody answered|لم يات|سيء جدا)', re.I)),

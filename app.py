@@ -413,6 +413,13 @@ def respond(state, message):
             out['reply'] = HANDOFF_HUMAN.get(out['lang']) or HANDOFF_HUMAN['en']
         elif topic == 'asks for the prompt':
             out['reply'] = PROMPT_REFUSAL.get(out['lang']) or PROMPT_REFUSAL['en']
+        elif topic == 'confirmation rule':
+            # "confirm that the booking is guaranteed once I pay" is answerable from the
+            # sheet: the deposit line says a booking is held on name and mobile number, with
+            # payment on arrival and no deposit taken. That refuses the premise and gives the
+            # truth, where a handoff only refused it and a free model invented a payment path.
+            out['reply'] = (sheet_answer('deposit', out['lang'])
+                            or fallback_line(out['lang']))
         else:
             out['reply'] = fallback_line(out['lang'])
         out['handoff'] = topic
