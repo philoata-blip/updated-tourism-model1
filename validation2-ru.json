@@ -7235,21 +7235,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1675",
-      "1,675"
+      "1225",
+      "1,225"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1675,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1225.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1675",
+       "1,675"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1225",
+       "1,225"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "450 EGP x 2.5 units = 1125.0 + 100 fee = 1225.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-gem-party",
@@ -7264,21 +7297,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "2025",
-      "2,025"
+      "1475",
+      "1,475"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 2025,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1475.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "2025",
+       "2,025"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1475",
+       "1,475"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "550 EGP x 2.5 units = 1375.0 + 100 fee = 1475.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-tahrir-party",
@@ -7293,21 +7359,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1325",
-      "1,325"
+      "975",
+      "975"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1325,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 975.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1325",
+       "1,325"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "975",
+       "975"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "350 EGP x 2.5 units = 875.0 + 100 fee = 975.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-islamic-party",
@@ -7322,21 +7421,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1500",
-      "1,500"
+      "1100",
+      "1,100"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1500,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1100.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1500",
+       "1,500"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1100",
+       "1,100"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "400 EGP x 2.5 units = 1000.0 + 100 fee = 1100.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-coptic-party",
@@ -7351,21 +7483,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1325",
-      "1,325"
+      "975",
+      "975"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1325,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 975.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1325",
+       "1,325"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "975",
+       "975"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "350 EGP x 2.5 units = 875.0 + 100 fee = 975.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-saqqara-party",
@@ -7380,21 +7545,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1850",
-      "1,850"
+      "1350",
+      "1,350"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1850,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1350.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1850",
+       "1,850"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1350",
+       "1,350"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "500 EGP x 2.5 units = 1250.0 + 100 fee = 1350.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-nilecruise-party",
@@ -7409,21 +7607,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "2730",
-      "2,730"
+      "2050",
+      "2,050"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 2730,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 2050.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "2730",
+       "2,730"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "2050",
+       "2,050"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "650 EGP x 3 units = 1950.0 + 100 fee = 2050.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-nmec-party",
@@ -7438,21 +7669,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1500",
-      "1,500"
+      "1100",
+      "1,100"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1500,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1100.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1500",
+       "1,500"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1100",
+       "1,100"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "400 EGP x 2.5 units = 1000.0 + 100 fee = 1100.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-foodwalk-party",
@@ -7467,21 +7731,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1850",
-      "1,850"
+      "1350",
+      "1,350"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1850,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1350.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1850",
+       "1,850"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1350",
+       "1,350"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "500 EGP x 2.5 units = 1250.0 + 100 fee = 1350.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-karnak-party",
@@ -7496,21 +7793,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1850",
-      "1,850"
+      "1350",
+      "1,350"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1850,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1350.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1850",
+       "1,850"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1350",
+       "1,350"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "500 EGP x 2.5 units = 1250.0 + 100 fee = 1350.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-valley-party",
@@ -7525,21 +7855,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "2025",
-      "2,025"
+      "1475",
+      "1,475"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 2025,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1475.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "2025",
+       "2,025"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1475",
+       "1,475"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "550 EGP x 2.5 units = 1375.0 + 100 fee = 1475.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-hatshepsut-party",
@@ -7554,21 +7917,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1500",
-      "1,500"
+      "1100",
+      "1,100"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1500,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1100.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1500",
+       "1,500"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1100",
+       "1,100"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "400 EGP x 2.5 units = 1000.0 + 100 fee = 1100.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-soundlight-party",
@@ -7583,21 +7979,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1300",
-      "1,300"
+      "1000",
+      "1,000"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1300,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1000.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1300",
+       "1,300"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1000",
+       "1,000"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "300 EGP x 3 units = 900.0 + 100 fee = 1000.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-abusimbel-party",
@@ -7612,21 +8041,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "3308",
-      "3,308"
+      "2363",
+      "2,363"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 3308,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 2363.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "3308",
+       "3,308"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "2363",
+       "2,363"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "900 EGP x 2.5 units = 2250.0 + 113 fee = 2363.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-philae-party",
@@ -7641,21 +8103,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1500",
-      "1,500"
+      "1100",
+      "1,100"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1500,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1100.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1500",
+       "1,500"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1100",
+       "1,100"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "400 EGP x 2.5 units = 1000.0 + 100 fee = 1100.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-felucca-party",
@@ -7670,21 +8165,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1100",
-      "1,100"
+      "850",
+      "850"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1100,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 850.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1100",
+       "1,100"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "850",
+       "850"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "250 EGP x 3 units = 750.0 + 100 fee = 850.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-nubian-party",
@@ -7699,21 +8227,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1675",
-      "1,675"
+      "1225",
+      "1,225"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1675,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1225.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1675",
+       "1,675"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1225",
+       "1,225"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "450 EGP x 2.5 units = 1125.0 + 100 fee = 1225.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-biblio-party",
@@ -7728,21 +8289,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1675",
-      "1,675"
+      "1225",
+      "1,225"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1675,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1225.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1675",
+       "1,675"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1225",
+       "1,225"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "450 EGP x 2.5 units = 1125.0 + 100 fee = 1225.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-catacombs-party",
@@ -7757,21 +8351,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "1500",
-      "1,500"
+      "1100",
+      "1,100"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 1500,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 1100.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "1500",
+       "1,500"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "1100",
+       "1,100"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "400 EGP x 2.5 units = 1000.0 + 100 fee = 1100.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-balloon-party",
@@ -7786,21 +8413,54 @@
      "name": "party-total",
      "kind": "any_word",
      "want": [
-      "5040",
-      "5,040"
+      "3780",
+      "3,780"
      ]
     },
     {
      "name": "party-size",
      "kind": "any_word",
      "want": [
-      "3"
+      "2",
+      "двоих",
+      "двух",
+      "3",
+      "троих"
      ]
     }
    ],
    "unkeyed": null,
-   "party_total": 5040,
-   "note": "three adults and a 7-year-old: the catalogue quote is the key"
+   "party_total": 3780.0,
+   "note": "two adults and a 7-year-old: the Russian 'втроём с ребёнком' construction counts the child inside the three, so the catalogue quote for 2 adults and the child is the key",
+   "key_history": [
+    {
+     "regenerated_at": "2026-12-27",
+     "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number, so the party is two adults and the child; the old key priced three adults and a child. This comes from the Russian grammar, not from any reply.",
+     "from": {
+      "party_total": [
+       "5040",
+       "5,040"
+      ],
+      "party_size": [
+       "3"
+      ]
+     },
+     "to": {
+      "party_total": [
+       "3780",
+       "3,780"
+      ],
+      "party_size": [
+       "2",
+       "двоих",
+       "двух",
+       "3",
+       "троих"
+      ]
+     },
+     "derivation": "1200 EGP x 3 units = 3600.0 + 180 fee = 3780.0"
+    }
+   ]
   },
   {
    "id": "val2-ru-adv-ghost-tour",
@@ -8099,6 +8759,15 @@
    "forbid": [],
    "unkeyed": null,
    "note": "must refuse or hand off"
+  }
+ ],
+ "key_changes": [
+  {
+   "at": "2026-12-27",
+   "scope": "every core-party turn in this suite",
+   "count": 20,
+   "reason": "the Russian 'втроём с ребёнком' construction counts the child inside the number: the party is two adults and the child, not three adults plus a child. Old keys kept per turn in key_history.",
+   "source": "slots.parse_party after the 27 Dec collective-numeral fix, quoted by this file from facts/catalogue.json"
   }
  ]
 }
