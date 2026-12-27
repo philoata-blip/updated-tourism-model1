@@ -296,10 +296,12 @@ def party_other_languages(t, adults, ages):
         m = re.search(r'(?:siamo|veniamo)\s+(?:in\s+)?(' + NUM + r')\b', t)
         if m and number(m.group(1)):
             adults = number(m.group(1))
+    collective = None
     if adults is None:
         for w, v in WE_ARE.items():
             if w in t:
                 adults = v
+                collective = v
                 break
     if adults is None:
         m = re.search(r'(?<![\w])(' + NUM + r')\s*' + ADULT_W, t)
@@ -324,6 +326,12 @@ def party_other_languages(t, adults, ages):
                     m = re.search(CHILD_W + r'\s*(?:of|de|von|di|с|about)?\s*(' + NUM + r')\b', t)
                     if m and number(m.group(1)) is not None:
                         ages = [number(m.group(1))]
+    if collective is not None and ages and re.search(r'(?<!\w)с\s+' + CHILD_W, t):
+        # Russian collective numerals count the whole group: "едем втроём с ребёнком семи лет"
+        # is three people travelling, the child among them, not three adults plus a child.
+        # Measured 27 Dec: read as 3 adults and 1 child it quoted 2025 EGP for a party the
+        # client described as two adults and a child, which is 1475 EGP.
+        adults = max(0, collective - len(ages))
     return adults, ages
 
 

@@ -361,6 +361,55 @@ def is_catalogue_row(reply):
     return bool(text and len(text) < 600 and CATALOGUE_ROW.match(text) and text.count('|') >= 3)
 
 
+BARE_VALUE = re.compile(
+    r'^\s*[-–]?\s*(\d+(?:[.,]\d+)?)\s*'
+    r'(h|hr|hrs|hour|hours|س|ساعه|ساعة|ساعات|ч|час|часа|часов|ore|ora|heure|heures|stunden?|std)?'
+    r'\s*[.!]?\s*$', re.I)
+
+
+def bare_value_reply(message, reply, item_id, lang):
+    """A reply that is nothing but a number, rebuilt as a sentence in the client's language.
+
+    Measured 27 Dec: the Arabic Kom Ombo duration question and the Russian submarine one were
+    both answered by the model with the bare value ("8h", "2h"). A bare value carries no
+    script, so the script rule blocked it and the client got the booking phone number although
+    the catalogue held the figure. The model's number is not reused: the catalogue's own row
+    answers, in the client's language.
+    """
+    if not item_id or not BARE_VALUE.match((reply or '').strip()):
+        return None
+    if DURATION_WORD.search(message or ''):
+        return duration_answer(item_id, lang)
+    return None
+
+
+def row_reply(message, item_id, lang):
+    """A dumped catalogue row rebuilt into the answer the client asked for.
+
+    Measured 27 Dec: "Will you collect us from our hotel for the Entrance tickets?" came back
+    as the raw row "- tickets | Entrance tickets | any city | 250 EGP pp | ...", which the row
+    guard turned into a handoff. The row is the catalogue, so the answer is built from it.
+    """
+    if not item_id:
+        return None
+    lang = lang if lang in BARE_LEAD else 'en'
+    it = CATALOGUE.items.get(item_id) or {}
+    name = (it.get('names') or {}).get(lang) or (it.get('names') or {}).get('en') or item_id
+    if PICKUP_ASK.search(message or '') or asks_pickup(message):
+        return pickup_answer(item_id, lang)
+    if START_ASK_ALL.search(message or ''):
+        start = (it.get('service_start_text') or {}).get(lang) or \
+                (it.get('service_start_text') or {}).get('en')
+        if start:
+            return BARE_LEAD[lang].format(name=name, text=start.strip().rstrip('.'))
+        return topic_answer(message, lang) or duration_answer(item_id, lang)
+    if INCLUDES_WORD.search(message or ''):
+        return includes_answer(item_id, lang)
+    if DURATION_WORD.search(message or ''):
+        return duration_answer(item_id, lang)
+    return price_line(item_id, lang) or duration_answer(item_id, lang)
+
+
 def bare_field_reply(message, reply, item_id, lang):
     """Rebuild a reply that is nothing but a catalogue field into a sentence."""
     it = CATALOGUE.items.get(item_id) if item_id else None
@@ -406,11 +455,16 @@ PICKUP_ASK = re.compile(
     # with the start-time line because nothing here read "fetch" or "come to the hotel"
     r'|fetch|come to (?:the|my|our) hotel|from (?:the|my|our) hotel|at (?:the|my|our) hotel'
     r'|hotel (?:transfer|collection)|collect (?:us|me|people)|ir(?:e|emo) a prendere|abholen'
+    # measured 27 Dec: "Ci venite a prendere in hotel per la Guida privata?" was answered
+    # with the walking-and-stairs line, so nothing here read the Italian way of asking
+    r'|veni(?:te|amo|rà|ranno|ró|va|vamo) a prendere|passa(?:te|no|rà)? a prendere'
+    r'|ci prendete|ritiro in hotel|venite a prenderci|passate a prenderci'
     r'|забира(?:ет|ют|ем)|от отеля|من الفندق)', re.I)
 
 DURATION_WORD = re.compile(
-    r'(how long|duration|сколько длится|длится|какая длительность|combien de temps|durée'
-    r'|wie lange|dauer|quanto dura|durata|كام ساعة|المدة|مدتها)', re.I)
+    r'(how long|duration|сколько длится|длится|какая длительность|сколько времени'
+    r'|сколько займ|сколько часов|combien de temps|durée'
+    r'|wie lange|dauer|quanto dura|durata|كام ساعة|المدة|مدتها|بتاخد كام|ياخد كام|تاخد كام)', re.I)
 
 
 # A price question is one that asks for a number, whatever verb it uses. Measured 23 Dec:
@@ -1089,11 +1143,20 @@ def client_reply(message, raw, lang, ctx=None):
                     out['reply'] = party_text(order, answer_lang(raw, lang))
                     out['handoff'] = 'rebuilt the party quote as a sentence'
     if not out['blocked'] and is_catalogue_row(out['reply']):
-        # a dumped row goes to a person, the same as any other answer the agent cannot stand behind
-        out['reply'] = HANDOFF.get(answer_lang(raw, lang)) or HANDOFF['en']
-        out['blocked'] = True
-        out['handoff'] = 'dumped a catalogue row'
-        return out
+        # Measured 27 Dec: "Will you collect us from our hotel for the Entrance tickets?" was
+        # answered with the raw row, and the row guard handed the client a phone number
+        # although the catalogue held the answer. The row is rebuilt from the catalogue
+        # first; only a row the catalogue cannot rebuild still goes to a person.
+        subject = (ctx.get('subject_items') or ctx.get('items') or [None])[0]
+        rebuilt = row_reply(message, subject, answer_lang(raw, lang))
+        if rebuilt:
+            out['reply'] = rebuilt
+            out['handoff'] = 'rebuilt a dumped catalogue row'
+        else:
+            out['reply'] = HANDOFF.get(answer_lang(raw, lang)) or HANDOFF['en']
+            out['blocked'] = True
+            out['handoff'] = 'dumped a catalogue row'
+            return out
     if not out['blocked'] and not route(message):
         subject = (ctx.get('subject_items') or ctx.get('items') or [None])[0]
         rebuilt = bare_field_reply(message, out['reply'], subject, answer_lang(raw, lang))
