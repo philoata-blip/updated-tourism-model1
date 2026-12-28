@@ -415,6 +415,21 @@ def party_of(turn):
     return 3, [7]
 
 
+
+# the party size in words, 1 to 6, per language; used only to read a restated party
+PARTY_WORDS = {
+    'ar': {1: ('واحد',), 2: ('اتنين', 'شخصين', 'فردين'), 3: ('تلات', 'ثلاثة'),
+           4: ('اربعة', 'أربعة'), 5: ('خمسة',), 6: ('ستة',)},
+    'en': {1: ('one',), 2: ('two', 'both'), 3: ('three',), 4: ('four',), 5: ('five',), 6: ('six',)},
+    'fr': {1: ('un', 'une'), 2: ('deux',), 3: ('trois',), 4: ('quatre',), 5: ('cinq',), 6: ('six',)},
+    'it': {1: ('uno', 'una'), 2: ('due',), 3: ('tre',), 4: ('quattro',), 5: ('cinque',), 6: ('sei',)},
+    'de': {1: ('ein', 'eine'), 2: ('zwei',), 3: ('drei',), 4: ('vier',), 5: ('fünf',), 6: ('sechs',)},
+    'ru': {1: ('один', 'одного', 'одна'), 2: ('двоих', 'двух', 'двое'),
+           3: ('троих', 'трёх', 'трех', 'трое'), 4: ('четверых', 'четырёх', 'четырех', 'четверо'),
+           5: ('пятерых', 'пяти', 'пятеро'), 6: ('шестерых', 'шести', 'шестеро')},
+}
+
+
 # ---------------------------------------------------------------- the check
 
 
@@ -509,8 +524,14 @@ def check(reply, turn, rec=None):
             if not has_number(text, tot):
                 reasons.append(f"party-total: the catalogue total {q['total']} is not in the reply")
             head = adults + len(ages or [7])
+            # a reply may state the party in words: "для вас двоих взрослых и ребёнка 7 лет"
+            # restates two adults and the child without a digit in it (measured 28 Dec in
+            # Russian, four turns). The word forms are listed per language for 1 to 6.
+            words = PARTY_WORDS.get(lang, ())
+            spelled = any(w in text for w in words[adults] if adults in words)
+            head_words = any(w in text for w in words[head] if head in words)
             if not (has_number(text, adults) or has_number(text, head)
-                    or str(adults) in text or 'تلات' in text):
+                    or str(adults) in text or 'تلات' in text or spelled or head_words):
                 reasons.append('party-size: the reply does not restate the party')
             floor = float((CAT.data.get('fee') or {}).get('min_egp') or 0)
             allowed = set(CAT.unit_prices()) | {float(price or 0), float(price or 0) / 2.0,
