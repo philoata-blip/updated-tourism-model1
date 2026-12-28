@@ -406,8 +406,16 @@ def row_reply(message, item_id, lang):
     if INCLUDES_WORD.search(message or ''):
         return includes_answer(item_id, lang)
     if DURATION_WORD.search(message or ''):
-        return duration_answer(item_id, lang)
-    return price_line(item_id, lang) or duration_answer(item_id, lang)
+        answer = duration_answer(item_id, lang)
+        if answer and name.lower() not in answer.lower():
+            answer = BARE_LEAD[lang].format(name=name, text=answer.strip().rstrip('.'))
+        return answer
+    # neither a start, an includes, a pickup nor a duration question: give the two facts a
+    # client usually wants from a row, the price and how long it takes, never the price alone
+    # (measured 28 Dec: "How much time do I need for the Entrance tickets?" was rebuilt from a
+    # dumped row into the price line, because "how much time" was not read as a duration ask)
+    parts = [x for x in (duration_answer(item_id, lang), price_line(item_id, lang)) if x]
+    return ' '.join(parts) or None
 
 
 def bare_field_reply(message, reply, item_id, lang):
@@ -472,9 +480,12 @@ PICKUP_ASK = re.compile(
     r'|встреч\w*|забер\w*|забира\w*|из отеля|от отеля|в отеле|трансфер)', re.I)
 
 DURATION_WORD = re.compile(
-    r'(how long|duration|сколько длится|длится|какая длительность|сколько времени'
-    r'|сколько займ|сколько часов|combien de temps|durée'
-    r'|wie lange|dauer|quanto dura|durata|كام ساعة|المدة|مدتها|بتاخد كام|ياخد كام|تاخد كام)', re.I)
+    r'(how long|how much time|how many hours|how long does|duration'
+    r'|сколько длится|длится|какая длительность|сколько времени'
+    r'|сколько займ|сколько часов|combien de temps|combien d.heures|durée'
+    r'|wie lange|wie viel zeit|wie viele stunden|dauer'
+    r'|quanto dura|quanto tempo|quante ore|durata'
+    r'|كام ساعة|كام ساعه|كم ساعة|كم ساعه|المدة|مدتها|بتاخد كام|ياخد كام|تاخد كام|بياخد كام)', re.I)
 
 
 # A price question is one that asks for a number, whatever verb it uses. Measured 23 Dec:
