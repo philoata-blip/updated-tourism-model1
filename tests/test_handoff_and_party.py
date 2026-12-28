@@ -77,7 +77,8 @@ class ItalianPickupIsRead(unittest.TestCase):
     def test_the_answer_says_whether_a_transfer_is_included(self):
         answer = client_view.pickup_answer('guide', 'it')
         self.assertTrue(answer)
-        self.assertIn('transfer', answer.lower())
+        # "trasferimento", not the "transferto" the table carried until 28 Dec
+        self.assertIn('trasferimento', answer.lower())
 
 
 class RussianCollectiveCountsTheChild(unittest.TestCase):

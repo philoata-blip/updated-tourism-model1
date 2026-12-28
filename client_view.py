@@ -448,18 +448,28 @@ def bare_field_reply(message, reply, item_id, lang):
 # in four. That is a different question. A pickup question is answered from the catalogue's
 # own row: whether the item carries a transfer, and when the pickup happens.
 PICKUP_ASK = re.compile(
-    r'(pick\s*up|pickup|بيك أب|بيك اب|استقبال|استلام|prelievo|abholung|abgeholt'
-    r'|prise en charge|venir (me|vous) chercher|встреч|заберут|заберём|заберем'
-    r'|трансфер|из отеля|aus dem hotel|dall.hotel|collect|collected|pick(ed)? us up'
-    # a fresh set found these on 26 Dec: "do you fetch people from their hotel" was answered
-    # with the start-time line because nothing here read "fetch" or "come to the hotel"
-    r'|fetch|come to (?:the|my|our) hotel|from (?:the|my|our) hotel|at (?:the|my|our) hotel'
-    r'|hotel (?:transfer|collection)|collect (?:us|me|people)|ir(?:e|emo) a prendere|abholen'
-    # measured 27 Dec: "Ci venite a prendere in hotel per la Guida privata?" was answered
-    # with the walking-and-stairs line, so nothing here read the Italian way of asking
-    r'|veni(?:te|amo|rà|ranno|ró|va|vamo) a prendere|passa(?:te|no|rà)? a prendere'
-    r'|ci prendete|ritiro in hotel|venite a prenderci|passate a prenderci'
-    r'|забира(?:ет|ют|ем)|от отеля|من الفندق)', re.I)
+    # The class, not one phrase per language. Measured 28 Dec on a battery of the ways a
+    # client actually asks: French read 2 of 8, German 5 of 8, Arabic 12 of 14. A question
+    # this does not read gets the row or the start line instead of a yes or no about the hotel.
+    r'(pick\s*up|pickup|picked up|collect|collected|collecting|fetch'
+    r'|pick(?:ed)? (?:us|me|people|guests) up|pick up (?:from|at)'
+    r'|come to (?:the|my|our) hotel|from (?:the|my|our) hotel|at (?:the|my|our) hotel'
+    r'|hotel (?:transfer|collection|pickup)'
+    # Arabic: the inflected verb forms, which is how the question is actually asked
+    r'|بيك أب|بيك اب|استقبال|استلام|بتستلم|تستلم|بتوصل|توصل|بتاخدوني|تاخدوني|بتجيبوا|بتلموني'
+    r'|من الفندق|فنادقهم|فندقنا|ينفع تستلم|ممكن تاخد'
+    # French
+    r'|prise en charge|prenez? en charge|ven(?:ir|ez|ons) (?:me|nous|vous) chercher'
+    r'|venir chercher|passe[zr]? (?:nous|me) prendre|récupér\w*|recuper\w*'
+    r"|(?:à|a) l['’ ]?h[oô]tel|depuis l['’ ]?h[oô]tel|transfert depuis"
+    # Italian
+    r'|prelievo|prelev\w*|ir(?:e|emo) a prender\w*|veni(?:te|amo|rà|ranno|ró|va|vamo) a prender\w*'
+    r'|passa(?:te|no|rà)? a prender\w*|ci prendete|ritiro|trasferimento dall'
+    # German
+    r'|abholung|abgeholt|abholen|hol(?:en|t|st)\b[^.?]{0,25}\bab\b|hoteltransfer|hoteltran\w*'
+    r'|transfer vom hotel|vom hotel ab|aus dem hotel|am hotel ab'
+    # Russian
+    r'|встреч\w*|забер\w*|забира\w*|из отеля|от отеля|в отеле|трансфер)', re.I)
 
 DURATION_WORD = re.compile(
     r'(how long|duration|сколько длится|длится|какая длительность|сколько времени'
@@ -524,7 +534,7 @@ PICKUP_YES = {
           '30 minutes before the start.',
     'fr': '{name} : oui, le transfert est inclus et la prise en charge se fait à votre '
           'hôtel, 30 minutes avant le départ.',
-    'it': '{name}: sì, il transferto è incluso e il prelievo avviene in hotel, '
+    'it': '{name}: sì, il trasferimento è incluso e il prelievo avviene in hotel, '
           '30 minuti prima della partenza.',
     'de': '{name}: ja, der Transfer ist enthalten, und die Abholung erfolgt 30 Minuten '
           'vor dem Start am Hotel.',
@@ -537,7 +547,7 @@ PICKUP_SELF = {
           'you book.',
     'fr': "{name} : c'est le transfert lui-même ; l'heure de la prise en charge se convient "
           "à la réservation.",
-    'it': '{name}: è il transferto stesso; l\'orario del prelievo si concorda alla '
+    'it': '{name}: è il trasferimento stesso; l\'orario del prelievo si concorda alla '
           'prenotazione.',
     'de': '{name}: das ist der Transfer selbst; die Abholung am Hotel stimmt das Team bei '
           'der Buchung mit Ihnen ab.',
@@ -549,7 +559,7 @@ PICKUP_NO = {
           'the item lists.',
     'fr': "{name} ne comprend pas de transfert ni de prise en charge à l'hôtel ; le prix "
           "couvre ce que l'article prévoit.",
-    'it': '{name} non include transfer né prelievo in hotel; il prezzo copre quanto '
+    'it': '{name} non include trasferimento né prelievo in hotel; il prezzo copre quanto '
           'previsto dalla voce.',
     'de': '{name}: kein Transfer und keine Hotelabholung enthalten; der Preis deckt, was '
           'der Eintrag vorsieht.',
