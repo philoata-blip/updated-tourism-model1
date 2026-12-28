@@ -38,6 +38,22 @@ AR_PHRASINGS = [
     'بتنطلق امتى؟',
     'وقت البداية إمتى؟',
     'وقت الانطلاق إمتى؟',
+    'امتى هنبدأ؟',
+    'امتى هنبدا؟',
+    'هنبدأ امتى؟',
+]
+
+DE_PHRASINGS = [
+    'Wann geht es bei der Tour los?',
+    'Wann geht die Tour los?',
+    'Wann gehts los?',
+    'Wann fängt die Tour an?',
+    'Ab wann geht die Tour?',
+    'Um wie viel Uhr startet die Tour?',
+    'Wann startet die Tour?',
+    'Wann beginnt die Tour?',
+    'Was ist die Startzeit?',
+    'Wie spät geht es los?',
 ]
 
 RU_PHRASINGS = [
@@ -67,10 +83,25 @@ class StartTopicReached(unittest.TestCase):
                 self.assertIn('start_time', topics,
                               f'Russian start question not routed: {phrase}')
 
+    def test_german_phrasings_reach_the_start_topic(self):
+        # measured 28 Dec: "Wann geht es bei ... los?" reached no topic at all, so the model
+        # answered "keine festen Startzeiten" for a tour the sheet says starts at 8
+        for phrase in DE_PHRASINGS:
+            with self.subTest(phrase=phrase):
+                topics = self._topics(f'{phrase} „Römisches Amphitheater“', 'de')
+                self.assertIn('start_time', topics, f'German start question not routed: {phrase}')
+
     def test_the_start_line_is_the_sheets_own_arabic_sentence(self):
         facts = retrieve.retrieve(f'{AR_ITEM} معادها إمتى؟', 'ar')['text']
         self.assertIn('٨ الصبح', facts)
         self.assertIn('الاستقبال من الفندق', facts)
+
+    def test_the_german_start_answer_is_the_sheets_own_sentence(self):
+        import client_view as cv
+        q = 'Wann geht es bei „Römisches Amphitheater“ los?'
+        out = cv.client_reply(q, 'Keine festen Startzeiten hinterlegt.', 'de',
+                              {'items': ['roman'], 'subject_items': ['roman']})
+        self.assertIn('8 Uhr', out.get('reply') or '')
 
     def test_a_price_question_is_not_routed_to_the_start_line(self):
         # the negative control: a price question must not pick up the start line instead of

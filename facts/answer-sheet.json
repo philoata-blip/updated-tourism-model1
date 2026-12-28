@@ -3060,7 +3060,10 @@
      "هتبدأ امتى",
      "بتنطلق امتى",
      "وقت البداية",
-     "وقت الانطلاق"
+     "وقت الانطلاق",
+     "امتى هنبدأ",
+     "امتى هنبدا",
+     "هنبدأ امتى"
     ],
     "en": [
      "what time",
@@ -3125,7 +3128,17 @@
      "wie viel",
      "viel uhr",
      "wann startet die",
-     "wann startet"
+     "wann startet",
+     "wann geht es",
+     "wann geht die tour los",
+     "wann gehts los",
+     "geht es los",
+     "wann fängt",
+     "wann fängt die tour an",
+     "ab wann",
+     "startzeit",
+     "wie spät geht es los",
+     "wann beginnt die tour"
     ],
     "ru": [
      "во сколько",
