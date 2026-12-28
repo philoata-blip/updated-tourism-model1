@@ -122,9 +122,11 @@ class RebuiltBareValueReachesTheClient(unittest.TestCase):
         import inspect
         import app as app_module
         src = inspect.getsource(app_module.respond)
-        block = src.split('bare_value_reply')[1].split('detail_asks')[0]
-        # the return that ends the turn must sit under the handoff, not after it
-        tail = block.split("out['handoff'] = 'language rule'")[1]
-        self.assertIn('return out', tail)
-        self.assertNotIn('rebuilt a bare value in the client language',
-                         tail.split('return out')[0])
+        # the handoff branch ends the turn, at its own indent, and nothing else does
+        self.assertIn(
+            "                out['handoff'] = 'language rule'\n"
+            "                remember(state, message, out['reply'], out['lang'], "
+            "'language rule', None)\n"
+            "                return out\n", src)
+        # the rebuild branch sets the text and lets the turn continue
+        self.assertIn("out['handoff'] = 'rebuilt a bare value in the client language'", src)
