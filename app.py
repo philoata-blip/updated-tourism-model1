@@ -486,8 +486,8 @@ def respond(state, message):
                 out['reply'] = fallback_line(out['lang'])
                 out['blocked'] = True
                 out['handoff'] = 'language rule'
-            remember(state, message, out['reply'], out['lang'], 'language rule', None)
-            return out
+                remember(state, message, out['reply'], out['lang'], 'language rule', None)
+                return out
 
     if detail_asks(raw) > 1:
         try:

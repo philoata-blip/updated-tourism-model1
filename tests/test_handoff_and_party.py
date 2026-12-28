@@ -108,3 +108,23 @@ class RussianCollectiveCountsTheChild(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class RebuiltBareValueReachesTheClient(unittest.TestCase):
+    """The rebuild must not return early with an empty reply.
+
+    Measured 28 Dec on the first run of this code: the Arabic Hatshepsut duration turn was
+    rebuilt to "بتاخد ساعتين." and then returned with an empty reply, because the early
+    return that belongs to the handoff branch sat after the rebuild branch too.
+    """
+
+    def test_app_returns_the_rebuilt_text_and_not_an_empty_reply(self):
+        import inspect
+        import app as app_module
+        src = inspect.getsource(app_module.respond)
+        block = src.split('bare_value_reply')[1].split('detail_asks')[0]
+        # the return that ends the turn must sit under the handoff, not after it
+        tail = block.split("out['handoff'] = 'language rule'")[1]
+        self.assertIn('return out', tail)
+        self.assertNotIn('rebuilt a bare value in the client language',
+                         tail.split('return out')[0])
