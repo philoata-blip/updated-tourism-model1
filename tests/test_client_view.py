@@ -47,5 +47,32 @@ class PartyEchoTest(unittest.TestCase):
                 self.assertIn(token, tail, lang)
 
 
+class AnAffirmativeIncludesAnswerIsCompleted(unittest.TestCase):
+    """29 Dec: "does the 5 days Nile cruise come with a guide and tickets?" was answered
+    "includes a guide and entry tickets" - true, and silent about the hotel, the transfers,
+    the lunch and the boat the row carries, so a client books believing the hotel is extra."""
+
+    def test_the_missing_parts_are_added(self):
+        import client_view as cv
+        q = 'Does the 5 days Nile cruise Luxor to Aswan come with a guide and tickets?'
+        raw = 'Yes, the 5 days Nile cruise Luxor to Aswan includes a guide and entry tickets.'
+        out = cv.client_reply(q, raw, 'en', {'items': [], 'subject_items': ['pkg_nile_cruise'],
+                                             'lang': 'en', 'has_facts': True})
+        for part in ('hotel', 'transfer', 'lunch', 'boat', 'guide', 'entry'):
+            self.assertIn(part, out['reply'].lower(), out['reply'])
+
+    def test_a_negative_answer_is_left_alone(self):
+        import client_view as cv
+        q = 'Is lunch included in the Giza tour?'
+        raw = 'No, lunch is not included in the Giza tour.'
+        self.assertIsNone(cv.includes_gap(q, raw, 'giza', 'en'))
+
+    def test_a_reply_carrying_a_price_is_left_alone(self):
+        import client_view as cv
+        q = 'Does the 5 days Nile cruise come with a guide and tickets?'
+        raw = 'Yes, it includes a guide and entry tickets for 9500 EGP per person.'
+        self.assertIsNone(cv.includes_gap(q, raw, 'pkg_nile_cruise', 'en'))
+
+
 if __name__ == '__main__':
     unittest.main()

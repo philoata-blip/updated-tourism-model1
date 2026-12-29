@@ -5808,11 +5808,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for guide in ar, suite 2"
+   "note": "duration for guide in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-guide-duration-2",
@@ -5826,11 +5833,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for guide in ar, suite 2"
+   "note": "duration for guide in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-guide-includes-1",
@@ -5844,11 +5858,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "المرشد ووقته بس. مش شامل تذاكر دخول ولا انتقالات",
+      "المرشد ووقته بس",
+      "مش شامل تذاكر دخول ولا انتقالات"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for guide in ar, suite 2"
+   "note": "includes for guide in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-guide-includes-2",
@@ -5862,11 +5883,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "المرشد ووقته بس. مش شامل تذاكر دخول ولا انتقالات",
+      "المرشد ووقته بس",
+      "مش شامل تذاكر دخول ولا انتقالات"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for guide in ar, suite 2"
+   "note": "includes for guide in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-guide-start-1",
@@ -5880,11 +5908,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for guide in ar, suite 2"
+   "note": "start for guide in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-guide-start-2",
@@ -5898,11 +5933,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for guide in ar, suite 2"
+   "note": "start for guide in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-guide-pickup-1",
@@ -6000,11 +6042,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for car in ar, suite 2"
+   "note": "duration for car in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-car-duration-2",
@@ -6018,11 +6067,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for car in ar, suite 2"
+   "note": "duration for car in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-car-includes-1",
@@ -6036,11 +6092,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "العربية والسواق بس. مش شامل تذاكر ولا مرشد",
+      "العربية والسواق بس",
+      "مش شامل تذاكر ولا مرشد"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for car in ar, suite 2"
+   "note": "includes for car in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-car-includes-2",
@@ -6054,11 +6117,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "العربية والسواق بس. مش شامل تذاكر ولا مرشد",
+      "العربية والسواق بس",
+      "مش شامل تذاكر ولا مرشد"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for car in ar, suite 2"
+   "note": "includes for car in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-car-start-1",
@@ -6072,11 +6142,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for car in ar, suite 2"
+   "note": "start for car in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-car-start-2",
@@ -6090,11 +6167,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for car in ar, suite 2"
+   "note": "start for car in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-car-pickup-1",
@@ -6192,11 +6276,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for tickets in ar, suite 2"
+   "note": "duration for tickets in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-tickets-duration-2",
@@ -6210,11 +6301,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for tickets in ar, suite 2"
+   "note": "duration for tickets in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-tickets-includes-1",
@@ -6228,11 +6326,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "تذاكر الدخول بس. مش شامل مرشد ولا انتقالات",
+      "تذاكر الدخول بس",
+      "مش شامل مرشد ولا انتقالات"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for tickets in ar, suite 2"
+   "note": "includes for tickets in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-tickets-includes-2",
@@ -6246,11 +6351,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "تذاكر الدخول بس. مش شامل مرشد ولا انتقالات",
+      "تذاكر الدخول بس",
+      "مش شامل مرشد ولا انتقالات"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for tickets in ar, suite 2"
+   "note": "includes for tickets in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-tickets-start-1",
@@ -6264,11 +6376,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for tickets in ar, suite 2"
+   "note": "start for tickets in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-tickets-start-2",
@@ -6282,11 +6401,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for tickets in ar, suite 2"
+   "note": "start for tickets in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-tickets-pickup-1",
@@ -6384,11 +6510,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for airport in ar, suite 2"
+   "note": "duration for airport in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-airport-duration-2",
@@ -6402,11 +6535,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for airport in ar, suite 2"
+   "note": "duration for airport in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-airport-includes-1",
@@ -6420,11 +6560,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "الاستقبال والتوصيل بس. مش شامل تذاكر ولا مرشد",
+      "الاستقبال والتوصيل بس",
+      "مش شامل تذاكر ولا مرشد"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for airport in ar, suite 2"
+   "note": "includes for airport in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-airport-includes-2",
@@ -6438,11 +6585,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "الاستقبال والتوصيل بس. مش شامل تذاكر ولا مرشد",
+      "الاستقبال والتوصيل بس",
+      "مش شامل تذاكر ولا مرشد"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for airport in ar, suite 2"
+   "note": "includes for airport in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-airport-start-1",
@@ -6456,11 +6610,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for airport in ar, suite 2"
+   "note": "start for airport in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-airport-start-2",
@@ -6474,11 +6635,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for airport in ar, suite 2"
+   "note": "start for airport in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-airport-pickup-1",
@@ -6576,11 +6744,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for photo in ar, suite 2"
+   "note": "duration for photo in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-photo-duration-2",
@@ -6594,11 +6769,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for photo in ar, suite 2"
+   "note": "duration for photo in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-photo-includes-1",
@@ -6612,11 +6794,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "الجلسة نفسها بس: المصور ووقته. مش شامل تذاكر دخول ولا مرشد ولا انتقالات",
+      "الجلسة نفسها بس: المصور ووقته",
+      "مش شامل تذاكر دخول ولا مرشد ولا انتقالات"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for photo in ar, suite 2"
+   "note": "includes for photo in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-photo-includes-2",
@@ -6630,11 +6819,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "الجلسة نفسها بس: المصور ووقته. مش شامل تذاكر دخول ولا مرشد ولا انتقالات",
+      "الجلسة نفسها بس: المصور ووقته",
+      "مش شامل تذاكر دخول ولا مرشد ولا انتقالات"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for photo in ar, suite 2"
+   "note": "includes for photo in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-photo-start-1",
@@ -6648,11 +6844,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for photo in ar, suite 2"
+   "note": "start for photo in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-photo-start-2",
@@ -6666,11 +6869,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for photo in ar, suite 2"
+   "note": "start for photo in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-photo-pickup-1",
@@ -6768,11 +6978,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for lunch in ar, suite 2"
+   "note": "duration for lunch in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-lunch-duration-2",
@@ -6786,11 +7003,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for lunch in ar, suite 2"
+   "note": "duration for lunch in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-lunch-includes-1",
@@ -6804,11 +7028,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "الوجبة بس. مش شامل مشروبات ولا انتقالات",
+      "الوجبة بس",
+      "مش شامل مشروبات ولا انتقالات"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for lunch in ar, suite 2"
+   "note": "includes for lunch in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-lunch-includes-2",
@@ -6822,11 +7053,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "الوجبة بس. مش شامل مشروبات ولا انتقالات",
+      "الوجبة بس",
+      "مش شامل مشروبات ولا انتقالات"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for lunch in ar, suite 2"
+   "note": "includes for lunch in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-lunch-start-1",
@@ -6840,11 +7078,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for lunch in ar, suite 2"
+   "note": "start for lunch in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-lunch-start-2",
@@ -6858,11 +7103,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for lunch in ar, suite 2"
+   "note": "start for lunch in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-lunch-pickup-1",
@@ -6960,11 +7212,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for sim in ar, suite 2"
+   "note": "duration for sim in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-sim-duration-2",
@@ -6978,11 +7237,18 @@
     {
      "name": "duration",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "حسب الطلب، مش مدة ثابتة",
+      "حسب الطلب",
+      "مش مدة ثابتة"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "duration for sim in ar, suite 2"
+   "note": "duration for sim in ar, suite 2",
+   "key_source": [
+    "duration <- catalogue duration_text.ar"
+   ]
   },
   {
    "id": "val2-ar-sim-includes-1",
@@ -6996,11 +7262,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "الشريحة والباقة بس. مش شامل أي خدمة تانية",
+      "الشريحة والباقة بس",
+      "مش شامل أي خدمة تانية"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for sim in ar, suite 2"
+   "note": "includes for sim in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-sim-includes-2",
@@ -7014,11 +7287,18 @@
     {
      "name": "includes",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "الشريحة والباقة بس. مش شامل أي خدمة تانية",
+      "الشريحة والباقة بس",
+      "مش شامل أي خدمة تانية"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "includes for sim in ar, suite 2"
+   "note": "includes for sim in ar, suite 2",
+   "key_source": [
+    "includes <- catalogue includes_text.ar"
+   ]
   },
   {
    "id": "val2-ar-sim-start-1",
@@ -7032,11 +7312,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for sim in ar, suite 2"
+   "note": "start for sim in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-sim-start-2",
@@ -7050,11 +7337,18 @@
     {
      "name": "start",
      "kind": "any_word",
-     "want": []
+     "want": [
+      "بيبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت",
+      "بيبدأ في الوقت اللي تتفق عليه معانا",
+      "مش محدد بميعاد ثابت"
+     ]
     }
    ],
    "unkeyed": null,
-   "note": "start for sim in ar, suite 2"
+   "note": "start for sim in ar, suite 2",
+   "key_source": [
+    "start <- catalogue service_start_text.ar"
+   ]
   },
   {
    "id": "val2-ar-sim-pickup-1",

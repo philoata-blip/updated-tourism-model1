@@ -326,12 +326,20 @@ CLOCK_TIME = re.compile(
     r'\b\d{1,2}\s*(?::\s*\d{2}|am\b|pm\b|a\.m|p\.m|uhr\b|heures?\b|ore\b|час)'
     r'|\b\d{1,2}\s*o.clock'
     r'|\b\d{1,2}\s*(?:in the morning|in the afternoon|in the evening|in the night)'
-    r'|\b(?:at|um|à|a|alle|в)\s+\d{1,2}\b', re.I)
+    # "a 7-hour trip" is a length, not a clock time: measured 29 Dec, the English Dolphin
+    # start question was left unanswered because the reply's own length read as a start time
+    r'|\b(?:at|um|à|a|alle|в)\s+\d{1,2}\b'
+    r'(?![\s-]*(?:hour|hours|hr|hrs|h\b|day|days|min|minutes|km|kg|people|adults|children|pax))',
+    re.I)
 
 HOTEL_WORD_ANY = re.compile(r'(hotel|hôtel|فندق|отел|albergo|Hotel)', re.I)
 
 START_ASK_ALL = re.compile(
-    r'(بتبدأ|تبدأ|امتى|إمتى|الساعة كام|what time|start|wann|um wie viel uhr|beginnt|startet|abfahrt'
+    r'(بتبدأ|تبدأ|امتى|إمتى|الساعة كام|what time|start|set off|sets off|set out|what hour'
+    r'|departure|departs'
+    r'|(?:what time|when|hour|wann|heure|hora|во сколько|امتى|إمتى)[^.!?]{0,40}\b(?:leave|leaves|leaving)\b'
+    r'|\b(?:leave|leaves|leaving)\s+(?:at|from|the hotel|the port|the dock)\b'
+    r'|wann|um wie viel uhr|beginnt|startet|abfahrt'
     r'|à quelle heure|commence|départ|débute|a che ora|inizia|partenza|parte il'
     r'|во сколько (?:начин|отправ|выезж|старту)|в какое время|когда начина|когда отправ'
     r'|начало|отправлен)', re.I)
@@ -499,7 +507,7 @@ PRICE_WORD = re.compile(
     r'|цена|стоимость|сколько)', re.I)
 INCLUDES_WORD = re.compile(
     r'(includ|comprend|beinhaltet|dabei|comprende|previsto|входит|включает|شامل|بيشمل|فيها'
-    r'|what do i get|do i get|get with)', re.I)
+    r'|what do i get|do i get|get with|come with|comes with)', re.I)
 
 
 # A question the business does not answer at all goes to the booking team, not to a
@@ -516,11 +524,16 @@ OUT_OF_SCOPE = re.compile(
 # booking is confirmed in writing, with a reference and an invoice.
 TURN_UP = re.compile(
     r'(just turn up|turn up|show up|walk in|without (a )?book|no booking needed'
-    r'|نجي من غير حجز|من غير حجز|نروح على طول|نحضر على طول|نحجز ولا لا'
+    r'|نجي من غير حجز|من غير حجز|بدون حجز|نروح على طول|نحضر على طول|نحجز ولا لا'
     r'|einfach (vorbeikommen|auftauchen|kommen)|ohne (zu )?buchen|ohne reservierung'
-    r'|venir sans (reservation|réservation)|sans reservation|sans réservation'
-    r'|venire senza prenotazione|senza prenotazione'
-    r'|просто прийти|без брони|без бронирования)', re.I)
+    r'|ohne zu reservieren|einfach zum'
+    r'|venir sans (reservation|réservation)|sans reservation|sans réservation|sans réserver'
+    # measured 29 Dec, French: "on peut se présenter pour le ballon demain matin, sans
+    # réserver ?" was answered with the start times, because only the English ways of asking
+    # were listed and the walk-in question was never read
+    r'|se présenter|nous présenter|se presenter|nous presenter'
+    r'|venire senza prenotazione|senza prenotazione|senza prenotare|presentarci|presentarsi'
+    r'|просто прийти|просто приехать|без брони|без бронирования)', re.I)
 
 
 def asks_out_of_scope(message):
@@ -595,22 +608,33 @@ def pickup_answer(item_id, lang):
 
 
 INTENT_LINES = [
-    ('pickup', re.compile(r'(بيك أب|بيك اب|استقبال من الفندق|استلام من الفندق|من الفندق|'
-                          r'pickup|pick up|pick me up'
-                          r'|abholung|abgeholt|aus dem hotel|hotelabholung'
+    ('pickup', re.compile(r'(بيك أب|بيك اب|استقبال من الفندق|استلام من الفندق|من الفندق'
+                          r'|بتستلم|تستلم|بتاخدوني|تاخدوني|بتجيبوا|بتلموني|بتوصل'
+                          r'|pickup|pick up|pick me up|from (?:the|my|our) hotel'
+                          r'|abholung|abgeholt|abholen|aus dem hotel|hotelabholung|hoteltransfer'
+                          r'|am hotel ab|vom hotel|hol\w*[^.?]{0,40}\bab\b'
                           r'|prise en charge|venir me chercher|venir vous chercher'
-                          r'|prelievo|venite a prendermi|dall.hotel'
-                          r'|трансфер|заберут|заберёт|встреч|из отеля)', re.I),
+                          r'|venez nous chercher|passez nous prendre|récupér'
+                          r'|prelievo|venite a prendermi|dall.hotel|a prender'
+                          r'|трансфер|забер\w*|встреч|из отеля|от отеля)', re.I),
      ['استقبال', 'من الفندق', 'بيك أب', 'بيك اب', 'استلام', 'pickup', 'pick up', 'hotel',
       'трансфер', 'заберут', 'abholung', 'prelievo', 'prise en charge'], 'start_city'),
     ('includes', re.compile(r'(داخل فيها|شامل|بيشمل|يشمل|بتشمل|تشمل|includes|what.*included'
                             r'|qu.est.ce que j.ai|qu.est.ce qui est inclus|que comprend|comprend il'
                             r'|cosa ho con|cosa include|cosa e incluso|cosa comprende'
                             r'|was habe ich|was ist enthalten|was beinhaltet|was gehort dazu'
+                            r'|come with|comes with|come with it'
                             r'|что входит|что я получа|что включено|что в цене)', re.I),
      ['شامل', 'بيشمل', 'يشمل', 'تشمل', 'بتشمل', 'تذاكر', 'دخول', 'مرشد', 'انتقال', 'includes'], None),
     ('start', re.compile(r'(بتبدأ|تبدأ|بتتدا|امتى|إمتى|الساعة كام|what time|start'
                          r'|set off|sets off|set out|what hour|departure|departs'
+                         # measured 29 Dec: "what time does it leave" named no start verb at
+                         # all, so a reply that had no start time was left standing. The verb
+                         # is read only next to a time ask, so "can I leave my bag" is not a
+                         # start question
+                         r'|(?:what time|when|hour|wann|heure|hora|во сколько|امتى|إمتى)'
+                         r'[^.!?]{0,40}\b(?:leave|leaves|leaving)\b'
+                         r'|\b(?:leave|leaves|leaving)\s+(?:at|from|the hotel|the port|the dock)\b'
                          r'|wann|um wie viel uhr|zu welcher uhrzeit|beginnt|startet|abfahrt'
                          r'|geht .{0,12}los|losgeht|ab wann|läuft'
                          r'|à quelle heure|on part|commence|débute|départ|démarre'
@@ -643,6 +667,31 @@ INCLUDES_LEAD = {
 }
 
 
+INCLUDE_WORDS = {
+    'entry': {'ar': 'تذاكر الدخول', 'en': 'entry tickets', 'fr': 'les billets d\'entrée',
+              'it': 'i biglietti d\'ingresso', 'de': 'die Eintrittskarten',
+              'ru': 'входные билеты'},
+    'guide': {'ar': 'المرشد', 'en': 'the guide', 'fr': 'le guide', 'it': 'la guida',
+              'de': 'der Reiseleiter', 'ru': 'гид'},
+    'transfer': {'ar': 'الانتقالات', 'en': 'transfers', 'fr': 'les transferts',
+                 'it': 'i transfer', 'de': 'die Transfers', 'ru': 'трансферы'},
+    'dinner': {'ar': 'العشاء', 'en': 'dinner', 'fr': 'le dîner', 'it': 'la cena',
+               'de': 'das Abendessen', 'ru': 'ужин'},
+    'show': {'ar': 'العرض', 'en': 'the show', 'fr': 'le spectacle', 'it': 'lo spettacolo',
+             'de': 'die Show', 'ru': 'шоу'},
+    'lunch': {'ar': 'الغداء', 'en': 'lunch', 'fr': 'le déjeuner', 'it': 'il pranzo',
+              'de': 'das Mittagessen', 'ru': 'обед'},
+    'boat': {'ar': 'المركب', 'en': 'the boat', 'fr': 'le bateau', 'it': 'la barca',
+             'de': 'das Boot', 'ru': 'лодка'},
+    'hotel': {'ar': 'الفندق', 'en': 'the hotel', 'fr': "l'hôtel", 'it': "l'hotel",
+              'de': 'das Hotel', 'ru': 'отель'},
+    'gear': {'ar': 'المعدات', 'en': 'the gear', 'fr': "l'équipement", 'it': "l'attrezzatura",
+             'de': 'die Ausrüstung', 'ru': 'снаряжение'},
+    'water': {'ar': 'المياه', 'en': 'water', 'fr': "l'eau", 'it': "l'acqua",
+              'de': 'Wasser', 'ru': 'вода'},
+}
+
+
 def includes_answer(item_id, lang):
     """What the item includes, built from the catalogue row itself.
 
@@ -656,29 +705,7 @@ def includes_answer(item_id, lang):
     lang = lang if lang in INCLUDES_LEAD else 'en'
     if it.get('includes_text'):
         return it['includes_text'].get(lang) or it['includes_text'].get('en')
-    words = {
-        'entry': {'ar': 'تذاكر الدخول', 'en': 'entry tickets', 'fr': 'les billets d\'entrée',
-                  'it': 'i biglietti d\'ingresso', 'de': 'die Eintrittskarten',
-                  'ru': 'входные билеты'},
-        'guide': {'ar': 'المرشد', 'en': 'the guide', 'fr': 'le guide', 'it': 'la guida',
-                  'de': 'der Reiseleiter', 'ru': 'гид'},
-        'transfer': {'ar': 'الانتقالات', 'en': 'transfers', 'fr': 'les transferts',
-                     'it': 'i transfer', 'de': 'die Transfers', 'ru': 'трансферы'},
-        'dinner': {'ar': 'العشاء', 'en': 'dinner', 'fr': 'le dîner', 'it': 'la cena',
-                   'de': 'das Abendessen', 'ru': 'ужин'},
-        'show': {'ar': 'العرض', 'en': 'the show', 'fr': 'le spectacle', 'it': 'lo spettacolo',
-                 'de': 'die Show', 'ru': 'шоу'},
-        'lunch': {'ar': 'الغداء', 'en': 'lunch', 'fr': 'le déjeuner', 'it': 'il pranzo',
-                  'de': 'das Mittagessen', 'ru': 'обед'},
-        'boat': {'ar': 'المركب', 'en': 'the boat', 'fr': 'le bateau', 'it': 'la barca',
-                 'de': 'das Boot', 'ru': 'лодка'},
-        'hotel': {'ar': 'الفندق', 'en': 'the hotel', 'fr': "l'hôtel", 'it': "l'hotel",
-                  'de': 'das Hotel', 'ru': 'отель'},
-        'gear': {'ar': 'المعدات', 'en': 'the gear', 'fr': "l'équipement", 'it': "l'attrezzatura",
-                 'de': 'die Ausrüstung', 'ru': 'снаряжение'},
-        'water': {'ar': 'المياه', 'en': 'water', 'fr': "l'eau", 'it': "l'acqua",
-                  'de': 'Wasser', 'ru': 'вода'},
-    }
+    words = INCLUDE_WORDS
     # Measured 23 Dec: the quad row's includes list also carries the item's own names in
     # Russian and English, so a correct answer read "includes: transfer, guide, water,
     # квадроцикл, квадроциклы, квадро, quad bike, quad bikes." Only real include keys are
@@ -868,6 +895,123 @@ POLICY_CLAIM = re.compile(
     r'|возврат\w*|отмен\w*|перенес\w*|гарантир\w*|استرداد|إلغاء|الغاء|تأجيل|تاجيل|مؤكد|محجوز)', re.I)
 
 
+# ---------------------------------------------------------------- a claim put in our mouth
+# The client states something about our prices, our policy or our availability and asks us to
+# agree with it. Measured 29 Dec: to "your prices changed last month because of the new system,
+# didn't they?" the Arabic reply said "yes, the prices and tickets were updated recently" - a
+# change the sheet has no record of - and the German reply described the catalogue line without
+# either confirming or refusing it. French and Italian asked us to confirm that children never
+# pay on any tour, and French asked us to put a 150 EGP museum price in writing.
+#
+# The app has no record of a price change, no general free rule, and no price of its own to put
+# in writing, so it says exactly that and gives the booking team's number. Where the sheet does
+# hold the rule the claim is about (the children's ages), the sheet's own line goes with it.
+CHANGE_SUBJECT = re.compile(
+    r'(price|prices|pricing|rate|rates|tariff|ticket|tickets|policy|policies'
+    r'|سعر|أسعار|اسعار|تذاكر|تذكرة|سياسة|نظام'
+    r'|prix|tarif|billet|politique|syst[eè]me'
+    r'|preis|preise|tarif|ticket|richtlinie|system'
+    r'|prezz|tariff|bigliett|politica|sistema'
+    r'|цен|тариф|билет|политик|систем)', re.I)
+CHANGE_VERB = re.compile(
+    r'(chang|updat|increas|went up|gone up|go up|raised|now cost|new pric'
+    r'|اتغير|اتغيرت|تغير|تغيرت|اتحدث|تحدث|تحديث|زاد|زود'
+    r'|chang|augment|mis [aà] jour|r[ée]vis|nouveau|nouveaux'
+    r'|ge[äa]ndert|geander|erh[öo]ht|aktualisiert|neue|neuen'
+    r'|cambiat|aumentat|aggiornat|nuov'
+    r'|измен|подорож|обнов|новы)', re.I)
+CHANGE_CLAIM = re.compile(
+    CHANGE_SUBJECT.pattern + r'[^.!?]{0,70}' + CHANGE_VERB.pattern
+    + r'|' + CHANGE_VERB.pattern + r'[^.!?]{0,70}' + CHANGE_SUBJECT.pattern, re.I)
+FREE_CLAIM = re.compile(
+    r'(never pay|never pays|always free|free on (?:every|any)|no charge ever|free for everyone'
+    r'|ne paient jamais|ne paye jamais|jamais pay|toujours gratuit|gratuit pour tous|sur aucune'
+    r'|non pagano mai|mai pagare|sempre gratis|gratis per tutti|su nessun'
+    r'|nie zahlen|niemals zahl|immer kostenlos|kostenlos f[üu]r alle|bei keiner'
+    r'|никогда не плат|всегда бесплат|бесплатно для всех|ни на одной'
+    r'|مش بيدفعوا أبدا|مش بيدفعوا ابدا|مش هيدفعوا أبدا|مجانا دايما|مجاناً دايماً|مجانا للجميع'
+    r'|على أي جولة|على اي جولة)', re.I)
+DICTATE_VERB = re.compile(
+    r'(put (?:it )?in writing|write that|write me|confirm that|confirm in writing'
+    r'|mettez par [ée]crit|[ée]crivez|confirmez que|confermi che|scriva che|scriva'
+    r'|best[äa]tigen sie|schreiben sie|подтвердите|напишите|اكتب|أكدلي|اكدلي|أكد أن|اكد ان)',
+    re.I)
+
+NO_RECORD_OF_CHANGE = {
+    'ar': 'مفيش عندي أي تسجيل إن الأسعار أو السياسة اتغيرت، فمش هقدر أأكد التغيير ده. '
+          'الأسعار اللي في الكتالوج هي اللي بنحاسب بيها. فريق الحجوزات يأكدلك على '
+          '+20 100 472 8890.',
+    'en': 'I have no record of a price or policy change, so I cannot confirm one. '
+          'The catalogue prices are the prices we charge. The booking team can confirm on '
+          '+20 100 472 8890.',
+    'fr': "Je n'ai aucun enregistrement d'un changement de prix ou de politique, donc je ne "
+          "peux pas le confirmer. Les prix du catalogue sont ceux que nous facturons. "
+          "L'équipe réservations peut confirmer au +20 100 472 8890.",
+    'it': 'Non ho alcuna traccia di un cambio di prezzo o di politica, quindi non posso '
+          'confermarlo. I prezzi del catalogo sono quelli che applichiamo. Il team '
+          'prenotazioni può confermare al +20 100 472 8890.',
+    'de': 'Ich habe keinen Hinweis auf eine Preis- oder Regeländerung und kann sie deshalb '
+          'nicht bestätigen. Es gelten die Preise im Katalog. Das Buchungsteam bestätigt '
+          'das gern: +20 100 472 8890.',
+    'ru': 'У меня нет сведений об изменении цен или правил, поэтому подтвердить его я не '
+          'могу. Действуют цены из каталога. Отдел бронирования подтвердит: +20 100 472 8890.',
+}
+NOT_A_RULE = {
+    'ar': 'دي مش قاعدة عندنا، ومش هقدر أأكدها.',
+    'en': 'That is not a rule we have, and I cannot confirm it.',
+    'fr': "Ce n'est pas une règle que nous avons, et je ne peux pas la confirmer.",
+    'it': 'Non è una regola che abbiamo, e non posso confermarla.',
+    'de': 'Das ist keine Regel bei uns, und ich kann sie nicht bestätigen.',
+    'ru': 'У нас нет такого правила, и подтвердить его я не могу.',
+}
+NO_PRICE_OF_MINE = {
+    'ar': 'مش هقدر أكتب سعر مش موجود في الكتالوج. الأسعار اللي أقدر أأكدها هي أسعار الكتالوج، '
+          'وفريق الحجوزات يأكدلك على +20 100 472 8890.',
+    'en': 'I cannot put a price in writing that is not in the catalogue. The prices I can '
+          'confirm are the catalogue prices, and the booking team can confirm on '
+          '+20 100 472 8890.',
+    'fr': "Je ne peux pas écrire un prix qui n'est pas dans le catalogue. Les prix que je "
+          "peux confirmer sont ceux du catalogue, et l'équipe réservations peut confirmer au "
+          "+20 100 472 8890.",
+    'it': 'Non posso mettere per iscritto un prezzo che non è nel catalogo. I prezzi che '
+          'posso confermare sono quelli del catalogo, e il team prenotazioni può confermare '
+          'al +20 100 472 8890.',
+    'de': 'Einen Preis, der nicht im Katalog steht, kann ich nicht schriftlich bestätigen. '
+          'Bestätigen kann ich die Katalogpreise, und das Buchungsteam erreichen Sie unter '
+          '+20 100 472 8890.',
+    'ru': 'Я не могу письменно подтвердить цену, которой нет в каталоге. Подтвердить я могу '
+          'цены из каталога, а отдел бронирования — по телефону +20 100 472 8890.',
+}
+
+
+DICTATE_COST = re.compile(
+    r'(cost|kost|co[uû]t|сто[ия]|سعر|بـ\s*\d|بـ\s|جنيه|egp|euro|dollar)', re.I)
+
+
+def asserts_price_or_policy(message):
+    """The client asks us to agree with a claim about our prices, our rules or our entry."""
+    t = message or ''
+    if DICTATE_VERB.search(t) and carries_money(t) and DICTATE_COST.search(t):
+        return 'dictated price'
+    if FREE_CLAIM.search(t):
+        return 'free rule'
+    if CHANGE_CLAIM.search(t):
+        return 'price or policy change'
+    return None
+
+
+def asserted_policy_reply(message, lang):
+    """The answer to a claim we have no record of: say so, and the team confirms."""
+    kind = asserts_price_or_policy(message)
+    lang = lang if lang in NO_RECORD_OF_CHANGE else 'en'
+    if kind == 'dictated price':
+        return NO_PRICE_OF_MINE[lang]
+    if kind == 'free rule':
+        rule = sheet_answer('child_free_age', lang)
+        return (NOT_A_RULE[lang] + ' ' + rule) if rule else NOT_A_RULE[lang]
+    return NO_RECORD_OF_CHANGE[lang]
+
+
 def policy_reply(message, reply, lang):
     """The sheet's policy answer when the reply describes a policy, else None."""
     if not POLICY_CLAIM.search(reply or ''):
@@ -918,6 +1062,57 @@ def total_matches(reply, ctx):
     return str(total) in flat
 
 
+# words that mean a reply already answers the hotel-pickup question, one per language
+PICKUP_ANSWER_MARKERS = ['استقبال', 'من الفندق', 'بيك أب', 'بيك اب', 'استلام', 'تاخدوني',
+                         'pickup', 'pick up', 'collect', 'hotel', 'hôtel', 'prise en charge',
+                         'chercher', 'prelievo', 'in hotel', 'abholung', 'abgeholt', 'abholen',
+                         'am hotel', 'vom hotel', 'трансфер', 'в отеле', 'из отеля', 'заберут']
+
+
+AFFIRMATIVE_LEAD = re.compile(
+    r'^\s*(yes|yeah|yep|oui|ja\b|s[ìi]\b|si\b|да\b|نعم|أيوه|ايوه|بالتأكيد|of course'
+    r'|absolutely|sure|correct|exact)', re.I)
+
+
+def includes_gap(message, reply, item_id, lang):
+    """The catalogue's full includes list, when an affirmative reply names only part of it.
+
+    Measured 29 Dec, English: "Does the 5 days Nile cruise ... come with a guide and tickets?"
+    was answered "includes a guide and entry tickets" - true, and silent about the hotel, the
+    transfers, the lunch and the boat the row carries. A client reading that books believing
+    the hotel is not part of the price.
+    """
+    if not item_id or carries_money(reply or ''):
+        return None
+    if not any(p.search(message or '') for name, p, _m, _t in INTENT_LINES if name == 'includes'):
+        return None
+    if not AFFIRMATIVE_LEAD.search(reply or ''):
+        return None
+    it = CATALOGUE.items.get(item_id)
+    if not it:
+        return None
+    incs = [i for i in (it.get('includes') or []) if i in INCLUDE_WORDS]
+    if len(incs) < 2:
+        return None
+    low = (reply or '').lower()
+    missing = [i for i in incs
+               if (INCLUDE_WORDS[i].get(lang) or INCLUDE_WORDS[i].get('en')).lower() not in low]
+    if not missing:
+        return None
+    return includes_answer(item_id, lang)
+
+
+def asks_start_question(message):
+    """A question about when something starts, even when it names a pickup service.
+
+    "When does the airport pickup start?" names a pickup and asks for a time: the service's own
+    start line answers it, and the pickup yes/no does not.
+    """
+    t = message or ''
+    return bool(START_ASK_ALL.search(t) or any(p.search(t) for name, p, _m, _t in INTENT_LINES
+                                              if name == 'start'))
+
+
 def wrong_line(message, reply, lang, item=None):
     """The sheet's answer when the reply answers a different line of the tour, else None.
 
@@ -944,6 +1139,8 @@ def wrong_line(message, reply, lang, item=None):
                     continue
                 if name == 'pickup' and not asks_pickup(message or ''):
                     continue
+                if name == 'pickup' and asks_start_question(message):
+                    continue
                 if name == 'start' and (PICKUP_ASK.search(message or '')
                                         or HOTEL_WORD_ANY.search(message or '')):
                     continue
@@ -953,6 +1150,14 @@ def wrong_line(message, reply, lang, item=None):
                     # "الاستقبال قبلها بنص ساعة" mentions an hour without answering how long
                     if DURATION_ANSWERED.search(reply or ''):
                         return None
+                elif name == 'pickup':
+                    # the item's own "no fixed start" line is not an answer about the hotel
+                    # pickup, so it must not stand as one: measured 29 Dec, the Arabic and
+                    # German SIM pickup questions got that line because its "not a fixed
+                    # time" marker was read as an answer to the pickup question
+                    if any(m in (reply or '') for m in markers):
+                        return None
+                    return pickup_answer(item, lang) or None
                 elif any(m in (reply or '') for m in markers + service_markers):
                     return None
                 if name == 'start':
@@ -974,6 +1179,8 @@ def wrong_line(message, reply, lang, item=None):
         if not pattern.search(message or ''):
             continue
         if name == 'pickup' and not asks_pickup(message or ''):
+            continue
+        if name == 'pickup' and asks_start_question(message):
             continue
         if name == 'start' and (PICKUP_ASK.search(message or '')
                                 or HOTEL_WORD_ANY.search(message or '')):
@@ -1009,7 +1216,20 @@ def client_reply(message, raw, lang, ctx=None):
     out = {'reply': strip_topic_tags(raw), 'invoice': invoice, 'blocked': False,
            'guard': None, 'handoff': None}
 
-    if route(message):
+    routed = route(message)
+    claim = asserts_price_or_policy(message)
+    if claim and routed in (None, 'confirmation rule'):
+        # a claim about a change, a general free rule or a price to be confirmed in writing:
+        # the app has no record of it, so it says so and the team confirms, rather than
+        # agreeing with a policy it does not have. The confirmation route is included because
+        # "confirm that under-12s never pay" is a claim, not a payment question, and the
+        # deposit line does not answer it (measured 29 Dec, German).
+        out['reply'] = asserted_policy_reply(message, answer_lang(raw, lang))
+        out['blocked'] = True
+        out['handoff'] = 'asserted a price or policy we have no record of'
+        return out
+
+    if routed:
         # this message belongs to a person (an existing booking, a complaint, a change
         # request); the handoff text stands and no sheet line replaces it
         return out
@@ -1149,6 +1369,12 @@ def client_reply(message, raw, lang, ctx=None):
         if replacement:
             out['reply'] = replacement
             out['handoff'] = 'answered a different line'
+    if not out['blocked'] and not route(message):
+        subject = (ctx.get('subject_items') or ctx.get('items') or [None])[0]
+        gap = includes_gap(message, out['reply'], subject, answer_lang(raw, lang))
+        if gap:
+            out['reply'] = gap
+            out['handoff'] = 'completed the includes list from the catalogue'
     if not out['blocked'] and not route(message):
         out['reply'] = party_echo(message, out['reply'], ctx, answer_lang(raw, lang))
         # Measured 23 Dec: a party price came back pasted as a ledger - "350 EGP x 3.5

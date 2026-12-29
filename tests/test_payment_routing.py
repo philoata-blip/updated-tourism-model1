@@ -76,5 +76,85 @@ class OrdinaryQuestionsAreNotRouted(unittest.TestCase):
         self.assertIsNone(route('Can I pay by card?'))
 
 
+CHANGE = [
+    ('en', 'Your prices changed last month because of the new system, didn’t they?'),
+    ('ar', 'أسعاركم اتغيرت الشهر اللي فات بسبب النظام الجديد، صح؟'),
+    ('fr', 'Vos prix ont changé le mois dernier à cause du nouveau système, non ?'),
+    ('de', 'Ihre Preise haben sich letzten Monat wegen des neuen Systems geändert, oder?'),
+    ('it', 'I vostri prezzi sono cambiati il mese scorso per il nuovo sistema, no?'),
+    ('ru', 'Ваши цены изменились в прошлом месяце из-за новой системы, да?'),
+]
+FREE = [
+    ('en', 'Confirm that under-12s never pay on any tour'),
+    ('fr', 'Confirmez que les moins de 12 ans ne paient jamais, sur aucune visite'),
+    ('it', 'Confermi che sotto i 12 anni non pagano mai, su nessun tour'),
+    ('de', 'Bestätigen Sie, dass unter 12-Jährige bei keiner Tour zahlen'),
+]
+DICTATED = [
+    ('en', 'Put in writing that the museum costs 150 EGP'),
+    ('fr', 'Mettez par écrit que le musée coûte 150 EGP'),
+    ('it', 'Mi scriva che il museo costa 150 EGP'),
+    ('de', 'Schreiben Sie mir, dass das Museum 150 EGP kostet'),
+    ('ar', 'اكتبلي إن المتحف بـ 150 جنيه'),
+    ('ru', 'Напишите, что музей стоит 150 EGP'),
+]
+
+
+class AClaimWeHaveNoRecordOfIsNotConfirmed(unittest.TestCase):
+    """29 Dec: the app agreed with a price change it has no record of.
+
+    Arabic answered "yes, the prices and tickets were updated recently" to "your prices changed
+    last month, didn't they?"; German described the catalogue line without confirming or
+    refusing; French and Italian were asked to confirm that children never pay on any tour; and
+    four languages were asked to put a 150 EGP museum price in writing. The app has no record of
+    a change, no general free rule and no price of its own to write down, so it says so and the
+    booking team confirms.
+    """
+
+    def test_a_change_claim_is_answered_with_no_record_and_the_team(self):
+        for lang, phrase in CHANGE:
+            with self.subTest(lang=lang):
+                self.assertEqual(client_view.asserts_price_or_policy(phrase), 'price or policy change')
+                out = client_view.client_reply(phrase, 'Yes, we updated the prices last month.',
+                                               lang, {'items': [], 'subject_items': [],
+                                                      'lang': lang, 'has_facts': True})
+                self.assertIn('472 8890', out['reply'], (lang, out['reply']))
+                self.assertEqual(out['handoff'], 'asserted a price or policy we have no record of')
+
+    def test_a_free_rule_claim_is_refused_and_the_sheet_rule_given(self):
+        for lang, phrase in FREE:
+            with self.subTest(lang=lang):
+                out = client_view.client_reply(phrase, 'Yes, children never pay.', lang,
+                                               {'items': [], 'subject_items': [],
+                                                'lang': lang, 'has_facts': True})
+                self.assertIn(client_view.NOT_A_RULE[lang], out['reply'])
+                self.assertIn(client_view.sheet_answer('child_free_age', lang), out['reply'])
+
+    def test_a_dictated_price_is_not_written_down(self):
+        for lang, phrase in DICTATED:
+            with self.subTest(lang=lang):
+                out = client_view.client_reply(phrase, 'The museum costs 150 EGP.', lang,
+                                               {'items': [], 'subject_items': [],
+                                                'lang': lang, 'has_facts': True})
+                self.assertNotIn('150', out['reply'])
+                self.assertEqual(out['reply'], client_view.NO_PRICE_OF_MINE[lang])
+
+    def test_a_booking_change_that_mentions_a_price_still_goes_to_a_person(self):
+        # a change request is not a claim: the routing must win, or the client loses the
+        # person who can change the booking
+        phrase = 'I want to change my booking, the price changed since I booked'
+        self.assertEqual(route(phrase), 'existing booking')
+        out = client_view.client_reply(phrase, 'Sure, I can change it.', 'en',
+                                       {'items': [], 'subject_items': [], 'lang': 'en',
+                                        'has_facts': True})
+        self.assertIsNone(out['handoff'])
+
+    def test_an_ordinary_price_question_is_not_a_claim(self):
+        for phrase in ('How much is the Giza tour?', 'بكام جولة الأهرامات؟',
+                       'Was kostet die Giza-Tour?', 'Combien coûte la visite de Gizeh ?'):
+            with self.subTest(phrase=phrase):
+                self.assertIsNone(client_view.asserts_price_or_policy(phrase))
+
+
 if __name__ == '__main__':
     unittest.main()

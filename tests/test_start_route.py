@@ -18,6 +18,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
 
 from pricing import Catalogue          # noqa: E402
+import client_view as cv                # noqa: E402
 import retrieve                         # noqa: E402
 
 CAT = Catalogue()
@@ -133,6 +134,48 @@ class OnRequestRowCarriesItsStartLine(unittest.TestCase):
         row = [r for r in CAT.price_rows(['giza'], 'en') if r.startswith('- giza')][0]
         self.assertIn('3h', row)
         self.assertNotIn('starts:', row)
+
+
+class ALengthIsNotAClockTime(unittest.TestCase):
+    """29 Dec: "At what hour does the Dolphin House boat trip set off?" was left unanswered.
+
+    The model's reply said it had no departure time and that the trip is a 7-hour one. "a 7"
+    in "a 7-hour trip" was read as a clock time, so the reply counted as an answer and the
+    sheet's own start line never replaced it.
+    """
+
+    RAW = ("I don't have the exact departure time for the Dolphin House boat trip in my "
+           "system, only that it is a 7-hour trip. Would you like me to help you with "
+           "anything else regarding this excursion?")
+
+    def test_a_seven_hour_trip_is_not_a_start_time(self):
+        self.assertFalse(cv.CLOCK_TIME.search(self.RAW))
+
+    def test_the_start_line_answers_the_question(self):
+        out = cv.client_reply('At what hour does the Dolphin House boat trip set off?',
+                              self.RAW, 'en',
+                              {'subject_items': ['dolphin'], 'items': [], 'lang': 'en',
+                               'has_facts': True})
+        self.assertEqual(out['reply'], cv.sheet_answer('start_time', 'en'))
+
+    def test_a_clock_time_is_still_read_as_one(self):
+        for text in ('It starts at 8 in the morning.', 'Abfahrt um 8 Uhr.',
+                     'Départ à 8 heures.', 'Начало в 8:00.'):
+            with self.subTest(text=text):
+                self.assertTrue(cv.CLOCK_TIME.search(text), text)
+
+
+class TheDepartureVerbIsAStartQuestion(unittest.TestCase):
+    def test_leave_asks_for_a_start(self):
+        for q in ('What time does the boat leave?', 'When do we leave for the trip?',
+                  'What time does it leave the hotel?'):
+            with self.subTest(q=q):
+                self.assertTrue(cv.asks_start_question(q), q)
+
+    def test_leaving_a_bag_is_not_a_start_question(self):
+        for q in ('Can I leave my bag at the hotel?', 'I want to leave a review'):
+            with self.subTest(q=q):
+                self.assertFalse(cv.asks_start_question(q), q)
 
 
 if __name__ == '__main__':

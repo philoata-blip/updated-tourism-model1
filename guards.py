@@ -139,7 +139,11 @@ def is_franco(message):
     if len(ARABIC.findall(text)) >= 3 or len(CYRILLIC.findall(text)) >= 3:
         return False
     low = text.lower()
-    digit_words = len(re.findall(r'\b\d+[a-z][a-z0-9]*\b|\b[a-z]+\d[a-z0-9]*\b', low))
+    # "under-12s" and "15s" are English, not Franco: a plain number with a plural s is not a
+    # digit standing in for a letter. Measured 29 Dec: "confirm that under-12s never pay on any
+    # tour" was routed as unsupported script and the client got a person instead of the rule.
+    digit_words = len([w for w in re.findall(r'\b\d+[a-z][a-z0-9]*\b|\b[a-z]+\d[a-z0-9]*\b', low)
+                       if not re.fullmatch(r'\d+s', w)])
     stop = len(re.findall(r'\b(el|wel|fel|lel|bel|m3aya|ma3aya|mesh|mish|ana|enta|howa|heya|3ayez|3awez|'
                           r'momken|khalas|tayeb|ya3ni|bkam|sanawat|awlad|welad|3andohom|andohom|ma3lesh|'
                           r'ezay|leh|keda|kda|shukran|tamam|ba2a)\b', low))

@@ -103,5 +103,44 @@ class OrdinaryQuestionsAreNotPickup(unittest.TestCase):
                 self.assertFalse(cv.PICKUP_ASK.search(q), q)
 
 
+class TheItemsOwnStartLineIsNotAPickupAnswer(unittest.TestCase):
+    """29 Dec: a pickup question about a SIM got the SIM's "no fixed start" line.
+
+    The Arabic and German SIM turns asked whether we collect from the hotel and were answered
+    with the service's own line about not having a fixed start time - which is about the start,
+    not about the hotel. The pickup answer is the catalogue's yes or no about the hotel.
+    """
+
+    CASES = [
+        ('ar', 'بتستلموني من الفندق في «شريحة إنترنت»؟',
+         'الخدمة دي مش شاملة أي خدمة تانية، وبتبدأ في الوقت اللي تتفق عليه معانا، مش محدد بميعاد ثابت.'),
+        ('de', 'Holen Sie uns für „Lokale SIM-Karte mit Daten“ am Hotel ab?',
+         'Es beginnt zu der Zeit, die Sie mit uns vereinbaren, nicht zu einer festen Zeit.'),
+        ('fr', "Vous venez nous chercher à l'hôtel pour « Carte SIM locale avec données » ?",
+         "Pour la Carte SIM locale avec données, cela commence à l'heure que vous convenez avec "
+         "nous, pas à une heure fixe."),
+    ]
+
+    def test_the_sim_pickup_question_is_answered_about_the_hotel(self):
+        for lang, question, raw in self.CASES:
+            with self.subTest(lang=lang):
+                out = cv.client_reply(question, raw, lang,
+                                      {'subject_items': ['sim'], 'items': [], 'lang': lang,
+                                       'has_facts': True})
+                self.assertEqual(out['reply'], cv.pickup_answer('sim', lang))
+
+    def test_a_start_question_about_a_pickup_service_keeps_the_service_line(self):
+        # "When does the airport pickup start?" names a pickup and asks for a time: the
+        # service's own start line answers it and the pickup yes/no does not
+        raw = 'It starts at the time you agree with us, not a fixed time.'
+        out = cv.client_reply('When does the airport pickup start?', raw, 'en',
+                              {'subject_items': ['airport'], 'items': [], 'lang': 'en',
+                               'has_facts': True})
+        # the bare field is rebuilt into a sentence about the item, and it is still the
+        # service's own start line, not the pickup yes/no
+        self.assertIn('not a fixed time', out['reply'])
+        self.assertNotEqual(out['reply'], cv.pickup_answer('airport', 'en'))
+
+
 if __name__ == '__main__':
     unittest.main()
