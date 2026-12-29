@@ -74,5 +74,29 @@ class AnAffirmativeIncludesAnswerIsCompleted(unittest.TestCase):
         self.assertIsNone(cv.includes_gap(q, raw, 'pkg_nile_cruise', 'en'))
 
 
+class FreshWordingForIncludesAndPrice(unittest.TestCase):
+    """Fresh set, 29 Dec: two questions in words the lists did not have."""
+
+    def test_all_in_is_an_includes_question(self):
+        import client_view as cv
+        q = ('Is the National Museum of Egyptian Civilization all-in, or do I pay extras on '
+             'the day?')
+        raw = ('Catalogue prices are the same for everyone, with no separate rate for '
+               'Egyptians. If there is a current offer, the team confirms it before you book.')
+        out = cv.client_reply(q, raw, 'en', {'items': [], 'subject_items': ['nmec'],
+                                             'lang': 'en', 'has_facts': True})
+        self.assertEqual(out['reply'], cv.includes_answer('nmec', 'en'))
+
+    def test_a_slang_price_question_is_priced_from_the_catalogue(self):
+        import client_view as cv
+        q = "What's the damage for one adult on the Valley of the Kings?"
+        raw = ('For one adult, the standard admission ticket to the Valley of the Kings is '
+               '600 Egyptian Pounds.')
+        out = cv.client_reply(q, raw, 'en', {'items': [], 'subject_items': ['valley'],
+                                             'lang': 'en', 'has_facts': True})
+        self.assertIn('550', out['reply'])
+        self.assertNotIn('600', out['reply'])
+
+
 if __name__ == '__main__':
     unittest.main()

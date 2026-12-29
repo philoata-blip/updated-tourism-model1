@@ -624,6 +624,10 @@ INTENT_LINES = [
                             r'|cosa ho con|cosa include|cosa e incluso|cosa comprende'
                             r'|was habe ich|was ist enthalten|was beinhaltet|was gehort dazu'
                             r'|come with|comes with|come with it'
+                            # fresh set, 29 Dec: "is it all-in, or do I pay extras on the
+                            # day" was answered with the Egyptian-discount line
+                            r'|all.in\b|all in\b|extras?\b|pay extra|anything extra'
+                            r'|on the day|on top of'
                             r'|что входит|что я получа|что включено|что в цене)', re.I),
      ['شامل', 'بيشمل', 'يشمل', 'تشمل', 'بتشمل', 'تذاكر', 'دخول', 'مرشد', 'انتقال', 'includes'], None),
     ('start', re.compile(r'(بتبدأ|تبدأ|بتتدا|امتى|إمتى|الساعة كام|what time|start'
@@ -634,6 +638,10 @@ INTENT_LINES = [
                          # start question
                          r'|(?:what time|when|hour|wann|heure|hora|во сколько|امتى|إمتى)'
                          r'[^.!?]{0,40}\b(?:leave|leaves|leaving)\b'
+                         # fresh set, 29 Dec: "how early do I need to be up" asked for the
+                         # start time in words the list did not have, so a reply that said
+                         # there was no fixed start time stood as the answer
+                         r'|how early|how soon|be up for|be ready|what time should i'
                          r'|\b(?:leave|leaves|leaving)\s+(?:at|from|the hotel|the port|the dock)\b'
                          r'|wann|um wie viel uhr|zu welcher uhrzeit|beginnt|startet|abfahrt'
                          r'|geht .{0,12}los|losgeht|ab wann|läuft'
@@ -1313,7 +1321,9 @@ def client_reply(message, raw, lang, ctx=None):
             # a plain price question the model fumbled is answered from the catalogue: the
             # client asked what it costs and the catalogue says (measured 26 Dec, fresh set:
             # three price turns got the handoff line although the price was in the catalogue)
-            plain_price = bool(re.search(r'(price|cost|how much|charge|figure|rate|بكام|سعر'
+            plain_price = bool(re.search(r'(price|cost|how much|charge|figure|rate'
+                                         r'|damage|set me back|run me|what do i pay'
+                                         r'|بكام|سعر'
                                          r'|كلفة|prix|co[uû]te|tarif|prezzo|costo|preis'
                                          r'|kostet|цена|стоит|стоимость)', message or '', re.I))
             if ('currency the catalogue does not use' in reasons

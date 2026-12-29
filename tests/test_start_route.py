@@ -178,5 +178,28 @@ class TheDepartureVerbIsAStartQuestion(unittest.TestCase):
                 self.assertFalse(cv.asks_start_question(q), q)
 
 
+class HowEarlyAsksForTheStart(unittest.TestCase):
+    """Fresh set, 29 Dec: "How early do I need to be up for the Karnak & Luxor temples?"
+
+    The wording named no start word in the list, so a reply that said the catalogue has no
+    fixed start time stood as the answer, and the sheet's own start line never replaced it.
+    """
+
+    def test_how_early_is_a_start_question(self):
+        for q in ('How early do I need to be up for the Karnak & Luxor temples?',
+                  'How soon should we be ready?', 'What time should I be at the hotel?'):
+            with self.subTest(q=q):
+                self.assertTrue(cv.asks_start_question(q), q)
+
+    def test_the_start_line_replaces_a_no_fixed_time_reply(self):
+        raw = ('The duration for the Karnak & Luxor temples tour is 3 hours, but the catalogue '
+               'does not specify a fixed departure or start time, as tours are usually arranged '
+               'based on your preferred schedule.')
+        out = cv.client_reply('How early do I need to be up for the Karnak & Luxor temples?',
+                              raw, 'en', {'items': [], 'subject_items': ['karnak'],
+                                          'lang': 'en', 'has_facts': True})
+        self.assertEqual(out['reply'], cv.sheet_answer('start_time', 'en'))
+
+
 if __name__ == '__main__':
     unittest.main()
