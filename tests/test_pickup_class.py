@@ -142,5 +142,34 @@ class TheItemsOwnStartLineIsNotAPickupAnswer(unittest.TestCase):
         self.assertNotEqual(out['reply'], cv.pickup_answer('airport', 'en'))
 
 
+class AMoneyReplyStillAnswersThePickupQuestion(unittest.TestCase):
+    """30 Dec: the French SIM pickup question was answered with the start line plus a price.
+
+    The reply carried 250 EGP, and the substitution that answers a pickup question dropped out
+    entirely because of the money, so the client was told when the SIM starts and never told
+    whether we collect from the hotel. The figure stays; the catalogue's line is added.
+    """
+
+    Q = "Vous venez nous chercher à l'hôtel pour « Carte SIM locale avec données » ?"
+    RAW = ("Pour l'activité « Carte SIM locale avec données », cela commence à l'heure que vous "
+           "convenez avec nous, pas à une heure fixe. Le prix est de 250 EGP par personne "
+           "(gratuit pour les enfants de moins de 6 ans), et l'offre inclut uniquement la carte "
+           "SIM et son forfait.")
+
+    def test_the_price_and_the_pickup_answer_are_both_there(self):
+        out = cv.client_reply(self.Q, self.RAW, 'fr',
+                              {'subject_items': ['sim'], 'items': [], 'lang': 'fr',
+                               'has_facts': True})
+        self.assertIn('250', out['reply'])
+        self.assertTrue(out['reply'].endswith(cv.pickup_answer('sim', 'fr')), out['reply'])
+
+    def test_a_reply_that_already_answers_the_hotel_is_not_repeated(self):
+        raw = 'Carte SIM locale : non, pas de transfert ni de prise en charge à l\'hôtel.'
+        out = cv.client_reply(self.Q, raw, 'fr',
+                              {'subject_items': ['sim'], 'items': [], 'lang': 'fr',
+                               'has_facts': True})
+        self.assertEqual(out['reply'].count('prise en charge'), raw.count('prise en charge'))
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -291,29 +291,31 @@ def check(reply, context=None, catalogue=None, message=''):
             blocked.append({'figure': f['value'], 'raw': f['raw'],
                             'reason': 'not derivable from the catalogue or this order'})
             continue
-        # attribution: one item named, one figure -> the figure must be that item's price
+        # attribution: the figure must be the price of an item this sentence names
         named = names_item(f['sentence'], cat)
         same_sentence = [g for g in figures if g['sentence'] == f['sentence']]
         # a sentence that claims a total is judged by the total rule below, not by the
-        # single-item rule: "the total for your Giza tour is 1225" is a correct total
-        if len(named) == 1 and len(same_sentence) == 1 and not TOTAL_CUE.search(f['sentence']):
-            item_id = next(iter(named))
-            unit = cat.unit_price(item_id)
-            factor = cat.child_factor(item_id)
-            # 450 per person and 225 for a child under 12 is the same item, twice
-            child_price = js_round(unit * factor) if factor is not None else None
-            line_amounts = {l['amount'] for l in (order or {}).get('lines', []) if l['id'] == item_id}
+        # single-item rule: "the total for your Giza tour is 1225" is a correct total.
+        # Measured 30 Dec: requiring exactly one named item let a wrong figure through, because
+        # "(West Bank, Luxor)" in the sentence also names the Luxor full-day tour, so the
+        # attribution check was skipped and 600 EGP stood for the Valley of the Kings (550).
+        # The allowance is the union of every item the sentence names, not a single item.
+        if named and len(same_sentence) == 1 and not TOTAL_CUE.search(f['sentence']):
+            prices = set()
+            for item_id in named:
+                unit = cat.unit_price(item_id)
+                if unit is None:
+                    continue
+                prices.add(unit)
+                # 450 per person and 225 for a child under 12 is the same item, twice
+                factor = cat.child_factor(item_id)
+                if factor is not None:
+                    prices.add(js_round(unit * factor))
+            line_amounts = {l['amount'] for l in (order or {}).get('lines', [])
+                            if l['id'] in named}
             # the reply may name more than one item ("سقارة وممفيس ... بيشمل تذاكر الدخول"),
             # and a figure that is the real price of any item it names is not invented
-            other_prices = set()
-            for other in named:
-                if other == item_id:
-                    continue
-                u = cat.unit_price(other)
-                fac = cat.child_factor(other)
-                other_prices.add(u)
-                if fac is not None:
-                    other_prices.add(js_round(u * fac))
+            other_prices = prices
             # the item the question is about: when no order exists the guard still needs to
             # know the subject, or it attributes the tour's price to "tickets" in the same
             # sentence (measured 18 Dec: "سقارة وممفيس ... 500 جنيه ... بيشمل تذاكر الدخول")
@@ -324,10 +326,11 @@ def check(reply, context=None, catalogue=None, message=''):
                 subject_prices.add(su)
                 if sfac is not None:
                     subject_prices.add(js_round(su * sfac))
-            if (f['value'] not in (unit, child_price) and f['value'] not in line_amounts
+            if (f['value'] not in prices and f['value'] not in line_amounts
                     and f['value'] not in other_prices and f['value'] not in subject_prices):
                 blocked.append({'figure': f['value'], 'raw': f['raw'],
-                                'reason': f"attributed to {item_id}, whose price is {unit}"})
+                                'reason': f"attributed to {sorted(named)}, whose prices are "
+                                          f"{sorted(prices)}"})
                 continue
         # an unanchored figure: the reply states a price, the sentence names no item, the
         # question names no item and there is no order to justify it. Measured 25 Dec, the

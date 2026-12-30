@@ -1133,6 +1133,16 @@ def wrong_line(message, reply, lang, item=None):
     start line because "во сколько" was read as a time question).
     """
     if carries_money(reply):
+        # a money figure is never deleted by a substitution, but that is not a reason to leave
+        # the question unanswered: measured 30 Dec, the French SIM pickup question was answered
+        # with the item's start line plus 250 EGP, and the pickup yes/no never reached the
+        # client because the reply carried a price. The figure stays and the catalogue's own
+        # line is added.
+        if (asks_pickup(message) and item
+                and not any(m in (reply or '') for m in PICKUP_ANSWER_MARKERS)):
+            line = pickup_answer(item, lang)
+            if line:
+                return (reply or '').rstrip() + ' ' + line
         return None
     if item:
         it = CATALOGUE.items.get(item)

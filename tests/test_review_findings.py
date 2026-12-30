@@ -527,5 +527,47 @@ class DeadBranches(unittest.TestCase):
         self.assertNotIn("'hotel pickup' in reasons", src)
 
 
+class AFigureIsJudgedAgainstTheItemTheClientNamed(unittest.TestCase):
+    """30 Dec, fresh set: 600 EGP stood for the Valley of the Kings, whose price is 550.
+
+    The sentence also said "(West Bank, Luxor)", which named the Luxor full-day tour, so the
+    attribution check - written to run only when exactly one item is named - was skipped and
+    600 passed because it is some other item's catalogue price. A figure is now judged against
+    every item the sentence names, and the client gets the catalogue's own line.
+    """
+
+    RAW = ("The cost for a ticket to the **Valley of the Kings** (West Bank, Luxor) for **one "
+           "adult** is generally **600 EGP** (Egyptian Pounds). Here is what you need to know "
+           "about the ticket: entry to 3 tombs.")
+
+    def test_the_wrong_figure_is_refused(self):
+        import price_guard as pg
+        from pricing import Catalogue
+        cat = Catalogue()
+        ctx = {'items': [], 'subject_items': ['valley'], 'lang': 'en', 'has_facts': True}
+        verdict = pg.check(self.RAW, ctx, cat,
+                           message="What's the damage for one adult on the Valley of the Kings?")
+        self.assertTrue(verdict.get('blocked'), verdict)
+
+    def test_the_client_gets_the_catalogue_price(self):
+        import client_view as cv
+        out = cv.client_reply("What's the damage for one adult on the Valley of the Kings?",
+                              self.RAW, 'en',
+                              {'items': [], 'subject_items': ['valley'], 'lang': 'en',
+                               'has_facts': True})
+        self.assertIn('550', out['reply'])
+        self.assertNotIn('600', out['reply'])
+
+    def test_a_figure_that_is_the_price_of_an_item_named_still_passes(self):
+        # "سقارة وممفيس ... 500 جنيه" is correct: 500 is Saqqara and Memphis, one item
+        import price_guard as pg
+        from pricing import Catalogue
+        cat = Catalogue()
+        ctx = {'items': [], 'subject_items': ['saqqara'], 'lang': 'ar', 'has_facts': True}
+        reply = 'جولة سقارة وممفيس بـ 500 جنيه للفرد وبيشمل تذاكر الدخول.'
+        verdict = pg.check(reply, ctx, cat, message='بكام جولة سقارة وممفيس؟')
+        self.assertFalse(verdict.get('blocked'), verdict)
+
+
 if __name__ == '__main__':
     unittest.main()
