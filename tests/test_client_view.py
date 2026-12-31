@@ -121,5 +121,64 @@ class ACorrectTotalIsNotAPolicyClaim(unittest.TestCase):
         self.assertIsNone(out['handoff'])
 
 
+class TheReplyThatDoesNotCarryThePriceAskedFor(unittest.TestCase):
+    """31 Dec, fresh set 2: 13 of 19 failures were a reply without the price that was asked for.
+
+    A party question answered with a per-person line, and a plain price question answered with
+    a menu or "could you share more details". Neither states a wrong number, so nothing in the
+    pipeline noticed. The catalogue can price both.
+    """
+
+    def ctx(self, q, lang='en'):
+        import app
+        from app import CATALOGUE, PRICE_ASK, named_items, resolve, retrieve
+        resolved = resolve(q, None, None, lang)
+        party = resolved['adults'] is not None or bool(resolved['children'])
+        qi = []
+        if party:
+            n = named_items(q)
+            if n and PRICE_ASK.search(q):
+                qi = n[:1]
+        if qi:
+            resolved = resolve(q, CATALOGUE, qi, lang)
+        found = retrieve(q, lang, CATALOGUE)
+        return {'items': qi, 'subject_items': (found.get('items') or [])[:2],
+                'adults': resolved['adults'] or 0, 'children': resolved['children'] or [],
+                'has_facts': True, 'ages_uncertain': resolved.get('ages_uncertain', False)}
+
+    def test_a_party_question_gets_the_party_total(self):
+        import client_view as cv
+        q = ("We're 2 adults and one child aged 7 for Full-day Cairo: pyramids, Grand Egyptian "
+             "Museum and Khan el-Khalili: what's the damage?")
+        raw = ('The Full-day Cairo: pyramids, Grand Egyptian Museum and Khan el-Khalili is '
+               '1400 EGP per person.')
+        out = cv.client_reply(q, raw, 'en', self.ctx(q))
+        self.assertIn('3675', out['reply'].replace(',', ''))
+
+    def test_a_plain_price_question_with_no_figure_gets_the_catalogue_price(self):
+        import client_view as cv
+        q = 'What do you want for Dahshur pyramids & Memphis, one adult?'
+        raw = ('I offer private day tours to Dahshur and Memphis from Cairo, tailored for 1 '
+               'adult. Here are the standard inclusions and a few options you can choose from.')
+        out = cv.client_reply(q, raw, 'en', self.ctx(q))
+        self.assertIn('550', out['reply'])
+
+    def test_a_duration_question_is_not_priced(self):
+        # "combien d'heures" is a length question that names no price: answering it with a
+        # price line was a 40-turn regression on the replay
+        import client_view as cv
+        q = "Combien d'heures faut-il prévoir pour « Musée égyptien du Caire » ?"
+        raw = 'Cela dure deux heures.'
+        out = cv.client_reply(q, raw, 'fr', self.ctx(q, 'fr'))
+        self.assertEqual(out['reply'], raw)
+
+    def test_an_affirmative_includes_answer_is_not_priced(self):
+        import client_view as cv
+        q = 'Does the price of the Karnak & Luxor temples take care of tickets?'
+        raw = 'Yes, the Karnak & Luxor temples tour includes the entry tickets (along with a guide).'
+        out = cv.client_reply(q, raw, 'en', self.ctx(q))
+        self.assertEqual(out['reply'], raw)
+
+
 if __name__ == '__main__':
     unittest.main()

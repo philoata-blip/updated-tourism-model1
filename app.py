@@ -213,7 +213,12 @@ def call_model(messages, timeout=90, retries=3):
 
 
 PRICE_ASK = re.compile(
+    # 31 Dec, fresh set 2: "what's the damage for X", "what do you want for X" and "what does
+    # that come to" are how clients ask for a price, and none of them built a quote, so a
+    # party question was answered with a per-person line and a plain one with a menu
     r'(الإجمالي|اجمالي|كام|بكام|السعر|سعر|تكلفة|total|how much|price|cost|charge|figure'
+    r"|what.s the damage|what do you want for|what does that come to|what.s that come to"
+    r'|come to\b|set me back|run me'
     r'|kostet|kosten|preis|insgesamt|wie viel|zusammen|gesamt|was macht das'
     r'|coûte|coute|prix|combien|ça fait|ca fait|en tout|au total'
     r'|costo|costa|prezzo|quanto|totale|in tutto|viene'

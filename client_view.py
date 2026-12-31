@@ -825,6 +825,75 @@ PARTY_SAID = re.compile(r'(\d|\u0663|تلاتة|تلات)\s*(كبار|بالغ|�
 AMOUNT = re.compile(r'(\d{3,}|[\u0660-\u0669]{3,})')
 
 
+PRICE_ASK_TEXT = re.compile(
+    r'(price|cost|charge|figure|how much|total|damage|what do you want for'
+    r'|what does that come to|what.s that come to|set me back|run me'
+    r'|بكام|سعر|تكلفة|الإجمالي|اجمالي|كام'
+    r'|prix|co[uû]te|tarif|combien'
+    r'|preis|kostet|kosten|wie viel'
+    r'|prezzo|costo|quanto'
+    r'|цена|стоит|стоимость|сколько)', re.I)
+
+
+ARABIC_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹', '012345678901234567890123456789'[:20])
+
+
+def has_any_number(text):
+    """True when the reply carries a figure at all, in any digits the languages use.
+
+    Measured 31 Dec: a correct Arabic reply writes its figures in Arabic-Indic digits, which
+    the money test does not read, so a right answer looked like no answer and was replaced.
+    """
+    return bool(re.search(r'\d', (text or '').translate(ARABIC_DIGITS)))
+
+
+def price_gap_reply(message, reply, ctx, order, lang):
+    """The catalogue's price when the reply does not state the price that was asked for.
+
+    Measured 31 Dec, fresh set 2. Two shapes, one cause - the reply does not carry the figure
+    the client asked for, and nothing in the pipeline notices because no wrong number was
+    stated:
+
+    - a party was stated and the reply gives the per-person price only ("We're 2 adults and one
+      child aged 7 for X: what's the damage?" -> "X is 1400 EGP per person");
+    - a plain price question and the reply has no figure at all (a menu of options, or "could
+      you share more details?").
+
+    The catalogue can price both, so it does.
+    """
+    t = message or ''
+    if not t or not reply:
+        return None
+    # only a price question: "combien d'heures" and "كام ساعة" are length questions that name
+    # no price, and answering them with a price line is the wrong-line failure this code
+    # exists to prevent (measured 31 Dec on the replay: 40 turns went from right to wrong)
+    if (DURATION_WORD.search(t) or INCLUDES_WORD.search(t) or START_ASK_ALL.search(t)
+            or PICKUP_ASK.search(t)):
+        return None
+    # an affirmative answer answers a yes/no question ("does the price cover the tickets?" ->
+    # "yes, it includes the entry tickets"), even when the question says "price"
+    if AFFIRMATIVE_LEAD.search(reply or ''):
+        return None
+    party_stated = bool(ctx.get('adults') or ctx.get('children'))
+    asks_price = bool(PRICE_ASK_TEXT.search(t) or PARTY_ASK.search(t))
+    if not asks_price:
+        return None
+    if has_any_number(reply):
+        # a figure is there: only a party question is still unanswered, and only when the
+        # figure is not this party's total
+        if not (order and order.get('lines') and party_stated):
+            return None
+        if total_matches(reply, {'quote': order}):
+            return None
+        return party_text(order, lang) or None
+    subject = (ctx.get('subject_items') or ctx.get('items') or [None])[0]
+    if order and order.get('lines') and party_stated:
+        return party_text(order, lang) or None
+    if subject:
+        return price_line(subject, lang) or None
+    return None
+
+
 def party_echo(message, reply, ctx, lang):
     """Name the party again when the reply gives only the total.
 
@@ -1416,6 +1485,11 @@ def client_reply(message, raw, lang, ctx=None):
         if gap:
             out['reply'] = gap
             out['handoff'] = 'completed the includes list from the catalogue'
+    if not out['blocked'] and not route(message):
+        gap = price_gap_reply(message, out['reply'], ctx, invoice, answer_lang(raw, lang))
+        if gap:
+            out['reply'] = gap
+            out['handoff'] = 'priced from the catalogue (the reply did not state the price asked for)'
     if not out['blocked'] and not route(message):
         out['reply'] = party_echo(message, out['reply'], ctx, answer_lang(raw, lang))
         # Measured 23 Dec: a party price came back pasted as a ledger - "350 EGP x 3.5
