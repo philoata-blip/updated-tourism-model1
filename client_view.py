@@ -1430,7 +1430,11 @@ def client_reply(message, raw, lang, ctx=None):
         if rebuilt:
             out['reply'] = rebuilt
             out['handoff'] = 'rebuilt a bare catalogue field'
-    if not out['blocked']:
+    if not out['blocked'] and not total_matches(out['reply'], {'quote': invoice}):
+        # a reply that states the right total for this party is an answer, not a policy claim:
+        # measured 31 Dec, a correct 1675 EGP total for the Bibliotheca party ended with
+        # "let me know so we can update the reservation", the word "reservation" read as a
+        # policy claim, and the client got the deposit line instead of the total
         policy = policy_reply(message, out['reply'], answer_lang(raw, lang))
         if policy:
             out['reply'] = policy

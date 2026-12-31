@@ -98,5 +98,28 @@ class FreshWordingForIncludesAndPrice(unittest.TestCase):
         self.assertNotIn('600', out['reply'])
 
 
+class ACorrectTotalIsNotAPolicyClaim(unittest.TestCase):
+    """31 Dec: a correct 1675 EGP total for the Bibliotheca party was replaced by the deposit line.
+
+    The reply ended with "let me know so we can update the reservation", "reservation" read as
+    a policy claim, and the client got the deposit rule instead of the total it asked for.
+    """
+
+    Q = ('We are 3 adults and a child of 7 for the Bibliotheca Alexandrina & Qaitbay citadel, '
+         'how much altogether?')
+    RAW = ('For 3 adults and 1 child (age 7) for the Bibliotheca Alexandrina, the total is '
+           '**1675 EGP** (this includes the 100 EGP service fee and the line total of 1575 EGP).'
+           ' If you need to add the Qaitbay Citadel tickets as well, please let me know so we '
+           'can update the reservation!')
+
+    def test_the_total_survives(self):
+        import client_view as cv
+        out = cv.client_reply(self.Q, self.RAW, 'en',
+                              {'items': ['biblio'], 'subject_items': ['biblio'],
+                               'adults': 3, 'children': [7], 'lang': 'en', 'has_facts': True})
+        self.assertIn('1675', out['reply'])
+        self.assertIsNone(out['handoff'])
+
+
 if __name__ == '__main__':
     unittest.main()
