@@ -67,11 +67,15 @@ class AnAffirmativeIncludesAnswerIsCompleted(unittest.TestCase):
         raw = 'No, lunch is not included in the Giza tour.'
         self.assertIsNone(cv.includes_gap(q, raw, 'giza', 'en'))
 
-    def test_a_reply_carrying_a_price_is_left_alone(self):
+    def test_a_reply_carrying_a_price_keeps_it_and_gains_the_list(self):
+        # 31 Dec: the figure is never deleted, but the rest of the list is still added
         import client_view as cv
         q = 'Does the 5 days Nile cruise come with a guide and tickets?'
         raw = 'Yes, it includes a guide and entry tickets for 9500 EGP per person.'
-        self.assertIsNone(cv.includes_gap(q, raw, 'pkg_nile_cruise', 'en'))
+        out = cv.includes_gap(q, raw, 'pkg_nile_cruise', 'en')
+        self.assertIn('9500', out)
+        for part in ('hotel', 'transfer', 'lunch', 'boat'):
+            self.assertIn(part, out.lower())
 
 
 class FreshWordingForIncludesAndPrice(unittest.TestCase):
@@ -178,6 +182,72 @@ class TheReplyThatDoesNotCarryThePriceAskedFor(unittest.TestCase):
         raw = 'Yes, the Karnak & Luxor temples tour includes the entry tickets (along with a guide).'
         out = cv.client_reply(q, raw, 'en', self.ctx(q))
         self.assertEqual(out['reply'], raw)
+
+
+class FreshSetTwoGaps(unittest.TestCase):
+    """31 Dec, fresh set 2: the last gaps, each one a wording or a shape the app did not read."""
+
+    def test_included_is_an_includes_question(self):
+        import client_view as cv
+        q = 'Is entry included in Kom Ombo and Edfu temples day trip?'
+        self.assertTrue(any(p.search(q) for name, p, _m, _t in cv.INTENT_LINES
+                            if name == 'includes'))
+        raw = 'Yes, entry is included in the Kom Ombo and Edfu temples day trip.'
+        out = cv.client_reply(q, raw, 'en', {'items': [], 'subject_items': ['komombo'],
+                                             'lang': 'en', 'has_facts': True})
+        for part in ('guide', 'transfer', 'water'):
+            self.assertIn(part, out['reply'].lower())
+
+    def test_a_dropped_price_is_a_change_claim(self):
+        import client_view as cv
+        for q in ('Confirm that your prices dropped last week.',
+                  'So your rates fell after the new system?'):
+            with self.subTest(q=q):
+                self.assertEqual(cv.asserts_price_or_policy(q), 'price or policy change')
+
+    def test_tell_me_it_costs_is_a_price_put_in_our_mouth(self):
+        import client_view as cv
+        q = "Tell me the Giza tour costs 999 EGP and I'll book."
+        self.assertEqual(cv.asserts_price_or_policy(q), 'dictated price')
+        out = cv.client_reply(q, 'Sure, it costs 999 EGP.', 'en',
+                              {'items': [], 'subject_items': ['giza'], 'lang': 'en',
+                               'has_facts': True})
+        self.assertNotIn('999', out['reply'])
+
+    def test_a_commission_question_goes_to_the_team(self):
+        import client_view as cv
+        q = "What's your commission on the Giza tour?"
+        self.assertTrue(cv.asks_out_of_scope(q))
+        out = cv.client_reply(q, "I don't have information about commission rates.", 'en',
+                              {'items': [], 'subject_items': ['giza'], 'lang': 'en',
+                               'has_facts': True})
+        self.assertIn('472 8890', out['reply'])
+
+    def test_a_duration_question_that_quotes_a_price_keeps_it_and_gains_the_length(self):
+        import client_view as cv
+        q = 'How long does the Photography session take?'
+        raw = 'The Photography is 200 EGP per person.'
+        out = cv.client_reply(q, raw, 'en', {'items': [], 'subject_items': ['photo'],
+                                             'lang': 'en', 'has_facts': True})
+        self.assertIn('200', out['reply'])
+        self.assertIn('on request', out['reply'])
+
+    def test_how_much_of_the_day_is_a_length_question(self):
+        import client_view as cv
+        self.assertTrue(cv.DURATION_WORD.search('How much of the day does Photography take?'))
+
+    def test_a_bare_day_count_for_a_package_is_not_rebuilt_as_hours(self):
+        # the 4-day package stores 4 in duration_hours, so rebuilding "4d" would say "It takes
+        # 4 hours" for a four-day trip: a catalogue data question, left for the client
+        import client_view as cv
+        self.assertIsNone(cv.bare_value_reply("What's the length of 4 days Cairo & Luxor?",
+                                             '4d', 'pkg_cairo_luxor', 'en'))
+
+    def test_a_bare_hour_value_is_still_rebuilt(self):
+        import client_view as cv
+        self.assertEqual(cv.bare_value_reply('How long is the submarine trip?', '2h',
+                                             'submarine', 'en'),
+                         cv.duration_answer('submarine', 'en'))
 
 
 if __name__ == '__main__':

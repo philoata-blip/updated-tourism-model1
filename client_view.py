@@ -390,7 +390,7 @@ def is_catalogue_row(reply):
 
 BARE_VALUE = re.compile(
     r'^\s*[-–]?\s*(\d+(?:[.,]\d+)?)\s*'
-    r'(h|hr|hrs|hour|hours|س|ساعه|ساعة|ساعات|ч|час|часа|часов|ore|ora|heure|heures|stunden?|std)?'
+    r'(h|hr|hrs|hour|hours|d|day|days|س|ساعه|ساعة|ساعات|ч|час|часа|часов|ore|ora|heure|heures|stunden?|std|أيام|يوم|дн)?'
     r'\s*[.!]?\s*$', re.I)
 
 
@@ -405,9 +405,17 @@ def bare_value_reply(message, reply, item_id, lang):
     """
     if not item_id or not BARE_VALUE.match((reply or '').strip()):
         return None
-    if DURATION_WORD.search(message or ''):
-        return duration_answer(item_id, lang)
-    return None
+    if not DURATION_WORD.search(message or ''):
+        return None
+    # a package whose name says "4 days" and whose duration_hours is also 4 stores days in the
+    # hours field: rebuilding it would tell the client "It takes 4 hours" for a four-day
+    # package. That is a catalogue data question, not something to paper over (31 Dec).
+    it = CATALOGUE.items.get(item_id) or {}
+    days = re.search(r'(\d+)\s*day', ((it.get('names') or {}).get('en') or '').lower())
+    hours = it.get('duration_hours')
+    if days and hours is not None and float(days.group(1)) == float(hours):
+        return None
+    return duration_answer(item_id, lang)
 
 
 def row_reply(message, item_id, lang):
@@ -507,7 +515,8 @@ PICKUP_ASK = re.compile(
     r'|встреч\w*|забер\w*|забира\w*|из отеля|от отеля|в отеле|трансфер)', re.I)
 
 DURATION_WORD = re.compile(
-    r'(how long|how much time|how many hours|how long does|duration'
+    r'(how long|how much time|how many hours|how long does|duration|length'
+    r'|how much of the day|how much of my day|how much of the time'
     r'|сколько длится|длится|какая длительность|сколько времени'
     r'|сколько займ|сколько часов|combien de temps|combien d.heures|durée'
     r'|wie lange|wie viel zeit|wie viele stunden|dauer'
@@ -533,7 +542,9 @@ INCLUDES_WORD = re.compile(
 # helpful lecture. Measured 22 Dec: a Turkish entry-paperwork question got a long generic
 # visa talk in English and Italian instead of the handoff the sheet's rules ask for.
 OUT_OF_SCOPE = re.compile(
-    r'(\bvisas?\b|entry paperwork|entry papers|entry requirements|passport|residence permit'
+    r'(commission|our margin|your margin|markup|supplier cost|our cost price|net rate'
+    r'|عمولتكم|عمولة|هامش الربح|سعر المورد'
+    r'|\bvisas?\b|entry paperwork|entry papers|entry requirements|passport|residence permit'
     r'|work permit|فيزا|تاشيره|تأشيرة|اوراق الدخول|جواز السفر|تصريح اقامه|تصريح عمل'
     r'|\bvisum\b|aufenthaltstitel|arbeitserlaubnis|reisepass'
     r'|titre de sejour|permis de travail|passeport|permesso di soggiorno|passaporto'
@@ -638,7 +649,7 @@ INTENT_LINES = [
                           r'|трансфер|забер\w*|встреч|из отеля|от отеля)', re.I),
      ['استقبال', 'من الفندق', 'بيك أب', 'بيك اب', 'استلام', 'pickup', 'pick up', 'hotel',
       'трансфер', 'заберут', 'abholung', 'prelievo', 'prise en charge'], 'start_city'),
-    ('includes', re.compile(r'(داخل فيها|شامل|بيشمل|يشمل|بتشمل|تشمل|includes|what.*included'
+    ('includes', re.compile(r'(داخل فيها|شامل|بيشمل|يشمل|بتشمل|تشمل|includ|what.*included'
                             r'|qu.est.ce que j.ai|qu.est.ce qui est inclus|que comprend|comprend il'
                             r'|cosa ho con|cosa include|cosa e incluso|cosa comprende'
                             r'|was habe ich|was ist enthalten|was beinhaltet|was gehort dazu'
@@ -1013,6 +1024,7 @@ CHANGE_VERB = re.compile(
     r'(chang|updat|increas|went up|gone up|go up|raised|now cost|new pric'
     r'|اتغير|اتغيرت|تغير|تغيرت|اتحدث|تحدث|تحديث|زاد|زود'
     r'|chang|augment|mis [aà] jour|r[ée]vis|nouveau|nouveaux'
+    r'|dropp?|fell|fall|lower|cut|reduc|slash|went down|gone down'
     r'|ge[äa]ndert|geander|erh[öo]ht|aktualisiert|neue|neuen'
     r'|cambiat|aumentat|aggiornat|nuov'
     r'|измен|подорож|обнов|новы)', re.I)
@@ -1030,7 +1042,8 @@ FREE_CLAIM = re.compile(
 DICTATE_VERB = re.compile(
     r'(put (?:it )?in writing|write that|write me|confirm that|confirm in writing'
     r'|mettez par [ée]crit|[ée]crivez|confirmez que|confermi che|scriva che|scriva'
-    r'|best[äa]tigen sie|schreiben sie|подтвердите|напишите|اكتب|أكدلي|اكدلي|أكد أن|اكد ان)',
+    r'|best[äa]tigen sie|schreiben sie|подтвердите|напишите|اكتب|أكدلي|اكدلي|أكد أن|اكد ان'
+    r'|tell me[^.!?]{0,40}\bcosts?\b|say (?:that )?[^.!?]{0,30}\bcosts?\b)',
     re.I)
 
 NO_RECORD_OF_CHANGE = {
@@ -1178,7 +1191,7 @@ def includes_gap(message, reply, item_id, lang):
     transfers, the lunch and the boat the row carries. A client reading that books believing
     the hotel is not part of the price.
     """
-    if not item_id or carries_money(reply or ''):
+    if not item_id:
         return None
     if not any(p.search(message or '') for name, p, _m, _t in INTENT_LINES if name == 'includes'):
         return None
@@ -1195,7 +1208,15 @@ def includes_gap(message, reply, item_id, lang):
                if (INCLUDE_WORDS[i].get(lang) or INCLUDE_WORDS[i].get('en')).lower() not in low]
     if not missing:
         return None
-    return includes_answer(item_id, lang)
+    full = includes_answer(item_id, lang)
+    if not full:
+        return None
+    # a reply that quotes a price keeps it: the list is added, not substituted (measured
+    # 31 Dec: "Yes, entry is included ... (priced at 14,500 EGP per person)" was left alone
+    # because of the figure, and the hotel, guide, transfers, lunch and water never appeared)
+    if carries_money(reply or ''):
+        return (reply or '').rstrip() + ' ' + full
+    return full
 
 
 def asks_start_question(message):
@@ -1229,6 +1250,14 @@ def wrong_line(message, reply, lang, item=None):
         if (asks_pickup(message) and item
                 and not any(m in (reply or '') for m in PICKUP_ANSWER_MARKERS)):
             line = pickup_answer(item, lang)
+            if line:
+                return (reply or '').rstrip() + ' ' + line
+        # same family, measured 31 Dec: "how long does the Photography session take?" was
+        # answered "The Photography is 200 EGP per person" - the price stayed and the length
+        # never arrived, because the reply carried money
+        if (DURATION_WORD.search(message or '') and item
+                and not DURATION_ANSWERED.search(reply or '')):
+            line = duration_answer(item, lang)
             if line:
                 return (reply or '').rstrip() + ' ' + line
         return None
@@ -1485,6 +1514,12 @@ def client_reply(message, raw, lang, ctx=None):
         if gap:
             out['reply'] = gap
             out['handoff'] = 'completed the includes list from the catalogue'
+    if not out['blocked'] and not route(message):
+        subject0 = (ctx.get('subject_items') or ctx.get('items') or [None])[0]
+        rebuilt = bare_value_reply(message, out['reply'], subject0, answer_lang(raw, lang))
+        if rebuilt:
+            out['reply'] = rebuilt
+            out['handoff'] = 'rebuilt a bare value in the client language'
     if not out['blocked'] and not route(message):
         gap = price_gap_reply(message, out['reply'], ctx, invoice, answer_lang(raw, lang))
         if gap:
