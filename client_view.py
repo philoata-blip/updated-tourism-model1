@@ -332,6 +332,25 @@ CLOCK_TIME = re.compile(
     r'(?![\s-]*(?:hour|hours|hr|hrs|h\b|day|days|min|minutes|km|kg|people|adults|children|pax))',
     re.I)
 
+# A reply that says it does not know the thing it was asked for is not an answer to it.
+# Measured 31 Dec, Italian: "A che ora si parte per la crociera?" was answered "Non ho
+# informazioni specifiche sull'orario di partenza", and the word "orario" counted as a start
+# time, so the sheet's own start line never replaced it.
+NO_INFORMATION = re.compile(
+    r"(non ho informazioni|non ho l'orario|non ho orari|non conosco|non so l'orario"
+    r"|i (do not|don't) have (the |any )?(exact |specific )?(time|departure|start)"
+    r"|no specific|not sure of the (time|start)|i cannot confirm the (time|start)"
+    r"|ich habe keine (genauen )?(informationen|angaben)|keine informationen"
+    r"|je n'ai pas (l'heure|d'informations)|pas d'information"
+    r"|не (знаю|имею) (точного )?(времени|информации)|нет информации"
+    r"|معنديش معلومات|مش عارف الميعاد|مفيش معلومات)", re.I)
+
+
+def says_it_does_not_know(reply):
+    """True when the reply admits it has no answer, whatever words it uses around it."""
+    return bool(NO_INFORMATION.search(reply or ''))
+
+
 HOTEL_WORD_ANY = re.compile(r'(hotel|hôtel|فندق|отел|albergo|Hotel)', re.I)
 
 START_ASK_ALL = re.compile(
@@ -1162,7 +1181,8 @@ def wrong_line(message, reply, lang, item=None):
                 if name == 'start' and (PICKUP_ASK.search(message or '')
                                         or HOTEL_WORD_ANY.search(message or '')):
                     continue
-                if name == 'start' and CLOCK_TIME.search(reply or ''):
+                if (name == 'start' and CLOCK_TIME.search(reply or '')
+                        and not says_it_does_not_know(reply)):
                     return None
                 if name == 'duration':
                     # "الاستقبال قبلها بنص ساعة" mentions an hour without answering how long
@@ -1176,7 +1196,8 @@ def wrong_line(message, reply, lang, item=None):
                     if any(m in (reply or '') for m in markers):
                         return None
                     return pickup_answer(item, lang) or None
-                elif any(m in (reply or '') for m in markers + service_markers):
+                elif (any(m in (reply or '') for m in markers + service_markers)
+                        and not says_it_does_not_know(reply)):
                     return None
                 if name == 'start':
                     return (it.get('service_start_text') or {}).get(lang) or \
@@ -1203,12 +1224,12 @@ def wrong_line(message, reply, lang, item=None):
         if name == 'start' and (PICKUP_ASK.search(message or '')
                                 or HOTEL_WORD_ANY.search(message or '')):
             continue
-        if name == 'start' and CLOCK_TIME.search(text):
+        if name == 'start' and CLOCK_TIME.search(text) and not says_it_does_not_know(text):
             return None
         if name == 'duration':
             if DURATION_ANSWERED.search(text):
                 return None      # the reply does state a length
-        elif any(m in text for m in markers):
+        elif any(m in text for m in markers) and not says_it_does_not_know(text):
             return None          # the reply does answer the line that was asked about
         if topic:
             if topic == 'start_city' and item:

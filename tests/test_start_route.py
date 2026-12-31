@@ -201,5 +201,38 @@ class HowEarlyAsksForTheStart(unittest.TestCase):
         self.assertEqual(out['reply'], cv.sheet_answer('start_time', 'en'))
 
 
+class AReplyThatAdmitsItDoesNotKnowIsNotAnAnswer(unittest.TestCase):
+    """31 Dec, Italian: "A che ora si parte per «5 giorni di crociera sul Nilo...»?" was answered
+    "Non ho informazioni specifiche sull'orario di partenza", and the word "orario" in it counted
+    as a start time, so the sheet's own start line never replaced it."""
+
+    Q = 'A che ora si parte per «5 giorni di crociera sul Nilo da Luxor ad Assuan»?'
+    RAW = ("Non ho informazioni specifiche sull'orario di partenza per la crociera sul Nilo da "
+           "5 giorni. Se desideri, posso verificare se ci sono dettagli generali sui trasferimenti "
+           "o sulle escursioni.")
+
+    def test_the_sheet_start_line_replaces_it(self):
+        out = cv.client_reply(self.Q, self.RAW, 'it',
+                              {'items': [], 'subject_items': ['pkg_nile_cruise'],
+                               'lang': 'it', 'has_facts': True})
+        self.assertEqual(out['reply'], cv.sheet_answer('start_time', 'it'))
+
+    def test_the_phrases_are_read_in_every_language(self):
+        for text in ("I don't have the exact departure time for that tour.",
+                     "Ich habe keine genauen Informationen zur Abfahrt.",
+                     "Je n'ai pas l'heure de départ exacte.",
+                     'Не знаю точного времени отправления.',
+                     'معنديش معلومات عن ميعاد البداية.'):
+            with self.subTest(text=text):
+                self.assertTrue(cv.says_it_does_not_know(text), text)
+
+    def test_a_real_answer_is_not_read_as_not_knowing(self):
+        for text in ('It starts at 8 in the morning.',
+                     'Der Transfer ist enthalten, Abholung 30 Minuten vorher.',
+                     'Il tour inizia alle 8 del mattino.'):
+            with self.subTest(text=text):
+                self.assertFalse(cv.says_it_does_not_know(text), text)
+
+
 if __name__ == '__main__':
     unittest.main()
