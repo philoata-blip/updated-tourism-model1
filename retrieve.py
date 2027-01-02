@@ -84,6 +84,22 @@ def city_items(message, cat):
     return []
 
 
+# A three- to five-letter Latin key ('vat', 'iva', 'taxe', 'mwst') is a whole word:
+# matched as a fragment it attaches a policy answer to an unrelated question.
+ASCII_SHORT = re.compile(r'^[a-z0-9]+$')
+
+
+def _word_hit(key, text):
+    """The key starts a word in the message, so it cannot match inside one.
+
+    A prefix still counts: 'ill' in "illness", 'hotel' in "hotels", 'tax' in "taxes".
+    What stops matching is the fragment: 'iva' inside "Privatführer", 'age' inside
+    "package", 'ill' inside "will".
+    """
+    pattern = r'(?<![\w\u0600-\u06FF])' + re.escape(key)
+    return re.search(pattern, text) is not None
+
+
 def retrieve(message, lang='en', cat=None, max_items=10):
     cat = cat or Catalogue()
     sheet = load_sheet()
@@ -105,11 +121,21 @@ def retrieve(message, lang='en', cat=None, max_items=10):
         for v in (topic.get('keys') or {}).values():
             keys.extend(v or [])
         def _hit(k):
-            k = norm(k)
-            if len(k) >= 3 and k in msg:
+            k = norm(k).strip()
+            if len(k) < 3:
+                return False
+            # A short Latin key is a word, not a fragment. The Italian VAT key 'iva'
+            # matched inside the German item name "Privatführer", so a price question
+            # for the guide carried the tax line and the model answered with it
+            # instead of the 350 EGP row (measured 1 Jan, German guide price).
+            if len(k) <= 5 and ASCII_SHORT.match(k):
+                return _word_hit(k, msg)
+            if k in msg:
                 return True
             words = [w for w in k.split() if len(w) >= 3]
-            return bool(words) and all(w in msg for w in words)
+            return bool(words) and all(
+                _word_hit(w, msg) if len(w) <= 5 and ASCII_SHORT.match(w) else w in msg
+                for w in words)
         hit_len = max([len(norm(k)) for k in keys if _hit(k)] or [0])
         matched = hit_len > 0
         if not matched:

@@ -19,6 +19,7 @@ import re
 import sys
 
 from pricing import Catalogue, js_round
+from retrieve import norm
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹', '01234567890123456789')
 
@@ -173,13 +174,31 @@ def find_figures(reply, catalogue):
     return out
 
 
+# The Arabic definite article is not part of a name: the catalogue writes
+# "الإسكندرية يوم كامل من القاهرة" and a reply writes "جولة إسكندرية يوم كامل من القاهرة".
+AR_ARTICLE = re.compile(r'(?<![\w\u0600-\u06FF])\u0627\u0644')
+
+
+def match_norm(text):
+    """Text folded for item matching: the folding retrieval uses, article dropped."""
+    return AR_ARTICLE.sub('', norm(text or ''))
+
+
 def names_item(sentence, catalogue):
-    """Item ids named in this sentence, by any of the item's own keys or names."""
+    """Item ids named in this sentence, by any of the item's own keys or names.
+
+    Both sides are folded (hamza, taa marbuta, tashkeel, the Arabic article) before
+    comparing. Unfolded, the sentence named the full-day Alexandria tour as
+    "جولة إسكندرية يوم كامل من القاهرة", the catalogue row did not match it, and the
+    tour's own 1200 EGP was attributed to the four other items the same sentence
+    named, so a correct 450 answer became a handoff (measured 1 Jan, Arabic
+    biblio price).
+    """
     hits = set()
-    low = sentence.lower()
+    low = match_norm(sentence)
     for item in catalogue.data['items']:
         for key in item.get('keys') or []:
-            k = key.lower().strip()
+            k = match_norm(key).strip()
             if len(k) < 3:
                 continue
             if k in low:
@@ -187,7 +206,7 @@ def names_item(sentence, catalogue):
                 break
         else:
             for lang_name in item['names'].values():
-                first = lang_name.split('&')[0].strip().lower()
+                first = match_norm(lang_name.split('&')[0]).strip()
                 if len(first) >= 5 and first in low:
                     hits.add(item['id'])
                     break
