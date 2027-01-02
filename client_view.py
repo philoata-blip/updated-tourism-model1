@@ -418,6 +418,44 @@ def bare_value_reply(message, reply, item_id, lang):
     return duration_answer(item_id, lang)
 
 
+# A reply that is nothing but a price: "600 EGP pp", "450 EGP", "600 جنيه للفرد".
+BARE_PRICE = re.compile(
+    r'^\s*[-–]?\s*(\d[\d.,]*)\s*'
+    r'(?:EGP|E\.G\.P\.?|L\.E\.?|LE|جنيه|جنية|ج\.م|geneh|pounds?)'
+    r'\s*(?:pp|p\.p\.|per person|a persona|par personne|pro person|с человека|للفرد|للفرد)?'
+    r'\s*[.!]?\s*$', re.I)
+
+
+# PRICE_WORD without the generic "сколько", which asks a duration as often as a price.
+PRICE_ASK = re.compile(
+    r'(price|cost|rate|how much|what does it cost|bkam|سعر|بكام|تكلفة|السعر'
+    r'|preis|kostet|kosten|verlangen'
+    r'|prix|coûte|cout|combien|tarif|prezzo|costo|quanto costa|quanto viene'
+    r'|цен[аыуе]|стоимост)', re.I)
+
+
+def bare_price_reply(message, reply, item_id, lang):
+    """A reply that is nothing but a price, rebuilt as a sentence in the client's language.
+
+    Measured 2 Jan, Russian: the client asked the price of the seafood-corner walk in
+    Russian and the model answered "600 EGP pp". The number was right and the language was
+    not, so the script rule handed the client to the booking team. The model's number is not
+    reused: the catalogue's own row answers, in the client's language, and only when the
+    number it names is that item's own price.
+    """
+    if not item_id or not BARE_PRICE.match((reply or '').strip()):
+        return None
+    # a price word, not the generic "how much": "Сколько времени?" asks a duration and a
+    # bare price under it is not the answer to rebuild
+    if not PRICE_ASK.search(message or ''):
+        return None
+    amount = re.sub(r'\D', '', BARE_PRICE.match(reply.strip()).group(1))
+    it = CATALOGUE.items.get(item_id) or {}
+    if not amount or it.get('price_egp') is None or int(it['price_egp']) != int(amount):
+        return None
+    return price_line(item_id, lang)
+
+
 def row_reply(message, item_id, lang):
     """A dumped catalogue row rebuilt into the answer the client asked for.
 

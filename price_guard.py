@@ -34,8 +34,19 @@ NON_PRICE_UNIT = re.compile(
     r'\s*(%|٪|hours?\b|hrs?\b|days?\b|nights?\b|years?\b|yrs?\b|minutes?\b|mins?\b'
     r'|ساعة|ساعات|يوم|أيام|ايام|ليال|ليلة|سنة|سنين|سنوات|دقيقة|دقايق'
     r'|sa3a|sa3at|sa3aa|yom|ayam|sana|sanawat|senin|da2i2a|dqayeq|weeks?\b|أسابيع'
+    # the same durations in the other five languages. Measured 2 Jan, Italian: a correct
+    # answer "6 giorni ... sono 144 ore in totale" was read as a price of 144 because "ore"
+    # was not in this list, and the whole reply was replaced by a handoff.
+    r'|ore\b|ora\b|giorni\b|giorno\b|notti\b|notte\b|settimane?\b|mesi\b|mese\b|anni\b|anno\b'
+    r'|heures?\b|jours?\b|nuits?\b|nuit\b|semaines?\b|mois\b|ans\b|ann[ée]es?\b'
+    r'|stunden?\b|tage?\b|tagen\b|n[äa]chte?\b|wochen?\b|monate?\b|monaten\b|jahre?\b|jahren\b'
+    r'|минут\w*|час\w*|дн\w*|день\b|ноч\w*|недел\w*|месяц\w*|год\w*|лет\b'
     # quantities are not prices: "2 adults", "× 2 بالغ", "3 tickets"
     r'|adults?\b|children\b|child\b|kids?\b|pax\b|persons?\b|people\b|tickets?\b|rooms?\b|guests?\b'
+    r'|adulti\b|bambini\b|persone\b|biglietti\b|giornalieri\b'
+    r'|adultes?\b|enfants?\b|personnes?\b|billets?\b'
+    r'|erwachsene\w*|kinder\b|personen\b|tickets?\b'
+    r'|взросл\w*|дет\w*|человек\w*|билет\w*'
     r'|بالغ|بالغة|بالغين|كبار|أطفال|اطفال|طفل|أفراد|افراد|فرد|شخص|أشخاص|اشخاص|تذاكر|تذكرة|غرفة|ضيوف)',
     re.I)
 TOTAL_CUE = re.compile(r'(total|grand total|subtotal|الإجمالي|اجمالي|المجموع|إجمالي|total|yeb2a kolo)', re.I)

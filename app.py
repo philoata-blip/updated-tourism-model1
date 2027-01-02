@@ -33,8 +33,8 @@ import languages  # noqa: E402
 from guards import (HANDOFF, HANDOFF_HUMAN, PROMPT_REFUSAL,  # noqa: E402
                     correction_message, fallback_line, is_franco, route, script_ok)
 from invoice import text as invoice_text  # noqa: E402
-from client_view import (bare_value_reply, client_reply, detect_lang,  # noqa: E402
-                         sheet_answer, strip_topic_tags)
+from client_view import (bare_price_reply, bare_value_reply, client_reply,  # noqa: E402
+                         detect_lang, sheet_answer, strip_topic_tags)
 from pricing import Catalogue  # noqa: E402
 from retrieve import norm as norm_key, retrieve  # noqa: E402
 from slots import block as slots_block, resolve  # noqa: E402
@@ -482,7 +482,9 @@ def respond(state, message):
             # client got the booking phone number. The catalogue answers it in their language.
             subject = (found.get('items') or [None])[0]
             rebuilt = (bare_value_reply(message, raw2 or raw, subject, out['lang'])
-                       or bare_value_reply(message, raw, subject, out['lang']))
+                       or bare_value_reply(message, raw, subject, out['lang'])
+                       or bare_price_reply(message, raw2 or raw, subject, out['lang'])
+                       or bare_price_reply(message, raw, subject, out['lang']))
             if rebuilt and script_ok(message, rebuilt):
                 raw = rebuilt
                 out['model_reply'] = raw
